@@ -42,13 +42,11 @@ Dữ liệu được thu thập ngày **01/12/2026**. Chatbot không tiếp nh�
 
 ## 3. Chức năng chính
 
-| Nhu cầu | Câu hỏi có thể thử |
-|---|---|
-| Xem danh mục | Trung tâm có những chương trình tiếng Anh nào? |
-| Chọn chương trình | Em muốn thi chứng chỉ VSTEP thì nên học gì? |
-| Tìm hiểu chứng nhận | Em cần chứng nhận năng lực ngoại ngữ của QNU thì học lớp nào? |
-| Hỏi tiếp trong cùng phiên | Học phí bao nhiêu? |
-| Tra cứu liên hệ | Văn phòng Trung tâm Ngoại ngữ ở đâu, liên hệ thế nào? |
+- **Tư vấn chọn khóa học** theo mục tiêu của người học, chẳng hạn như thi VSTEP hoặc lấy chứng nhận ngoại ngữ của QNU.
+- **Tra cứu thông tin** về các khóa học, học phí, lịch học và cách liên hệ với trung tâm theo tài liệu hiện có.
+- **Ghi nhớ nội dung hội thoại** để người học có thể hỏi tiếp mà không cần nhắc lại tên khóa học.
+
+[Xem cách dùng từng chức năng trong phần demo](#m11).
 
 <a id="m4"></a>
 
