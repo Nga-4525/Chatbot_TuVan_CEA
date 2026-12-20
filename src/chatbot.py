@@ -6,6 +6,7 @@ from time import perf_counter
 
 from .context_manager import ConversationManager
 from .generator import Generator, TemplateGenerator
+from .indexer import CHUNKS, INDEX, build_index
 from .intent_classifier import normalize_for_rules
 from .memory import ConversationMemory
 from .prompt_builder import Prompt, build_prompt
@@ -36,12 +37,21 @@ def select_fact(turn, advisor):
     return advisor.chunks.get(f"{FAQ}#s{number}:c000") if number else None
 
 
+def load_default_retriever(index_dir=INDEX, chunks_path=CHUNKS):
+    """Khôi phục chỉ mục cục bộ một lần nếu thiếu hoặc không còn đồng bộ."""
+    try:
+        return Retriever(index_dir, chunks_path=chunks_path, trusted=True)
+    except (FileNotFoundError, ValueError, KeyError):
+        build_index(chunks_path, index_dir)
+        return Retriever(index_dir, chunks_path=chunks_path, trusted=True)
+
+
 class Chatbot:
     """Chia sẻ chỉ mục giữa các phiên và chỉ chốt trạng thái một lần mỗi lượt."""
 
     def __init__(self, generator: Generator | None = None, *, advisor=None, max_prompt_chars=12000):
         """Tải Retriever một lần hoặc dùng Advisor đã được cung cấp để kiểm thử."""
-        self.advisor = advisor if advisor is not None else CourseAdvisor(Retriever(trusted=True))
+        self.advisor = advisor if advisor is not None else CourseAdvisor(load_default_retriever())
         self.manager = ConversationManager(self.advisor)
         self.template = TemplateGenerator()
         self.generator = generator if generator is not None else self.template

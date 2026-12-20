@@ -73,3 +73,20 @@ def test_rejects_reordered_metadata_even_with_renumbered_rows(tmp_path):
     write_json(path, metadata)
     with pytest.raises(ValueError, match="không khớp"):
         load_index(tmp_path, trusted=True)
+
+
+def test_chatbot_recovers_local_index(tmp_path):
+    from src.chatbot import load_default_retriever
+
+    chunks = tmp_path / "chunks.json"
+    chunks.write_bytes(CHUNKS.read_bytes())
+    index = tmp_path / "index"
+    first = load_default_retriever(index, chunks)
+    chunks.write_bytes(chunks.read_bytes() + b"\n")
+    updated = load_default_retriever(index, chunks)
+    assert updated.metadata["chunks_sha256"] == sha256(chunks.read_bytes()).hexdigest()
+    assert updated.metadata["chunks_sha256"] != first.metadata["chunks_sha256"]
+
+    (index / VECTORS).write_bytes(b"broken")
+    restored = load_default_retriever(index, chunks)
+    assert (updated.matrix != restored.matrix).nnz == 0
