@@ -1,0 +1,69 @@
+{
+  "collected_on": "2026-12-01",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Trang chủ Trung tâm Ngoại ngữ",
+      "url": "https://ttnn.qnu.edu.vn/",
+      "published_or_updated_on": null,
+      "date_basis": "trang danh mục",
+      "collected_on": "2026-12-01",
+      "status_at_collection": "Danh mục khóa học và liên hệ hiển thị khi tra cứu. Trang không ghi ngày công bố hay tình trạng mở lớp."
+    },
+    {
+      "id": "S02",
+      "title": "Công khai năm học 2026–2027",
+      "url": "https://qnu.edu.vn/vi/ba-cong-khai-1791/cong-khai-nam-hoc-2026-2027",
+      "published_or_updated_on": "2026-06-30",
+      "date_basis": "ngày cập nhật",
+      "collected_on": "2026-12-01",
+      "status_at_collection": "Mục 2.2.2.2 xác nhận hai hướng bồi dưỡng. Áp dụng trong phạm vi bản công khai năm học, chưa xác nhận lớp cụ thể."
+    },
+    {
+      "id": "S03",
+      "title": "Kế hoạch tổ chức các kỳ thi của Trung tâm Ngoại ngữ trong năm 2026",
+      "url": "https://ttnn.qnu.edu.vn/vi/thong-bao-moi/ke-hoach-to-chuc-cac-ky-thi-cua-trung-tam-ngoai-ngu-trong-nam-2026",
+      "published_or_updated_on": "2026-03-30",
+      "date_basis": "ngày công bố",
+      "collected_on": "2026-12-01",
+      "status_at_collection": "Kế hoạch năm 2026, ngày thi có thể thay đổi. Có thông tin về lớp bồi dưỡng trước kỳ thi và hạn ghi danh chung. Hạn tối thiểu 5 tuần đã qua với hai đợt đánh giá NLNN tháng 12 ghi trong kế hoạch tại ngày thu thập."
+    },
+    {
+      "id": "S04",
+      "title": "A Brief Introduction to the Foreign Languages Center, Quy Nhon University",
+      "url": "https://qnu.edu.vn/vi/departments-1/a-brief-introduction-to-the-foreign-languages-center-quy-nhon-university",
+      "published_or_updated_on": "2019-05-22",
+      "date_basis": "ngày công bố",
+      "collected_on": "2026-12-01",
+      "status_at_collection": "Tư liệu lịch sử về các chương trình và email. Chưa xác minh các cấp lớp cũ đang mở."
+    },
+    {
+      "id": "S05",
+      "title": "QNU đào tạo và giúp người học chuẩn bị những hành trang cần thiết",
+      "url": "https://qnu.edu.vn/vi/dao-tao-chung-chi/qnu-dao-tao-va-giup-nguoi-hoc-chuan-bi-nhung-hanh-trang-can-thiet",
+      "published_or_updated_on": null,
+      "date_basis": "bài tổng quan",
+      "collected_on": "2026-12-01",
+      "status_at_collection": "Trang được đọc không hiển thị ngày công bố. Thời lượng tổng quan chỉ dùng tham khảo, chưa xác minh theo đợt."
+    },
+    {
+      "id": "S06",
+      "title": "Chức năng, nhiệm vụ của Trung tâm Ngoại ngữ (PDF)",
+      "url": "https://qnu.edu.vn/Resources/Docs/SubDomain/ttnn/Ch%E1%BB%A9c%20n%C4%83ng%2C%20nhi%E1%BB%87m%20v%E1%BB%A5%20c%E1%BB%A7a%20Trung%20t%C3%A2m%20Ngo%E1%BA%A1i%20ng%E1%BB%AF.pdf",
+      "published_or_updated_on": "2023-02-03",
+      "date_basis": "ngày đăng trang dẫn PDF",
+      "collected_on": "2026-12-01",
+      "status_at_collection": "Tư liệu về thành lập và chức năng. Ngày lấy từ trang giới thiệu dẫn đến PDF.",
+      "publication_page_url": "https://ttnn.qnu.edu.vn/vi/gioi-thieu-29/chuc-nang-nhiem-vu-cua-trung-tam-ngoai-ngu"
+    },
+    {
+      "id": "S07",
+      "title": "Cơ cấu tổ chức",
+      "url": "https://ttnn.qnu.edu.vn/vi/gioi-thieu-29/co-cau-to-chuc-2726",
+      "published_or_updated_on": "2023-02-03",
+      "date_basis": "ngày công bố",
+      "collected_on": "2026-12-01",
+      "status_at_collection": "Thông tin ghi danh và tư vấn tại văn phòng. Số văn phòng đối chiếu được với trang chủ."
+    }
+  ]
+}

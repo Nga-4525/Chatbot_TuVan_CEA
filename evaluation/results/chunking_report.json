@@ -1,0 +1,38 @@
+{
+  "chunk_size": 250,
+  "chunk_overlap": 40,
+  "total_documents": 3,
+  "total_sections": 26,
+  "total_chunks": 31,
+  "chunks_by_document": {
+    "center_info/Cau_hoi_thuong_gap.docx": 13,
+    "center_info/Gioi_thieu_trung_tam.docx": 5,
+    "courses/Thong_tin_khoa_hoc.docx": 13
+  },
+  "words_per_chunk": {
+    "min": 21,
+    "max": 247,
+    "mean": 112.77
+  },
+  "sliding_window_sections": 5,
+  "preserved_source_count": 7,
+  "preserved_source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07"
+  ],
+  "tests": {
+    "status": "not_recorded"
+  },
+  "limitations": [
+    "Đếm từ theo biểu thức Unicode của Preprocessing. Offset ký tự bắt đầu từ 0, cuối loại trừ.",
+    "Overlap có thể nhỏ hơn cấu hình khi cần giữ URL, mã nguồn hoặc bảo đảm cửa sổ tiến.",
+    "Nếu một URL hoặc nhóm mã trích dẫn dài hơn chunk size, lần chạy báo lỗi.",
+    "Nguồn ở cấp mục hoặc tài liệu chỉ là ngữ cảnh; trường sources cấp chunk dựa trên mã xuất hiện trực tiếp.",
+    "Số lần xuất hiện thông báo thiếu dữ liệu là metadata. Văn bản giữ nguyên."
+  ]
+}

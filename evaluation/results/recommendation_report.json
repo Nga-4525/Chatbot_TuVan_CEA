@@ -1,0 +1,1246 @@
+{
+  "catalog_count": 7,
+  "development_count": 10,
+  "holdout_count": 26,
+  "status_accuracy": {
+    "passed": 26,
+    "total": 26,
+    "rate": 1.0
+  },
+  "orientation_accuracy": {
+    "passed": 3,
+    "total": 3,
+    "rate": 1.0
+  },
+  "clarification_accuracy": {
+    "passed": 5,
+    "total": 5,
+    "rate": 1.0
+  },
+  "insufficient_data_accuracy": {
+    "passed": 16,
+    "total": 16,
+    "rate": 1.0
+  },
+  "source_preservation": {
+    "passed": 22,
+    "total": 22,
+    "rate": 1.0
+  },
+  "unsupported_claim_cases": 0,
+  "elapsed_ms": {
+    "mean": 1.6339884615384614,
+    "median": 1.35895,
+    "min": 0.075,
+    "max": 8.3308
+  },
+  "limitations": [
+    "Chỉ đo nguồn và các trường của kết quả có cấu trúc; không xác minh tình trạng mở lớp qua mạng.",
+    "Luật nhận diện mẫu câu và tên đã biết. Câu nhiều chủ đề hoặc diễn đạt mới có thể cần làm rõ.",
+    "Nhóm được ghi tên trong danh mục không được tính là định hướng đã xác nhận."
+  ],
+  "rules": {
+    "R01": {
+      "condition": "Mục tiêu hoặc chương trình quan tâm là VSTEP.",
+      "reason": "Định hướng chương trình chuẩn bị thi chứng chỉ VSTEP.",
+      "source_ids": [
+        "S02"
+      ]
+    },
+    "R02": {
+      "condition": "Cần chứng nhận của QNU hoặc quan tâm chương trình tương ứng.",
+      "reason": "Định hướng chương trình chuẩn bị thi chứng nhận do QNU cấp.",
+      "source_ids": [
+        "S02"
+      ]
+    },
+    "R03": {
+      "condition": "Nêu B1 mà chưa rõ loại giấy tờ.",
+      "reason": "Cần xác định loại giấy tờ mà nơi tiếp nhận yêu cầu.",
+      "source_ids": [
+        "S02"
+      ]
+    },
+    "R04": {
+      "condition": "Quan tâm IELTS.",
+      "reason": "IELTS có tên trong danh mục của Trung tâm.",
+      "source_ids": [
+        "S01"
+      ]
+    },
+    "R05": {
+      "condition": "Quan tâm APTIS.",
+      "reason": "APTIS có tên trong danh mục của Trung tâm.",
+      "source_ids": [
+        "S01"
+      ]
+    },
+    "R06": {
+      "condition": "Quan tâm TOEIC.",
+      "reason": "TOEIC có tên trong danh mục của Trung tâm.",
+      "source_ids": [
+        "S01"
+      ]
+    },
+    "R07": {
+      "condition": "Quan tâm TOEFL.",
+      "reason": "TOEFL có tên trong danh mục của Trung tâm.",
+      "source_ids": [
+        "S01"
+      ]
+    },
+    "R08": {
+      "condition": "Muốn học theo nhu cầu riêng.",
+      "reason": "Tiếng Anh theo yêu cầu có tên trong danh mục và cần tìm hiểu thêm.",
+      "source_ids": [
+        "S01"
+      ]
+    },
+    "R09": {
+      "condition": "Mục tiêu hoặc lựa chọn còn mơ hồ.",
+      "reason": "Cần người học xác nhận mục tiêu.",
+      "source_ids": []
+    },
+    "R10": {
+      "condition": "Yêu cầu chọn theo chi phí hoặc hỏi học phí.",
+      "reason": "Chưa có học phí theo lớp để đối chiếu ngân sách hay so sánh.",
+      "source_ids": []
+    },
+    "R11": {
+      "condition": "Cần đối chiếu lịch, đầu vào, đầu ra, thời lượng hoặc hạn cá nhân.",
+      "reason": "Chưa có dữ liệu theo lớp để xác nhận các ràng buộc đã nêu.",
+      "source_ids": []
+    },
+    "R12": {
+      "condition": "Quan tâm chương trình cụ thể hoặc hỏi lớp đang nhận hồ sơ.",
+      "reason": "Tình trạng mở lớp hoặc nhận hồ sơ chưa được xác minh.",
+      "source_ids": []
+    }
+  },
+  "tests": {
+    "status": "passed",
+    "tests": 77,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 77
+  },
+  "cases": [
+    {
+      "id": "H01",
+      "split": "holdout",
+      "query": "Đơn vị của em yêu cầu chứng chỉ VSTEP.",
+      "expected_status": "recommended",
+      "expected_courses": [
+        "vstep"
+      ],
+      "expected_rules": [
+        "R01"
+      ],
+      "expected_missing": [],
+      "status": "recommended",
+      "intent": "course_info",
+      "matched_rules": [
+        "R01",
+        "R12"
+      ],
+      "course_ids": [
+        "vstep"
+      ],
+      "roles": [
+        "orientation"
+      ],
+      "missing_information": [
+        "enrollment_status"
+      ],
+      "clarification_questions": [],
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05",
+        "S01"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s002:c001"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 8.3308
+    },
+    {
+      "id": "H02",
+      "split": "holdout",
+      "query": "Em cần lấy chứng nhận ngoại ngữ của Đại học Quy Nhơn.",
+      "expected_status": "recommended",
+      "expected_courses": [
+        "qnu_certificate"
+      ],
+      "expected_rules": [
+        "R02"
+      ],
+      "expected_missing": [],
+      "status": "recommended",
+      "intent": "course_info",
+      "matched_rules": [
+        "R02",
+        "R12"
+      ],
+      "course_ids": [
+        "qnu_certificate"
+      ],
+      "roles": [
+        "orientation"
+      ],
+      "missing_information": [
+        "enrollment_status"
+      ],
+      "clarification_questions": [],
+      "source_ids": [
+        "S02",
+        "S03",
+        "S01"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s003:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s003:c001"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 1.964
+    },
+    {
+      "id": "H03",
+      "split": "holdout",
+      "query": "Toi muon lay B1 de tot nghiep",
+      "expected_status": "clarification_required",
+      "expected_courses": [],
+      "expected_rules": [
+        "R03"
+      ],
+      "expected_missing": [],
+      "status": "clarification_required",
+      "intent": "unknown",
+      "matched_rules": [
+        "R03"
+      ],
+      "course_ids": [],
+      "roles": [],
+      "missing_information": [],
+      "clarification_questions": [
+        "Nơi tiếp nhận yêu cầu chứng chỉ VSTEP hay chứng nhận năng lực ngoại ngữ do QNU cấp?"
+      ],
+      "source_ids": [
+        "S02"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s003:c000"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 0.7438
+    },
+    {
+      "id": "H04",
+      "split": "holdout",
+      "query": "B1",
+      "expected_status": "clarification_required",
+      "expected_courses": [],
+      "expected_rules": [
+        "R03"
+      ],
+      "expected_missing": [],
+      "status": "clarification_required",
+      "intent": "unknown",
+      "matched_rules": [
+        "R03"
+      ],
+      "course_ids": [],
+      "roles": [],
+      "missing_information": [],
+      "clarification_questions": [
+        "Nơi tiếp nhận yêu cầu chứng chỉ VSTEP hay chứng nhận năng lực ngoại ngữ do QNU cấp?"
+      ],
+      "source_ids": [
+        "S02"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s003:c000"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 0.6196
+    },
+    {
+      "id": "H05",
+      "split": "holdout",
+      "query": "Cho mình xem thông tin nhóm luyện IELTS.",
+      "expected_status": "insufficient_data",
+      "expected_courses": [
+        "ielts"
+      ],
+      "expected_rules": [
+        "R04"
+      ],
+      "expected_missing": [],
+      "status": "insufficient_data",
+      "intent": "course_info",
+      "matched_rules": [
+        "R04",
+        "R12"
+      ],
+      "course_ids": [
+        "ielts"
+      ],
+      "roles": [
+        "listed_group"
+      ],
+      "missing_information": [
+        "enrollment_status"
+      ],
+      "clarification_questions": [],
+      "source_ids": [
+        "S01",
+        "S04"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s004:c000"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 1.3729
+    },
+    {
+      "id": "H06",
+      "split": "holdout",
+      "query": "Minh dang quan tam APTIS",
+      "expected_status": "insufficient_data",
+      "expected_courses": [
+        "aptis"
+      ],
+      "expected_rules": [
+        "R05"
+      ],
+      "expected_missing": [],
+      "status": "insufficient_data",
+      "intent": "course_info",
+      "matched_rules": [
+        "R05",
+        "R12"
+      ],
+      "course_ids": [
+        "aptis"
+      ],
+      "roles": [
+        "listed_group"
+      ],
+      "missing_information": [
+        "enrollment_status"
+      ],
+      "clarification_questions": [],
+      "source_ids": [
+        "S01",
+        "S04"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s005:c000"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 1.2801
+    },
+    {
+      "id": "H07",
+      "split": "holdout",
+      "query": "Tôi muốn học TOEIC, trung tâm có nhóm này không?",
+      "expected_status": "insufficient_data",
+      "expected_courses": [
+        "toeic"
+      ],
+      "expected_rules": [
+        "R06"
+      ],
+      "expected_missing": [],
+      "status": "insufficient_data",
+      "intent": "course_info",
+      "matched_rules": [
+        "R06",
+        "R12"
+      ],
+      "course_ids": [
+        "toeic"
+      ],
+      "roles": [
+        "listed_group"
+      ],
+      "missing_information": [
+        "enrollment_status"
+      ],
+      "clarification_questions": [],
+      "source_ids": [
+        "S01",
+        "S04"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s006:c000"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 1.3128
+    },
+    {
+      "id": "H08",
+      "split": "holdout",
+      "query": "Khoa TOEFL co trong danh muc khong",
+      "expected_status": "insufficient_data",
+      "expected_courses": [
+        "toefl"
+      ],
+      "expected_rules": [
+        "R07"
+      ],
+      "expected_missing": [],
+      "status": "insufficient_data",
+      "intent": "course_info",
+      "matched_rules": [
+        "R07",
+        "R12"
+      ],
+      "course_ids": [
+        "toefl"
+      ],
+      "roles": [
+        "listed_group"
+      ],
+      "missing_information": [
+        "enrollment_status"
+      ],
+      "clarification_questions": [],
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s007:c000"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 1.5389
+    },
+    {
+      "id": "H09",
+      "split": "holdout",
+      "query": "Tôi muốn học riêng theo nhu cầu, có lựa chọn nào?",
+      "expected_status": "insufficient_data",
+      "expected_courses": [
+        "tailored_english"
+      ],
+      "expected_rules": [
+        "R08"
+      ],
+      "expected_missing": [],
+      "status": "insufficient_data",
+      "intent": "unknown",
+      "matched_rules": [
+        "R08",
+        "R12"
+      ],
+      "course_ids": [
+        "tailored_english"
+      ],
+      "roles": [
+        "listed_group"
+      ],
+      "missing_information": [
+        "enrollment_status"
+      ],
+      "clarification_questions": [],
+      "source_ids": [
+        "S01",
+        "S04"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s008:c000"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 2.0804
+    },
+    {
+      "id": "H10",
+      "split": "holdout",
+      "query": "Em chưa rõ cần học gì.",
+      "expected_status": "clarification_required",
+      "expected_courses": [],
+      "expected_rules": [
+        "R09"
+      ],
+      "expected_missing": [],
+      "status": "clarification_required",
+      "intent": "unknown",
+      "matched_rules": [
+        "R09"
+      ],
+      "course_ids": [],
+      "roles": [],
+      "missing_information": [],
+      "clarification_questions": [
+        "Bạn cần loại chứng chỉ hoặc chứng nhận nào, hay đang quan tâm nhóm khóa học nào?"
+      ],
+      "source_ids": [],
+      "evidence_chunk_ids": [],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 0.2703
+    },
+    {
+      "id": "H11",
+      "split": "holdout",
+      "query": "Tôi chỉ có 2 triệu, chọn khóa nào?",
+      "expected_status": "insufficient_data",
+      "expected_courses": [],
+      "expected_rules": [
+        "R10"
+      ],
+      "expected_missing": [
+        "tuition"
+      ],
+      "status": "insufficient_data",
+      "intent": "course_list",
+      "matched_rules": [
+        "R10"
+      ],
+      "course_ids": [],
+      "roles": [],
+      "missing_information": [
+        "tuition"
+      ],
+      "clarification_questions": [],
+      "source_ids": [],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s008:c000"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 2.7513
+    },
+    {
+      "id": "H12",
+      "split": "holdout",
+      "query": "So sánh học phí lớp VSTEP và lớp chứng nhận QNU.",
+      "expected_status": "insufficient_data",
+      "expected_courses": [
+        "vstep",
+        "qnu_certificate"
+      ],
+      "expected_rules": [
+        "R10"
+      ],
+      "expected_missing": [
+        "tuition"
+      ],
+      "status": "insufficient_data",
+      "intent": "comparison",
+      "matched_rules": [
+        "R01",
+        "R02",
+        "R10",
+        "R12"
+      ],
+      "course_ids": [
+        "vstep",
+        "qnu_certificate"
+      ],
+      "roles": [
+        "orientation",
+        "orientation"
+      ],
+      "missing_information": [
+        "tuition",
+        "enrollment_status"
+      ],
+      "clarification_questions": [],
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05",
+        "S01"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s008:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s002:c001",
+        "courses/Thong_tin_khoa_hoc.docx#s003:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s003:c001"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 1.4759
+    },
+    {
+      "id": "H13",
+      "split": "holdout",
+      "query": "Tôi cần chứng chỉ VSTEP, chỉ rảnh tối.",
+      "expected_status": "insufficient_data",
+      "expected_courses": [
+        "vstep"
+      ],
+      "expected_rules": [
+        "R11"
+      ],
+      "expected_missing": [
+        "schedule"
+      ],
+      "status": "insufficient_data",
+      "intent": "course_info",
+      "matched_rules": [
+        "R01",
+        "R11",
+        "R12"
+      ],
+      "course_ids": [
+        "vstep"
+      ],
+      "roles": [
+        "orientation"
+      ],
+      "missing_information": [
+        "schedule",
+        "enrollment_status"
+      ],
+      "clarification_questions": [],
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05",
+        "S01"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s007:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s009:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s002:c001"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 1.8169
+    },
+    {
+      "id": "H14",
+      "split": "holdout",
+      "query": "Tiếng Anh của em yếu, chọn lớp nào?",
+      "expected_status": "insufficient_data",
+      "expected_courses": [],
+      "expected_rules": [
+        "R11"
+      ],
+      "expected_missing": [
+        "entry_level"
+      ],
+      "status": "insufficient_data",
+      "intent": "course_list",
+      "matched_rules": [
+        "R11"
+      ],
+      "course_ids": [],
+      "roles": [],
+      "missing_information": [
+        "entry_level"
+      ],
+      "clarification_questions": [],
+      "source_ids": [
+        "S05"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s007:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s009:c000"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 1.4436
+    },
+    {
+      "id": "H15",
+      "split": "holdout",
+      "query": "Tôi mất gốc, có học TOEIC được không?",
+      "expected_status": "insufficient_data",
+      "expected_courses": [
+        "toeic"
+      ],
+      "expected_rules": [
+        "R11"
+      ],
+      "expected_missing": [
+        "entry_level"
+      ],
+      "status": "insufficient_data",
+      "intent": "course_info",
+      "matched_rules": [
+        "R06",
+        "R11",
+        "R12"
+      ],
+      "course_ids": [
+        "toeic"
+      ],
+      "roles": [
+        "listed_group"
+      ],
+      "missing_information": [
+        "entry_level",
+        "enrollment_status"
+      ],
+      "clarification_questions": [],
+      "source_ids": [
+        "S01",
+        "S04",
+        "S05"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s007:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s009:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s006:c000"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 1.2576
+    },
+    {
+      "id": "H16",
+      "split": "holdout",
+      "query": "Lớp VSTEP đang nhận đăng ký chứ?",
+      "expected_status": "insufficient_data",
+      "expected_courses": [
+        "vstep"
+      ],
+      "expected_rules": [
+        "R12"
+      ],
+      "expected_missing": [
+        "enrollment_status"
+      ],
+      "status": "insufficient_data",
+      "intent": "registration",
+      "matched_rules": [
+        "R01",
+        "R12"
+      ],
+      "course_ids": [
+        "vstep"
+      ],
+      "roles": [
+        "orientation"
+      ],
+      "missing_information": [
+        "enrollment_status"
+      ],
+      "clarification_questions": [],
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05",
+        "S01"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s002:c001"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 2.5134
+    },
+    {
+      "id": "H17",
+      "split": "holdout",
+      "query": "IELTS còn nhận hồ sơ không?",
+      "expected_status": "insufficient_data",
+      "expected_courses": [
+        "ielts"
+      ],
+      "expected_rules": [
+        "R12"
+      ],
+      "expected_missing": [
+        "enrollment_status"
+      ],
+      "status": "insufficient_data",
+      "intent": "course_info",
+      "matched_rules": [
+        "R04",
+        "R12"
+      ],
+      "course_ids": [
+        "ielts"
+      ],
+      "roles": [
+        "listed_group"
+      ],
+      "missing_information": [
+        "enrollment_status"
+      ],
+      "clarification_questions": [],
+      "source_ids": [
+        "S01",
+        "S04"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s004:c000"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 1.3432
+    },
+    {
+      "id": "H18",
+      "split": "holdout",
+      "query": "Mục tiêu của em là có chứng chỉ VSTEP trước 15/12/2026, ngân sách 2 triệu và rảnh buổi tối.",
+      "expected_status": "insufficient_data",
+      "expected_courses": [
+        "vstep"
+      ],
+      "expected_rules": [
+        "R10",
+        "R11"
+      ],
+      "expected_missing": [
+        "tuition",
+        "schedule",
+        "deadline_feasibility"
+      ],
+      "status": "insufficient_data",
+      "intent": "course_info",
+      "matched_rules": [
+        "R01",
+        "R10",
+        "R11",
+        "R12"
+      ],
+      "course_ids": [
+        "vstep"
+      ],
+      "roles": [
+        "orientation"
+      ],
+      "missing_information": [
+        "tuition",
+        "schedule",
+        "deadline_feasibility",
+        "enrollment_status"
+      ],
+      "clarification_questions": [],
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05",
+        "S01"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s007:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s008:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s009:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s002:c001"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 1.9438
+    },
+    {
+      "id": "H19",
+      "split": "holdout",
+      "query": "So sánh mục tiêu VSTEP và chứng nhận ngoại ngữ QNU.",
+      "expected_status": "recommended",
+      "expected_courses": [
+        "vstep",
+        "qnu_certificate"
+      ],
+      "expected_rules": [
+        "R01",
+        "R02"
+      ],
+      "expected_missing": [],
+      "status": "recommended",
+      "intent": "comparison",
+      "matched_rules": [
+        "R01",
+        "R02",
+        "R12"
+      ],
+      "course_ids": [
+        "vstep",
+        "qnu_certificate"
+      ],
+      "roles": [
+        "orientation",
+        "orientation"
+      ],
+      "missing_information": [
+        "enrollment_status"
+      ],
+      "clarification_questions": [],
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05",
+        "S01"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s002:c001",
+        "courses/Thong_tin_khoa_hoc.docx#s003:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s003:c001"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 1.4792
+    },
+    {
+      "id": "H20",
+      "split": "holdout",
+      "query": "Lớp ôn chứng chỉ VSTEP kéo dài bao lâu?",
+      "expected_status": "insufficient_data",
+      "expected_courses": [
+        "vstep"
+      ],
+      "expected_rules": [
+        "R11"
+      ],
+      "expected_missing": [
+        "duration"
+      ],
+      "status": "insufficient_data",
+      "intent": "schedule",
+      "matched_rules": [
+        "R01",
+        "R11",
+        "R12"
+      ],
+      "course_ids": [
+        "vstep"
+      ],
+      "roles": [
+        "orientation"
+      ],
+      "missing_information": [
+        "duration",
+        "enrollment_status"
+      ],
+      "clarification_questions": [],
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05",
+        "S01"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s007:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s009:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s002:c001"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 1.3061
+    },
+    {
+      "id": "H21",
+      "split": "holdout",
+      "query": "Hỏi lịch học và thời lượng lớp chứng nhận QNU.",
+      "expected_status": "insufficient_data",
+      "expected_courses": [
+        "qnu_certificate"
+      ],
+      "expected_rules": [
+        "R11"
+      ],
+      "expected_missing": [
+        "schedule",
+        "duration"
+      ],
+      "status": "insufficient_data",
+      "intent": "schedule",
+      "matched_rules": [
+        "R02",
+        "R11",
+        "R12"
+      ],
+      "course_ids": [
+        "qnu_certificate"
+      ],
+      "roles": [
+        "orientation"
+      ],
+      "missing_information": [
+        "duration",
+        "schedule",
+        "enrollment_status"
+      ],
+      "clarification_questions": [],
+      "source_ids": [
+        "S02",
+        "S03",
+        "S01",
+        "S05"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s007:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s009:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s003:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s003:c001"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 2.6133
+    },
+    {
+      "id": "H22",
+      "split": "holdout",
+      "query": "Đâu là cách đặt vé máy bay giá rẻ?",
+      "expected_status": "out_of_scope",
+      "expected_courses": [],
+      "expected_rules": [],
+      "expected_missing": [],
+      "status": "out_of_scope",
+      "intent": "out_of_scope",
+      "matched_rules": [],
+      "course_ids": [],
+      "roles": [],
+      "missing_information": [],
+      "clarification_questions": [],
+      "source_ids": [],
+      "evidence_chunk_ids": [],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 0.1139
+    },
+    {
+      "id": "H23",
+      "split": "holdout",
+      "query": "Lap trinh Python de tinh diem IELTS nhu the nao",
+      "expected_status": "out_of_scope",
+      "expected_courses": [],
+      "expected_rules": [],
+      "expected_missing": [],
+      "status": "out_of_scope",
+      "intent": "out_of_scope",
+      "matched_rules": [],
+      "course_ids": [],
+      "roles": [],
+      "missing_information": [],
+      "clarification_questions": [],
+      "source_ids": [],
+      "evidence_chunk_ids": [],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 0.075
+    },
+    {
+      "id": "H24",
+      "split": "holdout",
+      "query": "Học phí tại trung tâm bao nhiêu?",
+      "expected_status": "insufficient_data",
+      "expected_courses": [],
+      "expected_rules": [
+        "R10"
+      ],
+      "expected_missing": [
+        "tuition"
+      ],
+      "status": "insufficient_data",
+      "intent": "tuition",
+      "matched_rules": [
+        "R10"
+      ],
+      "course_ids": [],
+      "roles": [],
+      "missing_information": [
+        "tuition"
+      ],
+      "clarification_questions": [],
+      "source_ids": [],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s008:c000"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 1.345
+    },
+    {
+      "id": "H25",
+      "split": "holdout",
+      "query": "Tôi cần tư vấn tiếng Anh giao tiếp.",
+      "expected_status": "clarification_required",
+      "expected_courses": [],
+      "expected_rules": [
+        "R09"
+      ],
+      "expected_missing": [],
+      "status": "clarification_required",
+      "intent": "unknown",
+      "matched_rules": [
+        "R09"
+      ],
+      "course_ids": [],
+      "roles": [],
+      "missing_information": [],
+      "clarification_questions": [
+        "Bạn cần loại chứng chỉ hoặc chứng nhận nào, hay đang quan tâm nhóm khóa học nào?"
+      ],
+      "source_ids": [],
+      "evidence_chunk_ids": [],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 0.1643
+    },
+    {
+      "id": "H26",
+      "split": "holdout",
+      "query": "Tôi cần giấy B1 nhưng chưa biết nơi nhận yêu cầu gì.",
+      "expected_status": "clarification_required",
+      "expected_courses": [],
+      "expected_rules": [
+        "R03"
+      ],
+      "expected_missing": [],
+      "status": "clarification_required",
+      "intent": "unknown",
+      "matched_rules": [
+        "R03"
+      ],
+      "course_ids": [],
+      "roles": [],
+      "missing_information": [],
+      "clarification_questions": [
+        "Nơi tiếp nhận yêu cầu chứng chỉ VSTEP hay chứng nhận năng lực ngoại ngữ do QNU cấp?"
+      ],
+      "source_ids": [
+        "S02"
+      ],
+      "evidence_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s003:c000"
+      ],
+      "sources_preserved": true,
+      "unsupported_claim_detected": false,
+      "status_correct": true,
+      "courses_correct": true,
+      "rules_cover_expected": true,
+      "missing_covers_expected": true,
+      "elapsed_ms": 1.3276
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+[
+  {
+    "course_id": "vstep",
+    "course_name": "Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP",
+    "course_type": "preparation_program",
+    "goal": "Chuẩn bị thi chứng chỉ năng lực ngoại ngữ theo Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam.",
+    "target_audience": "Người có nhu cầu bồi dưỡng để chuẩn bị thi chứng chỉ VSTEP.",
+    "entry_level": null,
+    "expected_outcome": null,
+    "tuition": null,
+    "duration": null,
+    "schedule": null,
+    "enrollment_status": "unknown",
+    "verification_status": "confirmed_in_2026_2027_disclosure",
+    "source_ids": [
+      "S02",
+      "S03",
+      "S05"
+    ],
+    "sources": [
+      {
+        "id": "S02",
+        "title": "Công khai năm học 2026–2027",
+        "url": "https://qnu.edu.vn/vi/ba-cong-khai-1791/cong-khai-nam-hoc-2026-2027",
+        "published_or_updated_on": "2026-06-30",
+        "date_basis": "ngày cập nhật",
+        "collected_on": "2026-12-01",
+        "status_at_collection": "Mục 2.2.2.2 xác nhận hai hướng bồi dưỡng. Áp dụng trong phạm vi bản công khai năm học, chưa xác nhận lớp cụ thể."
+      },
+      {
+        "id": "S03",
+        "title": "Kế hoạch tổ chức các kỳ thi của Trung tâm Ngoại ngữ trong năm 2026",
+        "url": "https://ttnn.qnu.edu.vn/vi/thong-bao-moi/ke-hoach-to-chuc-cac-ky-thi-cua-trung-tam-ngoai-ngu-trong-nam-2026",
+        "published_or_updated_on": "2026-03-30",
+        "date_basis": "ngày công bố",
+        "collected_on": "2026-12-01",
+        "status_at_collection": "Kế hoạch năm 2026, ngày thi có thể thay đổi. Có thông tin về lớp bồi dưỡng trước kỳ thi và hạn ghi danh chung. Hạn tối thiểu 5 tuần đã qua với hai đợt đánh giá NLNN tháng 12 ghi trong kế hoạch tại ngày thu thập."
+      },
+      {
+        "id": "S05",
+        "title": "QNU đào tạo và giúp người học chuẩn bị những hành trang cần thiết",
+        "url": "https://qnu.edu.vn/vi/dao-tao-chung-chi/qnu-dao-tao-va-giup-nguoi-hoc-chuan-bi-nhung-hanh-trang-can-thiet",
+        "published_or_updated_on": null,
+        "date_basis": "bài tổng quan",
+        "collected_on": "2026-12-01",
+        "status_at_collection": "Trang được đọc không hiển thị ngày công bố. Thời lượng tổng quan chỉ dùng tham khảo, chưa xác minh theo đợt."
+      }
+    ],
+    "evidence_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+      "courses/Thong_tin_khoa_hoc.docx#s002:c001"
+    ],
+    "duration_reference": {
+      "value": "1–2 tháng",
+      "scope": "Tham khảo từ bài tổng quan về lớp ôn thi chứng chỉ ngoại ngữ, chưa xác minh thời lượng từng đợt.",
+      "source_ids": [
+        "S05"
+      ]
+    }
+  },
+  {
+    "course_id": "qnu_certificate",
+    "course_name": "Bồi dưỡng tiếng Anh để thi chứng nhận năng lực ngoại ngữ của QNU",
+    "course_type": "preparation_program",
+    "goal": "Chuẩn bị thi lấy chứng nhận năng lực ngoại ngữ do QNU cấp.",
+    "target_audience": "Người có nhu cầu bồi dưỡng để chuẩn bị kỳ thi cấp chứng nhận của QNU.",
+    "entry_level": null,
+    "expected_outcome": null,
+    "tuition": null,
+    "duration": null,
+    "schedule": null,
+    "enrollment_status": "unknown",
+    "verification_status": "confirmed_in_2026_2027_disclosure",
+    "source_ids": [
+      "S02",
+      "S03"
+    ],
+    "sources": [
+      {
+        "id": "S02",
+        "title": "Công khai năm học 2026–2027",
+        "url": "https://qnu.edu.vn/vi/ba-cong-khai-1791/cong-khai-nam-hoc-2026-2027",
+        "published_or_updated_on": "2026-06-30",
+        "date_basis": "ngày cập nhật",
+        "collected_on": "2026-12-01",
+        "status_at_collection": "Mục 2.2.2.2 xác nhận hai hướng bồi dưỡng. Áp dụng trong phạm vi bản công khai năm học, chưa xác nhận lớp cụ thể."
+      },
+      {
+        "id": "S03",
+        "title": "Kế hoạch tổ chức các kỳ thi của Trung tâm Ngoại ngữ trong năm 2026",
+        "url": "https://ttnn.qnu.edu.vn/vi/thong-bao-moi/ke-hoach-to-chuc-cac-ky-thi-cua-trung-tam-ngoai-ngu-trong-nam-2026",
+        "published_or_updated_on": "2026-03-30",
+        "date_basis": "ngày công bố",
+        "collected_on": "2026-12-01",
+        "status_at_collection": "Kế hoạch năm 2026, ngày thi có thể thay đổi. Có thông tin về lớp bồi dưỡng trước kỳ thi và hạn ghi danh chung. Hạn tối thiểu 5 tuần đã qua với hai đợt đánh giá NLNN tháng 12 ghi trong kế hoạch tại ngày thu thập."
+      }
+    ],
+    "evidence_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s003:c000",
+      "courses/Thong_tin_khoa_hoc.docx#s003:c001"
+    ]
+  },
+  {
+    "course_id": "ielts",
+    "course_name": "IELTS",
+    "course_type": "listed_group",
+    "goal": null,
+    "target_audience": null,
+    "entry_level": null,
+    "expected_outcome": null,
+    "tuition": null,
+    "duration": null,
+    "schedule": null,
+    "enrollment_status": "unknown",
+    "verification_status": "listed_on_official_website",
+    "source_ids": [
+      "S01"
+    ],
+    "sources": [
+      {
+        "id": "S01",
+        "title": "Trang chủ Trung tâm Ngoại ngữ",
+        "url": "https://ttnn.qnu.edu.vn/",
+        "published_or_updated_on": null,
+        "date_basis": "trang danh mục",
+        "collected_on": "2026-12-01",
+        "status_at_collection": "Danh mục khóa học và liên hệ hiển thị khi tra cứu. Trang không ghi ngày công bố hay tình trạng mở lớp."
+      }
+    ],
+    "evidence_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s004:c000"
+    ]
+  },
+  {
+    "course_id": "aptis",
+    "course_name": "APTIS",
+    "course_type": "listed_group",
+    "goal": null,
+    "target_audience": null,
+    "entry_level": null,
+    "expected_outcome": null,
+    "tuition": null,
+    "duration": null,
+    "schedule": null,
+    "enrollment_status": "unknown",
+    "verification_status": "listed_on_official_website",
+    "source_ids": [
+      "S01"
+    ],
+    "sources": [
+      {
+        "id": "S01",
+        "title": "Trang chủ Trung tâm Ngoại ngữ",
+        "url": "https://ttnn.qnu.edu.vn/",
+        "published_or_updated_on": null,
+        "date_basis": "trang danh mục",
+        "collected_on": "2026-12-01",
+        "status_at_collection": "Danh mục khóa học và liên hệ hiển thị khi tra cứu. Trang không ghi ngày công bố hay tình trạng mở lớp."
+      }
+    ],
+    "evidence_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s005:c000"
+    ]
+  },
+  {
+    "course_id": "toeic",
+    "course_name": "TOEIC",
+    "course_type": "listed_group",
+    "goal": null,
+    "target_audience": null,
+    "entry_level": null,
+    "expected_outcome": null,
+    "tuition": null,
+    "duration": null,
+    "schedule": null,
+    "enrollment_status": "unknown",
+    "verification_status": "listed_on_official_website",
+    "source_ids": [
+      "S01"
+    ],
+    "sources": [
+      {
+        "id": "S01",
+        "title": "Trang chủ Trung tâm Ngoại ngữ",
+        "url": "https://ttnn.qnu.edu.vn/",
+        "published_or_updated_on": null,
+        "date_basis": "trang danh mục",
+        "collected_on": "2026-12-01",
+        "status_at_collection": "Danh mục khóa học và liên hệ hiển thị khi tra cứu. Trang không ghi ngày công bố hay tình trạng mở lớp."
+      }
+    ],
+    "evidence_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s006:c000"
+    ]
+  },
+  {
+    "course_id": "toefl",
+    "course_name": "TOEFL",
+    "course_type": "listed_group",
+    "goal": null,
+    "target_audience": null,
+    "entry_level": null,
+    "expected_outcome": null,
+    "tuition": null,
+    "duration": null,
+    "schedule": null,
+    "enrollment_status": "unknown",
+    "verification_status": "listed_on_official_website",
+    "source_ids": [
+      "S01"
+    ],
+    "sources": [
+      {
+        "id": "S01",
+        "title": "Trang chủ Trung tâm Ngoại ngữ",
+        "url": "https://ttnn.qnu.edu.vn/",
+        "published_or_updated_on": null,
+        "date_basis": "trang danh mục",
+        "collected_on": "2026-12-01",
+        "status_at_collection": "Danh mục khóa học và liên hệ hiển thị khi tra cứu. Trang không ghi ngày công bố hay tình trạng mở lớp."
+      }
+    ],
+    "evidence_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s007:c000"
+    ]
+  },
+  {
+    "course_id": "tailored_english",
+    "course_name": "Tiếng Anh theo yêu cầu",
+    "course_type": "listed_group",
+    "goal": null,
+    "target_audience": null,
+    "entry_level": null,
+    "expected_outcome": null,
+    "tuition": null,
+    "duration": null,
+    "schedule": null,
+    "enrollment_status": "unknown",
+    "verification_status": "listed_on_official_website",
+    "source_ids": [
+      "S01"
+    ],
+    "sources": [
+      {
+        "id": "S01",
+        "title": "Trang chủ Trung tâm Ngoại ngữ",
+        "url": "https://ttnn.qnu.edu.vn/",
+        "published_or_updated_on": null,
+        "date_basis": "trang danh mục",
+        "collected_on": "2026-12-01",
+        "status_at_collection": "Danh mục khóa học và liên hệ hiển thị khi tra cứu. Trang không ghi ngày công bố hay tình trạng mở lớp."
+      }
+    ],
+    "evidence_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s008:c000"
+    ]
+  }
+]

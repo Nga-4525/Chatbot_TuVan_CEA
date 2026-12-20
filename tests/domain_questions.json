@@ -1,0 +1,550 @@
+[
+  {
+    "id": "D01",
+    "split": "development",
+    "question": "Chào bạn",
+    "intent": "greeting",
+    "domain": "greeting",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "D02",
+    "split": "development",
+    "question": "hello toi muon xem danh sach khoa hoc",
+    "intent": "course_list",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s002:c000"
+    ]
+  },
+  {
+    "id": "D03",
+    "split": "development",
+    "question": "Học phí bao nhiêu?",
+    "intent": "tuition",
+    "domain": "in_scope",
+    "availability": "missing_data",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s008:c000"
+    ]
+  },
+  {
+    "id": "D04",
+    "split": "development",
+    "question": "Dang ky o dau?",
+    "intent": "registration",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s005:c000"
+    ]
+  },
+  {
+    "id": "D05",
+    "split": "development",
+    "question": "Khóa nào phù hợp với tôi?",
+    "intent": "recommendation",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s003:c000"
+    ]
+  },
+  {
+    "id": "D06",
+    "split": "development",
+    "question": "VSTEP và chứng nhận QNU khác nhau thế nào?",
+    "intent": "comparison",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s003:c000"
+    ]
+  },
+  {
+    "id": "D07",
+    "split": "development",
+    "question": "IELTS có những cấp độ gì theo bài năm 2019?",
+    "intent": "course_info",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s004:c000"
+    ]
+  },
+  {
+    "id": "D08",
+    "split": "development",
+    "question": "Lớp VSTEP khai giảng khi nào?",
+    "intent": "schedule",
+    "domain": "in_scope",
+    "availability": "missing_data",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+      "center_info/Cau_hoi_thuong_gap.docx#s010:c000"
+    ]
+  },
+  {
+    "id": "D09",
+    "split": "development",
+    "question": "Số điện thoại của trung tâm?",
+    "intent": "contact",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s011:c000",
+      "center_info/Gioi_thieu_trung_tam.docx#s003:c000"
+    ]
+  },
+  {
+    "id": "D10",
+    "split": "development",
+    "question": "Mật khẩu Wi-Fi ký túc xá",
+    "intent": "out_of_scope",
+    "domain": "out_of_scope",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "D11",
+    "split": "development",
+    "question": "Cho xin công thức làm bánh",
+    "intent": "out_of_scope",
+    "domain": "out_of_scope",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "D12",
+    "split": "development",
+    "question": "Dịch sang tiếng Anh câu này",
+    "intent": "out_of_scope",
+    "domain": "out_of_scope",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "D13",
+    "split": "development",
+    "question": "Thế còn cái đó?",
+    "intent": "unknown",
+    "domain": "unknown",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "D14",
+    "split": "development",
+    "question": "Bao nhiêu vậy?",
+    "intent": "unknown",
+    "domain": "unknown",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "H01",
+    "split": "holdout",
+    "question": "Trung tâm có mở những lớp tiếng Anh nào?",
+    "intent": "course_list",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s002:c000",
+      "courses/Thong_tin_khoa_hoc.docx#s001:c000"
+    ]
+  },
+  {
+    "id": "H02",
+    "split": "holdout",
+    "question": "Danh muc lop ngoai ngu cua trung tam co nhung gi",
+    "intent": "course_list",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s002:c000",
+      "courses/Thong_tin_khoa_hoc.docx#s001:c000"
+    ]
+  },
+  {
+    "id": "H03",
+    "split": "holdout",
+    "question": "Em phân vân giữa VSTEP và lớp ôn thi chứng nhận của QNU, khác biệt là gì?",
+    "intent": "comparison",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s003:c000",
+      "center_info/Cau_hoi_thuong_gap.docx#s002:c000"
+    ]
+  },
+  {
+    "id": "H04",
+    "split": "holdout",
+    "question": "Em nên học khóa nào để đáp ứng loại giấy tờ nơi nhận hồ sơ yêu cầu?",
+    "intent": "recommendation",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s003:c000"
+    ]
+  },
+  {
+    "id": "H05",
+    "split": "holdout",
+    "question": "Chương trình bồi dưỡng để thi chứng chỉ VSTEP hướng tới mục tiêu nào?",
+    "intent": "course_info",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s002:c000"
+    ]
+  },
+  {
+    "id": "H06",
+    "split": "holdout",
+    "question": "Chung nhan nang luc ngoai ngu cua QNU danh cho doi tuong nao",
+    "intent": "course_info",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s003:c000"
+    ]
+  },
+  {
+    "id": "H07",
+    "split": "holdout",
+    "question": "Theo bài giới thiệu năm 2019, lớp APTIS luyện bao nhiêu kỹ năng?",
+    "intent": "course_info",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s005:c000"
+    ]
+  },
+  {
+    "id": "H08",
+    "split": "holdout",
+    "question": "Hồi năm 2019, lớp TOEIC chia thành bao nhiêu cấp?",
+    "intent": "course_info",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s006:c000"
+    ]
+  },
+  {
+    "id": "H09",
+    "split": "holdout",
+    "question": "TOEFL có trong danh mục của trung tâm không?",
+    "intent": "course_info",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s007:c000",
+      "center_info/Cau_hoi_thuong_gap.docx#s002:c000",
+      "center_info/Cau_hoi_thuong_gap.docx#s004:c000"
+    ]
+  },
+  {
+    "id": "H10",
+    "split": "holdout",
+    "question": "Các mức Tiếng Anh theo yêu cầu từng được mô tả ra sao?",
+    "intent": "course_info",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s008:c000"
+    ]
+  },
+  {
+    "id": "H11",
+    "split": "holdout",
+    "question": "Muc thu lop VSTEP la bao nhieu",
+    "intent": "tuition",
+    "domain": "in_scope",
+    "availability": "missing_data",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+      "center_info/Cau_hoi_thuong_gap.docx#s008:c000"
+    ]
+  },
+  {
+    "id": "H12",
+    "split": "holdout",
+    "question": "Tiền học của lớp chứng nhận bên mình là bao nhiêu vậy?",
+    "intent": "tuition",
+    "domain": "in_scope",
+    "availability": "missing_data",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s003:c000",
+      "center_info/Cau_hoi_thuong_gap.docx#s008:c000"
+    ]
+  },
+  {
+    "id": "H13",
+    "split": "holdout",
+    "question": "Lệ phí thi có phải là khoản tiền học không?",
+    "intent": "tuition",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s008:c000",
+      "courses/Thong_tin_khoa_hoc.docx#s009:c000"
+    ]
+  },
+  {
+    "id": "H14",
+    "split": "holdout",
+    "question": "Khi nao IELTS bat dau nhan hoc vien",
+    "intent": "schedule",
+    "domain": "in_scope",
+    "availability": "missing_data",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+      "courses/Thong_tin_khoa_hoc.docx#s004:c000"
+    ]
+  },
+  {
+    "id": "H15",
+    "split": "holdout",
+    "question": "Lớp ôn thi chứng chỉ ngoại ngữ kéo dài bao lâu theo bài tổng quan?",
+    "intent": "schedule",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s007:c000",
+      "courses/Thong_tin_khoa_hoc.docx#s002:c000"
+    ]
+  },
+  {
+    "id": "H16",
+    "split": "holdout",
+    "question": "Lớp chứng nhận học tối thứ mấy?",
+    "intent": "schedule",
+    "domain": "in_scope",
+    "availability": "missing_data",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s007:c000",
+      "courses/Thong_tin_khoa_hoc.docx#s003:c000"
+    ]
+  },
+  {
+    "id": "H17",
+    "split": "holdout",
+    "question": "Nop ho so ghi danh tai dau",
+    "intent": "registration",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s005:c000",
+      "center_info/Gioi_thieu_trung_tam.docx#s003:c000"
+    ]
+  },
+  {
+    "id": "H18",
+    "split": "holdout",
+    "question": "Có biểu mẫu đăng ký khóa học qua mạng không?",
+    "intent": "registration",
+    "domain": "in_scope",
+    "availability": "missing_data",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s006:c000",
+      "courses/Thong_tin_khoa_hoc.docx#s002:c001",
+      "courses/Thong_tin_khoa_hoc.docx#s003:c001"
+    ]
+  },
+  {
+    "id": "H19",
+    "split": "holdout",
+    "question": "Cho mình xin số để gọi tới văn phòng.",
+    "intent": "contact",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s011:c000",
+      "center_info/Gioi_thieu_trung_tam.docx#s003:c000"
+    ]
+  },
+  {
+    "id": "H20",
+    "split": "holdout",
+    "question": "Văn phòng Trung tâm Ngoại ngữ nằm ở giảng đường nào?",
+    "intent": "contact",
+    "domain": "in_scope",
+    "availability": "answerable",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s011:c000",
+      "center_info/Gioi_thieu_trung_tam.docx#s003:c000",
+      "center_info/Cau_hoi_thuong_gap.docx#s005:c000"
+    ]
+  },
+  {
+    "id": "H21",
+    "split": "holdout",
+    "question": "Hoc phi hien gio la may dong",
+    "intent": "tuition",
+    "domain": "in_scope",
+    "availability": "missing_data",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s008:c000"
+    ]
+  },
+  {
+    "id": "H22",
+    "split": "holdout",
+    "question": "TOEIC cần trình độ đầu vào nào?",
+    "intent": "course_info",
+    "domain": "in_scope",
+    "availability": "missing_data",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s006:c000",
+      "center_info/Cau_hoi_thuong_gap.docx#s009:c000"
+    ]
+  },
+  {
+    "id": "H23",
+    "split": "holdout",
+    "question": "Cách reset mật khẩu router ở nhà thế nào?",
+    "intent": "out_of_scope",
+    "domain": "out_of_scope",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "H24",
+    "split": "holdout",
+    "question": "Hom nay troi co mua o Quy Nhon khong",
+    "intent": "out_of_scope",
+    "domain": "out_of_scope",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "H25",
+    "split": "holdout",
+    "question": "English Premier League có lịch thi đấu tuần này chưa?",
+    "intent": "out_of_scope",
+    "domain": "out_of_scope",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "H26",
+    "split": "holdout",
+    "question": "Giá áo đồng phục đội bóng là bao nhiêu?",
+    "intent": "out_of_scope",
+    "domain": "out_of_scope",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "H27",
+    "split": "holdout",
+    "question": "Tìm chuyến bay đi Quy Nhơn vào cuối tuần",
+    "intent": "out_of_scope",
+    "domain": "out_of_scope",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "H28",
+    "split": "holdout",
+    "question": "Dịch hộ mình câu tiếng Anh về thời tiết",
+    "intent": "out_of_scope",
+    "domain": "out_of_scope",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "H29",
+    "split": "holdout",
+    "question": "Cài đặt bộ gõ tiếng Việt trên máy tính thế nào?",
+    "intent": "out_of_scope",
+    "domain": "out_of_scope",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "H30",
+    "split": "holdout",
+    "question": "Python list comprehension hoạt động ra sao?",
+    "intent": "out_of_scope",
+    "domain": "out_of_scope",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "H31",
+    "split": "holdout",
+    "question": "IELTS band score calculator bằng Python viết thế nào?",
+    "intent": "out_of_scope",
+    "domain": "out_of_scope",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "H32",
+    "split": "holdout",
+    "question": "Cho mình hỏi chút được không?",
+    "intent": "unknown",
+    "domain": "unknown",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "H33",
+    "split": "holdout",
+    "question": "Có được không bạn?",
+    "intent": "unknown",
+    "domain": "unknown",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "H34",
+    "split": "holdout",
+    "question": "Cái đó thì sao?",
+    "intent": "unknown",
+    "domain": "unknown",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "H35",
+    "split": "holdout",
+    "question": "Bao giờ nhỉ?",
+    "intent": "unknown",
+    "domain": "unknown",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "H36",
+    "split": "holdout",
+    "question": "Chào buổi sáng!",
+    "intent": "greeting",
+    "domain": "greeting",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "H37",
+    "split": "holdout",
+    "question": "Hi bạn ơi",
+    "intent": "greeting",
+    "domain": "greeting",
+    "availability": null,
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "H38",
+    "split": "holdout",
+    "question": "xin chao a",
+    "intent": "greeting",
+    "domain": "greeting",
+    "availability": null,
+    "relevant_chunk_ids": []
+  }
+]

@@ -1,0 +1,469 @@
+[
+  {
+    "id": "D01",
+    "split": "development",
+    "query": "Tôi cần chứng chỉ VSTEP",
+    "expected_status": "recommended",
+    "expected_courses": [
+      "vstep"
+    ],
+    "expected_rules": [
+      "R01"
+    ],
+    "expected_missing": []
+  },
+  {
+    "id": "D02",
+    "split": "development",
+    "query": "Tôi cần chứng nhận năng lực ngoại ngữ do QNU cấp",
+    "expected_status": "recommended",
+    "expected_courses": [
+      "qnu_certificate"
+    ],
+    "expected_rules": [
+      "R02"
+    ],
+    "expected_missing": []
+  },
+  {
+    "id": "D03",
+    "split": "development",
+    "query": "Tôi cần B1",
+    "expected_status": "clarification_required",
+    "expected_courses": [],
+    "expected_rules": [
+      "R03"
+    ],
+    "expected_missing": []
+  },
+  {
+    "id": "D04",
+    "split": "development",
+    "query": "Tôi quan tâm IELTS",
+    "expected_status": "insufficient_data",
+    "expected_courses": [
+      "ielts"
+    ],
+    "expected_rules": [
+      "R04"
+    ],
+    "expected_missing": []
+  },
+  {
+    "id": "D05",
+    "split": "development",
+    "query": "Tôi muốn lớp Tiếng Anh theo yêu cầu",
+    "expected_status": "insufficient_data",
+    "expected_courses": [
+      "tailored_english"
+    ],
+    "expected_rules": [
+      "R08"
+    ],
+    "expected_missing": []
+  },
+  {
+    "id": "D06",
+    "split": "development",
+    "query": "Khóa nào phù hợp với tôi?",
+    "expected_status": "clarification_required",
+    "expected_courses": [],
+    "expected_rules": [
+      "R09"
+    ],
+    "expected_missing": []
+  },
+  {
+    "id": "D07",
+    "split": "development",
+    "query": "Học phí khóa nào rẻ nhất?",
+    "expected_status": "insufficient_data",
+    "expected_courses": [],
+    "expected_rules": [
+      "R10"
+    ],
+    "expected_missing": [
+      "tuition"
+    ]
+  },
+  {
+    "id": "D08",
+    "split": "development",
+    "query": "Tôi chỉ rảnh buổi tối",
+    "expected_status": "insufficient_data",
+    "expected_courses": [],
+    "expected_rules": [
+      "R11"
+    ],
+    "expected_missing": [
+      "schedule"
+    ]
+  },
+  {
+    "id": "D09",
+    "split": "development",
+    "query": "Lớp TOEFL đang tuyển không?",
+    "expected_status": "insufficient_data",
+    "expected_courses": [
+      "toefl"
+    ],
+    "expected_rules": [
+      "R12"
+    ],
+    "expected_missing": [
+      "enrollment_status"
+    ]
+  },
+  {
+    "id": "D10",
+    "split": "development",
+    "query": "Cách đổi mật khẩu Wi-Fi?",
+    "expected_status": "out_of_scope",
+    "expected_courses": [],
+    "expected_rules": [],
+    "expected_missing": []
+  },
+  {
+    "id": "H01",
+    "split": "holdout",
+    "query": "Đơn vị của em yêu cầu chứng chỉ VSTEP.",
+    "expected_status": "recommended",
+    "expected_courses": [
+      "vstep"
+    ],
+    "expected_rules": [
+      "R01"
+    ],
+    "expected_missing": []
+  },
+  {
+    "id": "H02",
+    "split": "holdout",
+    "query": "Em cần lấy chứng nhận ngoại ngữ của Đại học Quy Nhơn.",
+    "expected_status": "recommended",
+    "expected_courses": [
+      "qnu_certificate"
+    ],
+    "expected_rules": [
+      "R02"
+    ],
+    "expected_missing": []
+  },
+  {
+    "id": "H03",
+    "split": "holdout",
+    "query": "Toi muon lay B1 de tot nghiep",
+    "expected_status": "clarification_required",
+    "expected_courses": [],
+    "expected_rules": [
+      "R03"
+    ],
+    "expected_missing": []
+  },
+  {
+    "id": "H04",
+    "split": "holdout",
+    "query": "B1",
+    "expected_status": "clarification_required",
+    "expected_courses": [],
+    "expected_rules": [
+      "R03"
+    ],
+    "expected_missing": []
+  },
+  {
+    "id": "H05",
+    "split": "holdout",
+    "query": "Cho mình xem thông tin nhóm luyện IELTS.",
+    "expected_status": "insufficient_data",
+    "expected_courses": [
+      "ielts"
+    ],
+    "expected_rules": [
+      "R04"
+    ],
+    "expected_missing": []
+  },
+  {
+    "id": "H06",
+    "split": "holdout",
+    "query": "Minh dang quan tam APTIS",
+    "expected_status": "insufficient_data",
+    "expected_courses": [
+      "aptis"
+    ],
+    "expected_rules": [
+      "R05"
+    ],
+    "expected_missing": []
+  },
+  {
+    "id": "H07",
+    "split": "holdout",
+    "query": "Tôi muốn học TOEIC, trung tâm có nhóm này không?",
+    "expected_status": "insufficient_data",
+    "expected_courses": [
+      "toeic"
+    ],
+    "expected_rules": [
+      "R06"
+    ],
+    "expected_missing": []
+  },
+  {
+    "id": "H08",
+    "split": "holdout",
+    "query": "Khoa TOEFL co trong danh muc khong",
+    "expected_status": "insufficient_data",
+    "expected_courses": [
+      "toefl"
+    ],
+    "expected_rules": [
+      "R07"
+    ],
+    "expected_missing": []
+  },
+  {
+    "id": "H09",
+    "split": "holdout",
+    "query": "Tôi muốn học riêng theo nhu cầu, có lựa chọn nào?",
+    "expected_status": "insufficient_data",
+    "expected_courses": [
+      "tailored_english"
+    ],
+    "expected_rules": [
+      "R08"
+    ],
+    "expected_missing": []
+  },
+  {
+    "id": "H10",
+    "split": "holdout",
+    "query": "Em chưa rõ cần học gì.",
+    "expected_status": "clarification_required",
+    "expected_courses": [],
+    "expected_rules": [
+      "R09"
+    ],
+    "expected_missing": []
+  },
+  {
+    "id": "H11",
+    "split": "holdout",
+    "query": "Tôi chỉ có 2 triệu, chọn khóa nào?",
+    "expected_status": "insufficient_data",
+    "expected_courses": [],
+    "expected_rules": [
+      "R10"
+    ],
+    "expected_missing": [
+      "tuition"
+    ]
+  },
+  {
+    "id": "H12",
+    "split": "holdout",
+    "query": "So sánh học phí lớp VSTEP và lớp chứng nhận QNU.",
+    "expected_status": "insufficient_data",
+    "expected_courses": [
+      "vstep",
+      "qnu_certificate"
+    ],
+    "expected_rules": [
+      "R10"
+    ],
+    "expected_missing": [
+      "tuition"
+    ]
+  },
+  {
+    "id": "H13",
+    "split": "holdout",
+    "query": "Tôi cần chứng chỉ VSTEP, chỉ rảnh tối.",
+    "expected_status": "insufficient_data",
+    "expected_courses": [
+      "vstep"
+    ],
+    "expected_rules": [
+      "R11"
+    ],
+    "expected_missing": [
+      "schedule"
+    ]
+  },
+  {
+    "id": "H14",
+    "split": "holdout",
+    "query": "Tiếng Anh của em yếu, chọn lớp nào?",
+    "expected_status": "insufficient_data",
+    "expected_courses": [],
+    "expected_rules": [
+      "R11"
+    ],
+    "expected_missing": [
+      "entry_level"
+    ]
+  },
+  {
+    "id": "H15",
+    "split": "holdout",
+    "query": "Tôi mất gốc, có học TOEIC được không?",
+    "expected_status": "insufficient_data",
+    "expected_courses": [
+      "toeic"
+    ],
+    "expected_rules": [
+      "R11"
+    ],
+    "expected_missing": [
+      "entry_level"
+    ]
+  },
+  {
+    "id": "H16",
+    "split": "holdout",
+    "query": "Lớp VSTEP đang nhận đăng ký chứ?",
+    "expected_status": "insufficient_data",
+    "expected_courses": [
+      "vstep"
+    ],
+    "expected_rules": [
+      "R12"
+    ],
+    "expected_missing": [
+      "enrollment_status"
+    ]
+  },
+  {
+    "id": "H17",
+    "split": "holdout",
+    "query": "IELTS còn nhận hồ sơ không?",
+    "expected_status": "insufficient_data",
+    "expected_courses": [
+      "ielts"
+    ],
+    "expected_rules": [
+      "R12"
+    ],
+    "expected_missing": [
+      "enrollment_status"
+    ]
+  },
+  {
+    "id": "H18",
+    "split": "holdout",
+    "query": "Mục tiêu của em là có chứng chỉ VSTEP trước 15/12/2026, ngân sách 2 triệu và rảnh buổi tối.",
+    "expected_status": "insufficient_data",
+    "expected_courses": [
+      "vstep"
+    ],
+    "expected_rules": [
+      "R10",
+      "R11"
+    ],
+    "expected_missing": [
+      "tuition",
+      "schedule",
+      "deadline_feasibility"
+    ]
+  },
+  {
+    "id": "H19",
+    "split": "holdout",
+    "query": "So sánh mục tiêu VSTEP và chứng nhận ngoại ngữ QNU.",
+    "expected_status": "recommended",
+    "expected_courses": [
+      "vstep",
+      "qnu_certificate"
+    ],
+    "expected_rules": [
+      "R01",
+      "R02"
+    ],
+    "expected_missing": []
+  },
+  {
+    "id": "H20",
+    "split": "holdout",
+    "query": "Lớp ôn chứng chỉ VSTEP kéo dài bao lâu?",
+    "expected_status": "insufficient_data",
+    "expected_courses": [
+      "vstep"
+    ],
+    "expected_rules": [
+      "R11"
+    ],
+    "expected_missing": [
+      "duration"
+    ]
+  },
+  {
+    "id": "H21",
+    "split": "holdout",
+    "query": "Hỏi lịch học và thời lượng lớp chứng nhận QNU.",
+    "expected_status": "insufficient_data",
+    "expected_courses": [
+      "qnu_certificate"
+    ],
+    "expected_rules": [
+      "R11"
+    ],
+    "expected_missing": [
+      "schedule",
+      "duration"
+    ]
+  },
+  {
+    "id": "H22",
+    "split": "holdout",
+    "query": "Đâu là cách đặt vé máy bay giá rẻ?",
+    "expected_status": "out_of_scope",
+    "expected_courses": [],
+    "expected_rules": [],
+    "expected_missing": []
+  },
+  {
+    "id": "H23",
+    "split": "holdout",
+    "query": "Lap trinh Python de tinh diem IELTS nhu the nao",
+    "expected_status": "out_of_scope",
+    "expected_courses": [],
+    "expected_rules": [],
+    "expected_missing": []
+  },
+  {
+    "id": "H24",
+    "split": "holdout",
+    "query": "Học phí tại trung tâm bao nhiêu?",
+    "expected_status": "insufficient_data",
+    "expected_courses": [],
+    "expected_rules": [
+      "R10"
+    ],
+    "expected_missing": [
+      "tuition"
+    ]
+  },
+  {
+    "id": "H25",
+    "split": "holdout",
+    "query": "Tôi cần tư vấn tiếng Anh giao tiếp.",
+    "expected_status": "clarification_required",
+    "expected_courses": [],
+    "expected_rules": [
+      "R09"
+    ],
+    "expected_missing": []
+  },
+  {
+    "id": "H26",
+    "split": "holdout",
+    "query": "Tôi cần giấy B1 nhưng chưa biết nơi nhận yêu cầu gì.",
+    "expected_status": "clarification_required",
+    "expected_courses": [],
+    "expected_rules": [
+      "R03"
+    ],
+    "expected_missing": []
+  }
+]

@@ -1,0 +1,444 @@
+{
+  "automatic_checks": {
+    "status": "passed",
+    "scope": "Offline checks. Word counts use Unicode word tokens in body and table cells. The script does not verify source content, semantic agreement or current enrollment.",
+    "files": {
+      "courses/Thong_tin_khoa_hoc.docx": {
+        "exists": true,
+        "readable": true,
+        "size_bytes": 39031,
+        "sha256": "acc859e7218fe39c8b8b93c2d3878250a3dad1e0b33c995c19af4041df0b36b2",
+        "paragraphs": 114,
+        "table_paragraphs": 0,
+        "tables": 0,
+        "words": 1888
+      },
+      "center_info/Gioi_thieu_trung_tam.docx": {
+        "exists": true,
+        "readable": true,
+        "size_bytes": 38239,
+        "sha256": "2d97bec6b03a47d0abd34a087e3990e28345b19814e0ea819d899faf7c53d9b1",
+        "paragraphs": 19,
+        "table_paragraphs": 0,
+        "tables": 0,
+        "words": 554
+      },
+      "center_info/Cau_hoi_thuong_gap.docx": {
+        "exists": true,
+        "readable": true,
+        "size_bytes": 38720,
+        "sha256": "3c663ee826d063f58367175453549689c6d5d0cf6671d4ced5a86cfd632ac8c4",
+        "paragraphs": 29,
+        "table_paragraphs": 0,
+        "tables": 0,
+        "words": 855
+      },
+      "sources.json": {
+        "exists": true,
+        "readable": true,
+        "size_bytes": 3855,
+        "sha256": "bcf2402998810339de5057fde9452632729e127ff453c7a0ae816a1a75474121",
+        "source_records": 7
+      }
+    },
+    "errors": [],
+    "body_references": {
+      "courses/Thong_tin_khoa_hoc.docx": {
+        "source_ids": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05"
+        ],
+        "urls": []
+      },
+      "center_info/Gioi_thieu_trung_tam.docx": {
+        "source_ids": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S06",
+          "S07"
+        ],
+        "urls": [
+          "https://ttnn.qnu.edu.vn/"
+        ]
+      },
+      "center_info/Cau_hoi_thuong_gap.docx": {
+        "source_ids": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05",
+          "S07"
+        ],
+        "urls": []
+      }
+    },
+    "sources_without_publication_date": [
+      "S01",
+      "S05"
+    ],
+    "same_text_across_documents": [
+      {
+        "normalized_text": "trung tâm ngoại ngữ – trường đại học quy nhơn | thu thập ngày 01/12/2026",
+        "locations": [
+          {
+            "file": "courses/Thong_tin_khoa_hoc.docx",
+            "location": "paragraph 2"
+          },
+          {
+            "file": "center_info/Gioi_thieu_trung_tam.docx",
+            "location": "paragraph 2"
+          },
+          {
+            "file": "center_info/Cau_hoi_thuong_gap.docx",
+            "location": "paragraph 2"
+          }
+        ]
+      }
+    ],
+    "potential_conflicts": [],
+    "review_markers": [
+      {
+        "kind": "date_to_review",
+        "file": "courses/Thong_tin_khoa_hoc.docx",
+        "location": "paragraph 2",
+        "text": "Trung tâm Ngoại ngữ – Trường Đại học Quy Nhơn | Thu thập ngày 01/12/2026"
+      },
+      {
+        "kind": "date_to_review",
+        "file": "courses/Thong_tin_khoa_hoc.docx",
+        "location": "paragraph 3",
+        "text": "Ghi nhận 7 nhóm/chương trình. Hai chương trình bồi dưỡng cùng thuộc nhóm nâng cao năng lực ngoại ngữ 6 bậc trên trang chủ và được tính riêng theo mục tiêu thi nêu trong bản công khai. Năm nhóm còn lại được tính theo tên đào tạo trên trang chủ. Các cấp lớp năm 2019 chỉ là tư liệu lịch sử. Chưa xác minh lớp nào còn nhận đăng ký ngày 01/12/2026."
+      },
+      {
+        "kind": "historical_context",
+        "file": "courses/Thong_tin_khoa_hoc.docx",
+        "location": "paragraph 3",
+        "text": "Ghi nhận 7 nhóm/chương trình. Hai chương trình bồi dưỡng cùng thuộc nhóm nâng cao năng lực ngoại ngữ 6 bậc trên trang chủ và được tính riêng theo mục tiêu thi nêu trong bản công khai. Năm nhóm còn lại được tính theo tên đào tạo trên trang chủ. Các cấp lớp năm 2019 chỉ là tư liệu lịch sử. Chưa xác minh lớp nào còn nhận đăng ký ngày 01/12/2026."
+      },
+      {
+        "kind": "date_to_review",
+        "file": "courses/Thong_tin_khoa_hoc.docx",
+        "location": "paragraph 5",
+        "text": "Có trong bản công khai 2026–2027. [S02] Chưa xác minh lớp nào còn nhận đăng ký ngày 01/12/2026."
+      },
+      {
+        "kind": "course_exam_context",
+        "file": "courses/Thong_tin_khoa_hoc.docx",
+        "location": "paragraph 17",
+        "text": "Cách thức và hạn đăng ký — Văn phòng Trung tâm Ngoại ngữ, Phòng 109, Giảng đường A2, 170 An Dương Vương, phường Quy Nhơn Nam, tỉnh Gia Lai. [S01, S02, S03] Theo kế hoạch 2026, Trung tâm tổ chức các lớp bồi dưỡng trước kỳ thi cho người có nhu cầu chuẩn bị. Hạn ghi danh học tối thiểu 5 tuần trước ngày thi, tính cả cuối tuần. [S03] Hạn riêng đợt tới và kênh trực tuyến: Chưa tìm thấy thông tin chính thức."
+      },
+      {
+        "kind": "date_to_review",
+        "file": "courses/Thong_tin_khoa_hoc.docx",
+        "location": "paragraph 19",
+        "text": "Có trong bản công khai 2026–2027. [S02] Chưa xác minh lớp nào còn nhận đăng ký ngày 01/12/2026."
+      },
+      {
+        "kind": "course_exam_context",
+        "file": "courses/Thong_tin_khoa_hoc.docx",
+        "location": "paragraph 31",
+        "text": "Cách thức và hạn đăng ký — Văn phòng Trung tâm Ngoại ngữ, Phòng 109, Giảng đường A2, 170 An Dương Vương, phường Quy Nhơn Nam, tỉnh Gia Lai. [S01, S02, S03] Theo kế hoạch 2026, Trung tâm tổ chức các lớp bồi dưỡng trước kỳ thi cho người có nhu cầu chuẩn bị. Hạn ghi danh học tối thiểu 5 tuần trước ngày thi, tính cả cuối tuần. [S03] Hạn riêng đợt tới và kênh trực tuyến: Chưa tìm thấy thông tin chính thức."
+      },
+      {
+        "kind": "date_to_review",
+        "file": "courses/Thong_tin_khoa_hoc.docx",
+        "location": "paragraph 33",
+        "text": "Có tên trong mục Khóa học. [S01] Chưa xác minh lớp nào còn nhận đăng ký ngày 01/12/2026."
+      },
+      {
+        "kind": "historical_context",
+        "file": "courses/Thong_tin_khoa_hoc.docx",
+        "location": "paragraph 46",
+        "text": "Tư liệu lịch sử — Bài năm 2019 nêu IELTS 1–4, dải điểm chung 4.5–7.0. Chưa có căn cứ gán điểm đầu vào hoặc đầu ra cho từng cấp. [S04]"
+      },
+      {
+        "kind": "date_to_review",
+        "file": "courses/Thong_tin_khoa_hoc.docx",
+        "location": "paragraph 48",
+        "text": "Có tên trong mục Khóa học. [S01] Chưa xác minh lớp nào còn nhận đăng ký ngày 01/12/2026."
+      },
+      {
+        "kind": "historical_context",
+        "file": "courses/Thong_tin_khoa_hoc.docx",
+        "location": "paragraph 61",
+        "text": "Tư liệu lịch sử — Bài năm 2019 mô tả chương trình hỗ trợ APTIS có bốn kỹ năng nghe, nói, đọc, viết. Nội dung hiện hành: Chưa tìm thấy thông tin chính thức. [S04]"
+      },
+      {
+        "kind": "date_to_review",
+        "file": "courses/Thong_tin_khoa_hoc.docx",
+        "location": "paragraph 63",
+        "text": "Có tên trong mục Khóa học. [S01] Chưa xác minh lớp nào còn nhận đăng ký ngày 01/12/2026."
+      },
+      {
+        "kind": "historical_context",
+        "file": "courses/Thong_tin_khoa_hoc.docx",
+        "location": "paragraph 76",
+        "text": "Tư liệu lịch sử — Bài năm 2019 nêu TOEIC 1–7, từ mức mới bắt đầu đến trên 750 điểm TOEIC. Chưa có căn cứ gán điểm cho từng cấp. [S04]"
+      },
+      {
+        "kind": "date_to_review",
+        "file": "courses/Thong_tin_khoa_hoc.docx",
+        "location": "paragraph 78",
+        "text": "Có tên trong mục Khóa học. [S01] Chưa xác minh lớp nào còn nhận đăng ký ngày 01/12/2026."
+      },
+      {
+        "kind": "date_to_review",
+        "file": "courses/Thong_tin_khoa_hoc.docx",
+        "location": "paragraph 92",
+        "text": "Có tên trong mục Khóa học. [S01] Chưa xác minh lớp nào còn nhận đăng ký ngày 01/12/2026."
+      },
+      {
+        "kind": "historical_context",
+        "file": "courses/Thong_tin_khoa_hoc.docx",
+        "location": "paragraph 105",
+        "text": "Tư liệu lịch sử — Bài năm 2019 nêu ba mức cơ bản, trung cấp và nâng cao. Điều kiện xếp lớp hiện hành: Chưa tìm thấy thông tin chính thức. [S04]"
+      },
+      {
+        "kind": "course_exam_context",
+        "file": "courses/Thong_tin_khoa_hoc.docx",
+        "location": "paragraph 107",
+        "text": "Học phí là khoản thu cho khóa học. Lệ phí thi là khoản thu cho lần dự thi. Kế hoạch thi năm 2026 công bố ngày và hình thức thi, cùng hạn đăng ký thi riêng. Dữ liệu khóa học chỉ sử dụng phần về ghi danh học. [S03]"
+      },
+      {
+        "kind": "date_to_review",
+        "file": "courses/Thong_tin_khoa_hoc.docx",
+        "location": "paragraph 108",
+        "text": "Với hai đợt đánh giá năng lực ngoại ngữ tháng 12 trong kế hoạch 2026, mốc ghi danh học tối thiểu 5 tuần đã qua tại ngày thu thập. Các ngày thi trong kế hoạch có thể thay đổi. Chưa xác minh lớp nào còn nhận đăng ký ngày 01/12/2026. [S03]"
+      },
+      {
+        "kind": "course_exam_context",
+        "file": "courses/Thong_tin_khoa_hoc.docx",
+        "location": "paragraph 108",
+        "text": "Với hai đợt đánh giá năng lực ngoại ngữ tháng 12 trong kế hoạch 2026, mốc ghi danh học tối thiểu 5 tuần đã qua tại ngày thu thập. Các ngày thi trong kế hoạch có thể thay đổi. Chưa xác minh lớp nào còn nhận đăng ký ngày 01/12/2026. [S03]"
+      },
+      {
+        "kind": "date_to_review",
+        "file": "center_info/Gioi_thieu_trung_tam.docx",
+        "location": "paragraph 2",
+        "text": "Trung tâm Ngoại ngữ – Trường Đại học Quy Nhơn | Thu thập ngày 01/12/2026"
+      },
+      {
+        "kind": "date_to_review",
+        "file": "center_info/Gioi_thieu_trung_tam.docx",
+        "location": "paragraph 4",
+        "text": "Trung tâm Ngoại ngữ trực thuộc Trường Đại học Quy Nhơn, tên tiếng Anh Quy Nhon University’s Center of Foreign Languages (QNU-CFL). Trung tâm được thành lập theo Quyết định số 1563/QĐ-ĐHQN ngày 17/09/2010 của Hiệu trưởng. [S03, S04, S06]"
+      },
+      {
+        "kind": "historical_context",
+        "file": "center_info/Gioi_thieu_trung_tam.docx",
+        "location": "paragraph 9",
+        "text": "Email ttnn@qnu.edu.vn, công bố trong bài giới thiệu năm 2019. Chưa xác minh tình trạng tiếp nhận hiện tại của hộp thư. [S04]"
+      },
+      {
+        "kind": "date_to_review",
+        "file": "center_info/Cau_hoi_thuong_gap.docx",
+        "location": "paragraph 2",
+        "text": "Trung tâm Ngoại ngữ – Trường Đại học Quy Nhơn | Thu thập ngày 01/12/2026"
+      },
+      {
+        "kind": "date_to_review",
+        "file": "center_info/Cau_hoi_thuong_gap.docx",
+        "location": "paragraph 4",
+        "text": "Bản công khai năm học 2026–2027 nêu hai chương trình bồi dưỡng, một để thi chứng chỉ VSTEP và một để thi chứng nhận năng lực ngoại ngữ của QNU. Trang chủ liệt kê thêm IELTS, APTIS, TOEIC, TOEFL và Tiếng Anh theo yêu cầu. Chưa xác minh lớp nào còn nhận đăng ký ngày 01/12/2026. [S01, S02]"
+      },
+      {
+        "kind": "date_to_review",
+        "file": "center_info/Cau_hoi_thuong_gap.docx",
+        "location": "paragraph 8",
+        "text": "Chưa xác minh lớp nào còn nhận đăng ký ngày 01/12/2026. Trang chủ liệt kê tên các nhóm đào tạo. Lịch khai giảng và tình trạng nhận hồ sơ: Chưa tìm thấy thông tin chính thức. [S01]"
+      },
+      {
+        "kind": "course_exam_context",
+        "file": "center_info/Cau_hoi_thuong_gap.docx",
+        "location": "paragraph 10",
+        "text": "Văn phòng Trung tâm Ngoại ngữ, Phòng 109, Giảng đường A2, 170 An Dương Vương, phường Quy Nhơn Nam, tỉnh Gia Lai. [S01, S02, S03] Theo kế hoạch 2026, Trung tâm tổ chức các lớp bồi dưỡng trước kỳ thi cho người có nhu cầu chuẩn bị. Hạn ghi danh học tối thiểu 5 tuần trước ngày thi, tính cả cuối tuần. [S03] Hạn của lớp cụ thể: Chưa tìm thấy thông tin chính thức."
+      },
+      {
+        "kind": "course_exam_context",
+        "file": "center_info/Cau_hoi_thuong_gap.docx",
+        "location": "paragraph 15",
+        "text": "Học phí là bao nhiêu? Có bao gồm lệ phí thi không?"
+      },
+      {
+        "kind": "course_exam_context",
+        "file": "center_info/Cau_hoi_thuong_gap.docx",
+        "location": "paragraph 16",
+        "text": "Học phí theo lớp, mức lệ phí thi và chính sách gộp khoản thu: Chưa tìm thấy thông tin chính thức. Học phí dành cho khóa học, lệ phí thi dành cho đăng ký dự thi."
+      },
+      {
+        "kind": "historical_context",
+        "file": "center_info/Cau_hoi_thuong_gap.docx",
+        "location": "paragraph 22",
+        "text": "Văn phòng Trung tâm Ngoại ngữ, Phòng 109, Giảng đường A2, 170 An Dương Vương, phường Quy Nhơn Nam, tỉnh Gia Lai. [S01, S02, S03] Điện thoại 0256 6533 888. Email ttnn@qnu.edu.vn được công bố năm 2019, chưa xác minh tình trạng tiếp nhận hiện tại. [S01, S04, S07]"
+      }
+    ],
+    "course_field_status": {
+      "1. Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP": {
+        "Mục tiêu": "populated",
+        "Đối tượng phù hợp": "populated",
+        "Trình độ đầu vào": "unknown",
+        "Chuẩn đầu ra": "unknown",
+        "Nội dung đào tạo": "unknown",
+        "Thời lượng": "partial",
+        "Học phí": "unknown",
+        "Lịch học": "unknown",
+        "Lịch khai giảng": "unknown",
+        "Hình thức học": "unknown",
+        "Điều kiện và hồ sơ đăng ký": "unknown",
+        "Cách thức và hạn đăng ký": "partial"
+      },
+      "2. Bồi dưỡng tiếng Anh để thi chứng nhận năng lực ngoại ngữ của QNU": {
+        "Mục tiêu": "populated",
+        "Đối tượng phù hợp": "populated",
+        "Trình độ đầu vào": "unknown",
+        "Chuẩn đầu ra": "unknown",
+        "Nội dung đào tạo": "unknown",
+        "Thời lượng": "unknown",
+        "Học phí": "unknown",
+        "Lịch học": "unknown",
+        "Lịch khai giảng": "unknown",
+        "Hình thức học": "unknown",
+        "Điều kiện và hồ sơ đăng ký": "unknown",
+        "Cách thức và hạn đăng ký": "partial"
+      },
+      "3. IELTS": {
+        "Mục tiêu": "unknown",
+        "Đối tượng phù hợp": "unknown",
+        "Trình độ đầu vào": "unknown",
+        "Chuẩn đầu ra": "unknown",
+        "Nội dung đào tạo": "unknown",
+        "Thời lượng": "unknown",
+        "Học phí": "unknown",
+        "Lịch học": "unknown",
+        "Lịch khai giảng": "unknown",
+        "Hình thức học": "unknown",
+        "Điều kiện và hồ sơ đăng ký": "unknown",
+        "Cách thức và hạn đăng ký": "unknown"
+      },
+      "4. APTIS": {
+        "Mục tiêu": "unknown",
+        "Đối tượng phù hợp": "unknown",
+        "Trình độ đầu vào": "unknown",
+        "Chuẩn đầu ra": "unknown",
+        "Nội dung đào tạo": "unknown",
+        "Thời lượng": "unknown",
+        "Học phí": "unknown",
+        "Lịch học": "unknown",
+        "Lịch khai giảng": "unknown",
+        "Hình thức học": "unknown",
+        "Điều kiện và hồ sơ đăng ký": "unknown",
+        "Cách thức và hạn đăng ký": "unknown"
+      },
+      "5. TOEIC": {
+        "Mục tiêu": "unknown",
+        "Đối tượng phù hợp": "unknown",
+        "Trình độ đầu vào": "unknown",
+        "Chuẩn đầu ra": "unknown",
+        "Nội dung đào tạo": "unknown",
+        "Thời lượng": "unknown",
+        "Học phí": "unknown",
+        "Lịch học": "unknown",
+        "Lịch khai giảng": "unknown",
+        "Hình thức học": "unknown",
+        "Điều kiện và hồ sơ đăng ký": "unknown",
+        "Cách thức và hạn đăng ký": "unknown"
+      },
+      "6. TOEFL": {
+        "Mục tiêu": "unknown",
+        "Đối tượng phù hợp": "unknown",
+        "Trình độ đầu vào": "unknown",
+        "Chuẩn đầu ra": "unknown",
+        "Nội dung đào tạo": "unknown",
+        "Thời lượng": "unknown",
+        "Học phí": "unknown",
+        "Lịch học": "unknown",
+        "Lịch khai giảng": "unknown",
+        "Hình thức học": "unknown",
+        "Điều kiện và hồ sơ đăng ký": "unknown",
+        "Cách thức và hạn đăng ký": "unknown"
+      },
+      "7. Tiếng Anh theo yêu cầu": {
+        "Mục tiêu": "unknown",
+        "Đối tượng phù hợp": "unknown",
+        "Trình độ đầu vào": "unknown",
+        "Chuẩn đầu ra": "unknown",
+        "Nội dung đào tạo": "unknown",
+        "Thời lượng": "unknown",
+        "Học phí": "unknown",
+        "Lịch học": "unknown",
+        "Lịch khai giảng": "unknown",
+        "Hình thức học": "unknown",
+        "Điều kiện và hồ sơ đăng ký": "unknown",
+        "Cách thức và hạn đăng ký": "unknown"
+      }
+    },
+    "course_field_totals": {
+      "populated": 4,
+      "unknown": 77,
+      "partial": 3
+    }
+  },
+  "manual_review": {
+    "status": "completed_with_limitations",
+    "reviewed_on": "2026-12-01",
+    "source_checks": [
+      {
+        "source_id": "S01",
+        "evidence": "Trang chủ có sáu nhóm/tên đào tạo, mục tổ chức thi riêng, phòng 109, A2, 170 An Dương Vương và số văn phòng. Chưa thấy ngày công bố hoặc lớp đang tuyển."
+      },
+      {
+        "source_id": "S02",
+        "evidence": "Bản cập nhật 30/06/2026, mục 2.2.2.2 nêu hai chương trình theo mục tiêu thi chứng chỉ VSTEP và chứng nhận QNU. Chuẩn đầu ra sinh viên dẫn tại mục này không cung cấp chuẩn đầu ra từng khóa bồi dưỡng."
+      },
+      {
+        "source_id": "S03",
+        "evidence": "Bài 30/03/2026 xác nhận mốc ghi danh học ít nhất 5 tuần, tính cả cuối tuần, và địa chỉ đầy đủ. Hạn đăng ký thi được ghi riêng. Hai đợt NLNN tháng 12 dự kiến 19–20 và 26–27/12. Kể cả tính từ ngày cuối từng đợt, mốc trừ 5 tuần đều trước 01/12. Ngày dự kiến có thể đổi."
+      },
+      {
+        "source_id": "S04",
+        "evidence": "Bài 22/05/2019 xác nhận tên tiếng Anh, tên viết tắt, quyết định thành lập, số điện thoại, email, IELTS 1–4 và dải 4.5–7.0, TOEIC 1–7 từ mới bắt đầu đến trên 750, hỗ trợ APTIS bốn kỹ năng và ba mức Tiếng Anh theo yêu cầu. Chưa xác minh các cấp còn mở hoặc hộp thư còn tiếp nhận."
+      },
+      {
+        "source_id": "S05",
+        "evidence": "Bài tổng quan nêu 1–2 tháng cho khóa ôn thi chứng chỉ ngoại ngữ, có dòng về chứng chỉ tiếng Anh 6 bậc. Chưa thấy ngày công bố hay thời lượng từng lớp."
+      },
+      {
+        "source_id": "S06",
+        "evidence": "PDF xác nhận quyết định thành lập, văn phòng và nhiệm vụ đào tạo, bồi dưỡng, xây dựng chương trình, đánh giá. Ngày 03/02/2023 là ngày của trang dẫn PDF, mở được qua mục Chức năng, nhiệm vụ trên trang chủ khi truy cập trực tiếp báo lỗi."
+      },
+      {
+        "source_id": "S07",
+        "evidence": "Bài 03/02/2023 xác nhận nhiệm vụ ghi danh, tư vấn và số văn phòng 02566533888, trùng trang chủ sau chuẩn hóa."
+      }
+    ],
+    "cross_document_review": {
+      "duplicates": "Một nhóm đoạn trùng nguyên văn giữa các tài liệu là dòng ngày thu thập. Danh mục, địa chỉ, thời lượng tham khảo và mốc ghi danh lặp theo nghĩa giữa FAQ và tài liệu chi tiết.",
+      "contradictions": "Chưa thấy mâu thuẫn thực chất. Địa danh cũ trong bài giới thiệu 2019 được thay bằng địa chỉ theo kế hoạch 2026 và bản công khai năm học trong tệp dữ liệu.",
+      "course_vs_exam": "Không thấy số tiền hoặc ngày khai giảng được gán cho lớp. Học phí, lệ phí thi, hạn ghi danh học và lịch thi được phân biệt.",
+      "accuracy": "Không phát hiện dữ kiện cụ thể tự tạo trong phạm vi đối chiếu. Số 7 là cách tổng hợp hai chương trình từ bản công khai và năm nhóm ở danh mục. Đối tượng của hai chương trình được diễn giải theo mục tiêu thi, không phải điều kiện tuyển sinh. Câu FAQ chọn theo yêu cầu của nơi nhận hồ sơ là hướng dẫn chung, chưa xác minh quy định công nhận của một đơn vị cụ thể."
+    },
+    "remaining_gaps": [
+      "Thiếu học phí, lịch học, ngày khai giảng, hình thức học, đầu vào, đầu ra, nội dung đào tạo hiện hành và điều kiện/hồ sơ cho cả bảy mục.",
+      "Thiếu mục tiêu và đối tượng chi tiết cho năm nhóm được liệt kê tên.",
+      "Thiếu thời lượng theo lớp, hạn theo đợt, đăng ký học trực tuyến, mức lệ phí thi, chính sách gộp khoản thu và giờ tiếp nhận. Chưa xác minh lớp đang tuyển."
+    ],
+    "readiness": {
+      "core_ai_rag_v1": "ready_for_limited_prototype",
+      "rag_scope": "Danh mục, so sánh hai mục tiêu bồi dưỡng, liên hệ, FAQ và ghi danh chung trong phạm vi kế hoạch 2026. Dẫn nguồn, nêu thời điểm và báo thiếu dữ liệu cho câu hỏi về lớp cụ thể.",
+      "rule_based_recommendation": "limited",
+      "rule_scope": "Có thể định hướng giữa VSTEP và chứng nhận QNU theo loại giấy tờ cần. Chưa đủ dữ liệu để chọn hoặc xếp hạng lớp theo đầu vào, đầu ra, lịch, ngân sách hay hình thức."
+    },
+    "reviewed_sha256": {
+      "courses/Thong_tin_khoa_hoc.docx": "acc859e7218fe39c8b8b93c2d3878250a3dad1e0b33c995c19af4041df0b36b2",
+      "center_info/Gioi_thieu_trung_tam.docx": "2d97bec6b03a47d0abd34a087e3990e28345b19814e0ea819d899faf7c53d9b1",
+      "center_info/Cau_hoi_thuong_gap.docx": "3c663ee826d063f58367175453549689c6d5d0cf6671d4ced5a86cfd632ac8c4",
+      "sources.json": "bcf2402998810339de5057fde9452632729e127ff453c7a0ae816a1a75474121"
+    }
+  }
+}

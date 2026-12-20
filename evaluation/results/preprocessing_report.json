@@ -1,0 +1,34 @@
+{
+  "before": {
+    "documents": 3,
+    "sections": 26,
+    "titled_sections": 26,
+    "words": 3297,
+    "characters": 16715,
+    "linked_sources": 7
+  },
+  "after": {
+    "documents": 3,
+    "sections": 26,
+    "titled_sections": 26,
+    "words": 3297,
+    "characters": 16715,
+    "linked_sources": 7
+  },
+  "cleaning_changes": {
+    "line_endings_normalized": 0,
+    "control_characters_removed": 0,
+    "unicode_spans_normalized": 0,
+    "fields_with_horizontal_spacing_changes": 0,
+    "fields_with_blank_line_changes": 0
+  },
+  "preserved_source_count": 7,
+  "counting_method": "Từ đếm bằng biểu thức Unicode như Document Loading. Ký tự đếm theo mã Unicode, gồm khoảng trắng và xuống dòng. Chỉ đếm content cấp tài liệu để tránh đếm lại các mục. Thao tác làm sạch được đếm ở cả content cấp tài liệu và cấp mục, cùng title.",
+  "tests": {
+    "status": "not_recorded"
+  },
+  "limitations": [
+    "URL và metadata giữ nguyên nên chuỗi Unicode bên trong các trường đó không được chuẩn hóa.",
+    "Ranh giới mục dựa trên cấu trúc do Document Loading cung cấp."
+  ]
+}

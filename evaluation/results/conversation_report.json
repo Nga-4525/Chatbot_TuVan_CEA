@@ -1,0 +1,2174 @@
+{
+  "development_scenarios": 6,
+  "holdout_scenarios": 20,
+  "evaluated_turns": 51,
+  "metrics": {
+    "context": {
+      "passed": 34,
+      "total": 34,
+      "rate": 1.0
+    },
+    "sources": {
+      "passed": 45,
+      "total": 45,
+      "rate": 1.0
+    },
+    "followup": {
+      "passed": 12,
+      "total": 12,
+      "rate": 1.0
+    },
+    "status": {
+      "passed": 15,
+      "total": 15,
+      "rate": 1.0
+    },
+    "advice": {
+      "passed": 9,
+      "total": 9,
+      "rate": 1.0
+    },
+    "profile": {
+      "passed": 19,
+      "total": 19,
+      "rate": 1.0
+    },
+    "profile_update": {
+      "passed": 17,
+      "total": 17,
+      "rate": 1.0
+    },
+    "profile_retention": {
+      "passed": 2,
+      "total": 2,
+      "rate": 1.0
+    },
+    "history": {
+      "passed": 5,
+      "total": 5,
+      "rate": 1.0
+    }
+  },
+  "unsupported_inference_cases": 0,
+  "elapsed_ms": {
+    "mean": 4.383288232573107,
+    "median": 3.2254999969154596,
+    "min": 0.06869994103908539,
+    "max": 30.797800049185753
+  },
+  "method": {
+    "metrics": "Mẫu số chỉ gồm lượt có nhãn cho tiêu chí; status đo trạng thái tư vấn hoặc lệnh.",
+    "unsupported_inference": "Đếm lượt có trường đáng lẽ null, lệch nguồn, hoặc khẳng định dữ kiện khóa học chưa xác minh.",
+    "privacy": "Báo cáo chỉ ghi câu hỏi mẫu. Demo thường không ghi lịch sử ra tệp."
+  },
+  "limitations": [
+    "Giải tham chiếu dựa trên mẫu câu và chương trình đã nêu rõ trong phiên.",
+    "Các tiêu chí được chấm trên lượt có nhãn; tập mẫu chưa bao phủ mọi cách diễn đạt.",
+    "Thuộc tính khóa học còn thiếu được giữ nguyên. Bộ nhớ chỉ lưu dữ kiện người học."
+  ],
+  "tests": {
+    "status": "passed",
+    "tests": 89,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 89
+  },
+  "cases": [
+    {
+      "id": "C07",
+      "title": "Học phí nối tiếp",
+      "turns": [
+        {
+          "query": "Cho em hỏi về lớp VSTEP",
+          "session": "a",
+          "expected": {
+            "active_course": "vstep"
+          },
+          "original_query": "Cho em hỏi về lớp VSTEP",
+          "contextualized_query": "Cho em hỏi về lớp VSTEP",
+          "status": "recommended",
+          "intent": "course_info",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "sources": true
+          },
+          "elapsed_ms": 30.7978
+        },
+        {
+          "query": "Học phí bao nhiêu?",
+          "session": "a",
+          "expected": {
+            "status": "insufficient_data",
+            "intent": "tuition",
+            "context_contains": "VSTEP",
+            "missing": "tuition"
+          },
+          "original_query": "Học phí bao nhiêu?",
+          "contextualized_query": "Học phí bao nhiêu? (Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP)",
+          "status": "insufficient_data",
+          "intent": "tuition",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "followup": true,
+            "status": true,
+            "advice": true,
+            "sources": true
+          },
+          "elapsed_ms": 4.4716
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "title": "Đăng ký nối tiếp",
+      "turns": [
+        {
+          "query": "Em cần chứng nhận ngoại ngữ của QNU",
+          "session": "a",
+          "expected": {
+            "active_course": "qnu_certificate"
+          },
+          "original_query": "Em cần chứng nhận ngoại ngữ của QNU",
+          "contextualized_query": "Em cần chứng nhận ngoại ngữ của QNU",
+          "status": "recommended",
+          "intent": "course_info",
+          "active_course": "qnu_certificate",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": "Thi lấy chứng nhận của QNU",
+            "target_certificate": "qnu_certificate",
+            "current_level": null,
+            "preferred_course": "qnu_certificate",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "qnu_certificate"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "sources": true
+          },
+          "elapsed_ms": 3.7584
+        },
+        {
+          "query": "Đăng ký ở đâu?",
+          "session": "a",
+          "expected": {
+            "active_course": "qnu_certificate",
+            "intent": "registration",
+            "context_contains": "chứng nhận năng lực ngoại ngữ của QNU"
+          },
+          "original_query": "Đăng ký ở đâu?",
+          "contextualized_query": "Đăng ký ở đâu? (Bồi dưỡng tiếng Anh để thi chứng nhận năng lực ngoại ngữ của QNU)",
+          "status": "recommended",
+          "intent": "registration",
+          "active_course": "qnu_certificate",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": "Thi lấy chứng nhận của QNU",
+            "target_certificate": "qnu_certificate",
+            "current_level": null,
+            "preferred_course": "qnu_certificate",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "qnu_certificate"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "followup": true,
+            "sources": true
+          },
+          "elapsed_ms": 5.7568
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "title": "Chọn VSTEP sau B1",
+      "turns": [
+        {
+          "query": "Mình muốn lấy B1",
+          "session": "a",
+          "expected": {
+            "status": "clarification_required",
+            "pending_kind": "certificate"
+          },
+          "original_query": "Mình muốn lấy B1",
+          "contextualized_query": "Mình muốn lấy B1",
+          "status": "clarification_required",
+          "intent": "unknown",
+          "active_course": null,
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": "b1",
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": null,
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": {
+            "kind": "certificate",
+            "text": "Nơi tiếp nhận yêu cầu chứng chỉ VSTEP hay chứng nhận năng lực ngoại ngữ do QNU cấp?"
+          },
+          "recommended_courses": [],
+          "source_ids": [
+            "S02"
+          ],
+          "checks": {
+            "followup": true,
+            "status": true,
+            "sources": true
+          },
+          "elapsed_ms": 2.5245
+        },
+        {
+          "query": "VSTEP",
+          "session": "a",
+          "expected": {
+            "active_course": "vstep",
+            "status": "recommended",
+            "profile": {
+              "target_certificate": "vstep",
+              "current_level": null
+            }
+          },
+          "original_query": "VSTEP",
+          "contextualized_query": "VSTEP",
+          "status": "recommended",
+          "intent": "course_info",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": "b1",
+            "target_certificate": "vstep",
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "profile": true,
+            "context": true,
+            "status": true,
+            "advice": true,
+            "profile_update": true,
+            "sources": true
+          },
+          "elapsed_ms": 2.4899
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "title": "Chọn QNU sau B1",
+      "turns": [
+        {
+          "query": "Toi can B1",
+          "session": "a",
+          "expected": {
+            "pending_kind": "certificate"
+          },
+          "original_query": "Toi can B1",
+          "contextualized_query": "Toi can B1",
+          "status": "clarification_required",
+          "intent": "unknown",
+          "active_course": null,
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": "b1",
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": null,
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": {
+            "kind": "certificate",
+            "text": "Nơi tiếp nhận yêu cầu chứng chỉ VSTEP hay chứng nhận năng lực ngoại ngữ do QNU cấp?"
+          },
+          "recommended_courses": [],
+          "source_ids": [
+            "S02"
+          ],
+          "checks": {
+            "followup": true,
+            "sources": true
+          },
+          "elapsed_ms": 1.2613
+        },
+        {
+          "query": "QNU",
+          "session": "a",
+          "expected": {
+            "active_course": "qnu_certificate",
+            "status": "recommended",
+            "profile": {
+              "target_certificate": "qnu_certificate"
+            }
+          },
+          "original_query": "QNU",
+          "contextualized_query": "QNU (Bồi dưỡng tiếng Anh để thi chứng nhận năng lực ngoại ngữ của QNU)",
+          "status": "recommended",
+          "intent": "course_info",
+          "active_course": "qnu_certificate",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": "b1",
+            "target_certificate": "qnu_certificate",
+            "current_level": null,
+            "preferred_course": "qnu_certificate",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "qnu_certificate"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S01"
+          ],
+          "checks": {
+            "profile": true,
+            "context": true,
+            "status": true,
+            "advice": true,
+            "profile_update": true,
+            "sources": true
+          },
+          "elapsed_ms": 3.5213
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "title": "Tích lũy hồ sơ",
+      "turns": [
+        {
+          "query": "Tôi muốn thi VSTEP",
+          "session": "a",
+          "expected": {
+            "active_course": "vstep"
+          },
+          "original_query": "Tôi muốn thi VSTEP",
+          "contextualized_query": "Tôi muốn thi VSTEP",
+          "status": "recommended",
+          "intent": "course_info",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": "Thi VSTEP",
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "sources": true
+          },
+          "elapsed_ms": 3.0416
+        },
+        {
+          "query": "Ngân sách 3 triệu",
+          "session": "a",
+          "expected": {
+            "profile": {
+              "budget": "3 triệu",
+              "goal": "Thi VSTEP"
+            }
+          },
+          "original_query": "Ngân sách 3 triệu",
+          "contextualized_query": "Ngân sách 3 triệu (Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP)",
+          "status": "insufficient_data",
+          "intent": "course_info",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": "Thi VSTEP",
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": "3 triệu",
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "profile": true,
+            "profile_update": true,
+            "sources": true
+          },
+          "elapsed_ms": 3.2575
+        },
+        {
+          "query": "Mình chỉ rảnh cuối tuần",
+          "session": "a",
+          "expected": {
+            "profile": {
+              "budget": "3 triệu",
+              "available_time": "cuoi tuan",
+              "goal": "Thi VSTEP"
+            }
+          },
+          "original_query": "Mình chỉ rảnh cuối tuần",
+          "contextualized_query": "Mình chỉ rảnh cuối tuần (Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP)",
+          "status": "insufficient_data",
+          "intent": "course_info",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": "Thi VSTEP",
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": "3 triệu",
+            "available_time": "cuoi tuan",
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "profile": true,
+            "profile_update": true,
+            "sources": true
+          },
+          "elapsed_ms": 10.899
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "title": "Đổi sang nhóm IELTS",
+      "turns": [
+        {
+          "query": "Tôi cần chứng chỉ VSTEP",
+          "session": "a",
+          "expected": {
+            "profile": {
+              "target_certificate": "vstep"
+            }
+          },
+          "original_query": "Tôi cần chứng chỉ VSTEP",
+          "contextualized_query": "Tôi cần chứng chỉ VSTEP",
+          "status": "recommended",
+          "intent": "course_info",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": "Thi chứng chỉ VSTEP",
+            "target_certificate": "vstep",
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "profile": true,
+            "profile_update": true,
+            "sources": true
+          },
+          "elapsed_ms": 3.2019
+        },
+        {
+          "query": "Không muốn thi VSTEP nữa, chuyển sang IELTS",
+          "session": "a",
+          "expected": {
+            "active_course": "ielts",
+            "status": "insufficient_data",
+            "profile": {
+              "target_certificate": null,
+              "goal": null
+            }
+          },
+          "original_query": "Không muốn thi VSTEP nữa, chuyển sang IELTS",
+          "contextualized_query": "Không muốn thi VSTEP nữa, chuyển sang IELTS",
+          "status": "insufficient_data",
+          "intent": "course_info",
+          "active_course": "ielts",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "ielts",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "ielts"
+          ],
+          "source_ids": [
+            "S01",
+            "S04"
+          ],
+          "checks": {
+            "profile": true,
+            "context": true,
+            "status": true,
+            "advice": true,
+            "profile_update": true,
+            "sources": true
+          },
+          "elapsed_ms": 3.6712
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "title": "Đổi sang chứng nhận QNU",
+      "turns": [
+        {
+          "query": "Em cần chứng chỉ VSTEP",
+          "session": "a",
+          "expected": {
+            "active_course": "vstep"
+          },
+          "original_query": "Em cần chứng chỉ VSTEP",
+          "contextualized_query": "Em cần chứng chỉ VSTEP",
+          "status": "recommended",
+          "intent": "course_info",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": "Thi chứng chỉ VSTEP",
+            "target_certificate": "vstep",
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "sources": true
+          },
+          "elapsed_ms": 3.6483
+        },
+        {
+          "query": "Em chuyển sang học để lấy chứng nhận của QNU",
+          "session": "a",
+          "expected": {
+            "active_course": "qnu_certificate",
+            "profile": {
+              "target_certificate": null
+            }
+          },
+          "original_query": "Em chuyển sang học để lấy chứng nhận của QNU",
+          "contextualized_query": "Em chuyển sang học để lấy chứng nhận của QNU",
+          "status": "recommended",
+          "intent": "unknown",
+          "active_course": "qnu_certificate",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "qnu_certificate",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "qnu_certificate"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S01"
+          ],
+          "checks": {
+            "profile": true,
+            "context": true,
+            "profile_update": true,
+            "sources": true
+          },
+          "elapsed_ms": 15.1191
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "title": "Sửa ngân sách",
+      "turns": [
+        {
+          "query": "VSTEP",
+          "session": "a",
+          "expected": {
+            "active_course": "vstep"
+          },
+          "original_query": "VSTEP",
+          "contextualized_query": "VSTEP",
+          "status": "recommended",
+          "intent": "course_info",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "sources": true
+          },
+          "elapsed_ms": 8.4478
+        },
+        {
+          "query": "Ngân sách 2 triệu",
+          "session": "a",
+          "expected": {
+            "profile": {
+              "budget": "2 triệu"
+            }
+          },
+          "original_query": "Ngân sách 2 triệu",
+          "contextualized_query": "Ngân sách 2 triệu (Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP)",
+          "status": "insufficient_data",
+          "intent": "course_info",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": "2 triệu",
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "profile": true,
+            "profile_update": true,
+            "sources": true
+          },
+          "elapsed_ms": 7.9257
+        },
+        {
+          "query": "Ngân sách 4 triệu",
+          "session": "a",
+          "expected": {
+            "profile": {
+              "budget": "4 triệu"
+            }
+          },
+          "original_query": "Ngân sách 4 triệu",
+          "contextualized_query": "Ngân sách 4 triệu (Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP)",
+          "status": "insufficient_data",
+          "intent": "course_info",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": "4 triệu",
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "profile": true,
+            "profile_update": true,
+            "sources": true
+          },
+          "elapsed_ms": 6.7009
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "title": "Sửa trình độ",
+      "turns": [
+        {
+          "query": "TOEIC",
+          "session": "a",
+          "expected": {
+            "active_course": "toeic"
+          },
+          "original_query": "TOEIC",
+          "contextualized_query": "TOEIC",
+          "status": "insufficient_data",
+          "intent": "course_info",
+          "active_course": "toeic",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "toeic",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "toeic"
+          ],
+          "source_ids": [
+            "S01",
+            "S04"
+          ],
+          "checks": {
+            "context": true,
+            "sources": true
+          },
+          "elapsed_ms": 2.549
+        },
+        {
+          "query": "Hiện tại A1",
+          "session": "a",
+          "expected": {
+            "profile": {
+              "current_level": "A1"
+            }
+          },
+          "original_query": "Hiện tại A1",
+          "contextualized_query": "Hiện tại A1 (TOEIC)",
+          "status": "insufficient_data",
+          "intent": "course_info",
+          "active_course": "toeic",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": "A1",
+            "preferred_course": "toeic",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "toeic"
+          ],
+          "source_ids": [
+            "S01",
+            "S04",
+            "S05"
+          ],
+          "checks": {
+            "profile": true,
+            "profile_update": true,
+            "sources": true
+          },
+          "elapsed_ms": 7.592
+        },
+        {
+          "query": "Trình độ hiện tại A2",
+          "session": "a",
+          "expected": {
+            "profile": {
+              "current_level": "A2"
+            }
+          },
+          "original_query": "Trình độ hiện tại A2",
+          "contextualized_query": "Trình độ hiện tại A2 (TOEIC)",
+          "status": "insufficient_data",
+          "intent": "course_info",
+          "active_course": "toeic",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": "A2",
+            "preferred_course": "toeic",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "toeic"
+          ],
+          "source_ids": [
+            "S01",
+            "S04",
+            "S05"
+          ],
+          "checks": {
+            "profile": true,
+            "profile_update": true,
+            "sources": true
+          },
+          "elapsed_ms": 6.326
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "title": "Ngoài phạm vi giữa cuộc trò chuyện",
+      "turns": [
+        {
+          "query": "VSTEP",
+          "session": "a",
+          "expected": {
+            "active_course": "vstep"
+          },
+          "original_query": "VSTEP",
+          "contextualized_query": "VSTEP",
+          "status": "recommended",
+          "intent": "course_info",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "sources": true
+          },
+          "elapsed_ms": 3.5429
+        },
+        {
+          "query": "Đăng ký tài khoản đổi mật khẩu Wi-Fi",
+          "session": "a",
+          "expected": {
+            "status": "out_of_scope",
+            "active_course": "vstep",
+            "same": true,
+            "profile": {
+              "budget": null
+            }
+          },
+          "original_query": "Đăng ký tài khoản đổi mật khẩu Wi-Fi",
+          "contextualized_query": "Đăng ký tài khoản đổi mật khẩu Wi-Fi",
+          "status": "out_of_scope",
+          "intent": "out_of_scope",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [],
+          "source_ids": [],
+          "checks": {
+            "profile": true,
+            "context": true,
+            "status": true,
+            "profile_retention": true
+          },
+          "elapsed_ms": 0.1375
+        },
+        {
+          "query": "Học phí?",
+          "session": "a",
+          "expected": {
+            "intent": "tuition",
+            "context_contains": "VSTEP"
+          },
+          "original_query": "Học phí?",
+          "contextualized_query": "Học phí? (Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP)",
+          "status": "insufficient_data",
+          "intent": "tuition",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "followup": true,
+            "sources": true
+          },
+          "elapsed_ms": 3.1037
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "title": "Không dấu",
+      "turns": [
+        {
+          "query": "Toi muon hoc TOEFL",
+          "session": "a",
+          "expected": {
+            "active_course": "toefl"
+          },
+          "original_query": "Toi muon hoc TOEFL",
+          "contextualized_query": "Toi muon hoc TOEFL",
+          "status": "insufficient_data",
+          "intent": "course_info",
+          "active_course": "toefl",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "toefl",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "toefl"
+          ],
+          "source_ids": [
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "sources": true
+          },
+          "elapsed_ms": 2.9192
+        },
+        {
+          "query": "Dang ky o dau",
+          "session": "a",
+          "expected": {
+            "context_contains": "TOEFL",
+            "intent": "registration"
+          },
+          "original_query": "Dang ky o dau",
+          "contextualized_query": "Dang ky o dau (TOEFL)",
+          "status": "insufficient_data",
+          "intent": "registration",
+          "active_course": "toefl",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "toefl",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "toefl"
+          ],
+          "source_ids": [
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "followup": true,
+            "sources": true
+          },
+          "elapsed_ms": 3.0892
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "title": "Tham chiếu mơ hồ",
+      "turns": [
+        {
+          "query": "Cái đó bao nhiêu?",
+          "session": "a",
+          "expected": {
+            "status": "clarification_required",
+            "pending_kind": "reference",
+            "same": true,
+            "active_course": null
+          },
+          "original_query": "Cái đó bao nhiêu?",
+          "contextualized_query": "Cái đó bao nhiêu?",
+          "status": "clarification_required",
+          "intent": "unknown",
+          "active_course": null,
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": null,
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": {
+            "kind": "reference",
+            "text": "Bạn muốn hỏi thông tin gì và về chương trình nào?"
+          },
+          "recommended_courses": [],
+          "source_ids": [],
+          "checks": {
+            "context": true,
+            "followup": true,
+            "status": true
+          },
+          "elapsed_ms": 1.0754
+        },
+        {
+          "query": "APTIS",
+          "session": "a",
+          "expected": {
+            "active_course": "aptis",
+            "status": "insufficient_data"
+          },
+          "original_query": "APTIS",
+          "contextualized_query": "APTIS",
+          "status": "insufficient_data",
+          "intent": "course_info",
+          "active_course": "aptis",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "aptis",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "aptis"
+          ],
+          "source_ids": [
+            "S01",
+            "S04"
+          ],
+          "checks": {
+            "context": true,
+            "status": true,
+            "advice": true,
+            "sources": true
+          },
+          "elapsed_ms": 5.6474
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "title": "Tham chiếu sau học phí",
+      "turns": [
+        {
+          "query": "VSTEP",
+          "session": "a",
+          "expected": {
+            "active_course": "vstep"
+          },
+          "original_query": "VSTEP",
+          "contextualized_query": "VSTEP",
+          "status": "recommended",
+          "intent": "course_info",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "sources": true
+          },
+          "elapsed_ms": 3.3413
+        },
+        {
+          "query": "Học phí?",
+          "session": "a",
+          "expected": {
+            "intent": "tuition"
+          },
+          "original_query": "Học phí?",
+          "contextualized_query": "Học phí? (Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP)",
+          "status": "insufficient_data",
+          "intent": "tuition",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "followup": true,
+            "sources": true
+          },
+          "elapsed_ms": 4.1231
+        },
+        {
+          "query": "Cái đó bao nhiêu?",
+          "session": "a",
+          "expected": {
+            "intent": "tuition",
+            "status": "insufficient_data",
+            "context_contains": "VSTEP",
+            "missing": "tuition"
+          },
+          "original_query": "Cái đó bao nhiêu?",
+          "contextualized_query": "Học phí chương trình Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP? (Cái đó bao nhiêu?)",
+          "status": "insufficient_data",
+          "intent": "tuition",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "followup": true,
+            "status": true,
+            "advice": true,
+            "sources": true
+          },
+          "elapsed_ms": 3.2255
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "title": "So sánh giữ cặp",
+      "turns": [
+        {
+          "query": "So sánh VSTEP và chứng nhận QNU",
+          "session": "a",
+          "expected": {
+            "status": "recommended",
+            "pair": [
+              "vstep",
+              "qnu_certificate"
+            ]
+          },
+          "original_query": "So sánh VSTEP và chứng nhận QNU",
+          "contextualized_query": "So sánh VSTEP và chứng nhận QNU",
+          "status": "recommended",
+          "intent": "comparison",
+          "active_course": null,
+          "comparison_courses": [
+            "vstep",
+            "qnu_certificate"
+          ],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": null,
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep",
+            "qnu_certificate"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "status": true,
+            "advice": true,
+            "sources": true
+          },
+          "elapsed_ms": 2.9776
+        },
+        {
+          "query": "Hai chương trình này khác nhau thế nào?",
+          "session": "a",
+          "expected": {
+            "intent": "comparison",
+            "context_contains": "VSTEP",
+            "pair": [
+              "vstep",
+              "qnu_certificate"
+            ],
+            "status": "recommended"
+          },
+          "original_query": "Hai chương trình này khác nhau thế nào?",
+          "contextualized_query": "Hai chương trình này khác nhau thế nào? (Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP và Bồi dưỡng tiếng Anh để thi chứng nhận năng lực ngoại ngữ của QNU)",
+          "status": "recommended",
+          "intent": "comparison",
+          "active_course": null,
+          "comparison_courses": [
+            "vstep",
+            "qnu_certificate"
+          ],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": null,
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep",
+            "qnu_certificate"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "followup": true,
+            "status": true,
+            "advice": true,
+            "sources": true
+          },
+          "elapsed_ms": 5.2556
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "title": "Quên một trường",
+      "turns": [
+        {
+          "query": "VSTEP",
+          "session": "a",
+          "expected": {
+            "active_course": "vstep"
+          },
+          "original_query": "VSTEP",
+          "contextualized_query": "VSTEP",
+          "status": "recommended",
+          "intent": "course_info",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "sources": true
+          },
+          "elapsed_ms": 2.4935
+        },
+        {
+          "query": "Ngân sách 2 triệu",
+          "session": "a",
+          "expected": {
+            "profile": {
+              "budget": "2 triệu"
+            }
+          },
+          "original_query": "Ngân sách 2 triệu",
+          "contextualized_query": "Ngân sách 2 triệu (Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP)",
+          "status": "insufficient_data",
+          "intent": "course_info",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": "2 triệu",
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "profile": true,
+            "profile_update": true,
+            "sources": true
+          },
+          "elapsed_ms": 2.9123
+        },
+        {
+          "query": "Hãy xóa ngân sách",
+          "session": "a",
+          "expected": {
+            "status": "forgotten",
+            "history_length": 0,
+            "profile": {
+              "budget": null,
+              "preferred_course": "vstep"
+            }
+          },
+          "original_query": "Hãy xóa ngân sách",
+          "contextualized_query": "Hãy xóa ngân sách",
+          "status": "forgotten",
+          "intent": "unknown",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [],
+          "source_ids": [],
+          "checks": {
+            "profile": true,
+            "status": true,
+            "history": true,
+            "profile_update": true
+          },
+          "elapsed_ms": 0.0687
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "title": "Đặt lại bằng ngôn ngữ tự nhiên",
+      "turns": [
+        {
+          "query": "Tôi cần chứng chỉ VSTEP",
+          "session": "a",
+          "expected": {
+            "active_course": "vstep"
+          },
+          "original_query": "Tôi cần chứng chỉ VSTEP",
+          "contextualized_query": "Tôi cần chứng chỉ VSTEP",
+          "status": "recommended",
+          "intent": "course_info",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": "Thi chứng chỉ VSTEP",
+            "target_certificate": "vstep",
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "sources": true
+          },
+          "elapsed_ms": 3.391
+        },
+        {
+          "query": "Xóa toàn bộ bộ nhớ",
+          "session": "a",
+          "expected": {
+            "status": "reset",
+            "history_length": 0,
+            "active_course": null,
+            "profile": {
+              "target_certificate": null
+            }
+          },
+          "original_query": "Xóa toàn bộ bộ nhớ",
+          "contextualized_query": "Xóa toàn bộ bộ nhớ",
+          "status": "reset",
+          "intent": "unknown",
+          "active_course": null,
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": null,
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [],
+          "source_ids": [],
+          "checks": {
+            "profile": true,
+            "context": true,
+            "status": true,
+            "history": true,
+            "profile_update": true
+          },
+          "elapsed_ms": 0.0779
+        },
+        {
+          "query": "Đăng ký ở đâu?",
+          "session": "a",
+          "expected": {
+            "same": true,
+            "active_course": null
+          },
+          "original_query": "Đăng ký ở đâu?",
+          "contextualized_query": "Đăng ký ở đâu?",
+          "status": "clarification_required",
+          "intent": "registration",
+          "active_course": null,
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": null,
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": {
+            "kind": "goal",
+            "text": "Bạn cần loại chứng chỉ hoặc chứng nhận nào, hay đang quan tâm nhóm khóa học nào?"
+          },
+          "recommended_courses": [],
+          "source_ids": [],
+          "checks": {
+            "context": true
+          },
+          "elapsed_ms": 0.2647
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "title": "Hai phiên xen kẽ",
+      "turns": [
+        {
+          "query": "VSTEP",
+          "session": "a",
+          "expected": {
+            "active_course": "vstep"
+          },
+          "original_query": "VSTEP",
+          "contextualized_query": "VSTEP",
+          "status": "recommended",
+          "intent": "course_info",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "sources": true
+          },
+          "elapsed_ms": 2.4921
+        },
+        {
+          "query": "IELTS",
+          "session": "b",
+          "expected": {
+            "active_course": "ielts"
+          },
+          "original_query": "IELTS",
+          "contextualized_query": "IELTS",
+          "status": "insufficient_data",
+          "intent": "course_info",
+          "active_course": "ielts",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "ielts",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "ielts"
+          ],
+          "source_ids": [
+            "S01",
+            "S04"
+          ],
+          "checks": {
+            "context": true,
+            "sources": true
+          },
+          "elapsed_ms": 2.5775
+        },
+        {
+          "query": "Học phí?",
+          "session": "a",
+          "expected": {
+            "active_course": "vstep",
+            "context_contains": "VSTEP"
+          },
+          "original_query": "Học phí?",
+          "contextualized_query": "Học phí? (Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP)",
+          "status": "insufficient_data",
+          "intent": "tuition",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "sources": true
+          },
+          "elapsed_ms": 3.7084
+        },
+        {
+          "query": "Đăng ký ở đâu?",
+          "session": "b",
+          "expected": {
+            "active_course": "ielts",
+            "context_contains": "IELTS"
+          },
+          "original_query": "Đăng ký ở đâu?",
+          "contextualized_query": "Đăng ký ở đâu? (IELTS)",
+          "status": "insufficient_data",
+          "intent": "registration",
+          "active_course": "ielts",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "ielts",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "ielts"
+          ],
+          "source_ids": [
+            "S01",
+            "S04"
+          ],
+          "checks": {
+            "context": true,
+            "sources": true
+          },
+          "elapsed_ms": 2.9215
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "title": "Giới hạn hai lượt",
+      "turns": [
+        {
+          "query": "TOEFL",
+          "session": "a",
+          "expected": {
+            "history_length": 1
+          },
+          "original_query": "TOEFL",
+          "contextualized_query": "TOEFL",
+          "status": "insufficient_data",
+          "intent": "course_info",
+          "active_course": "toefl",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "toefl",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "toefl"
+          ],
+          "source_ids": [
+            "S01"
+          ],
+          "checks": {
+            "history": true,
+            "sources": true
+          },
+          "elapsed_ms": 4.188
+        },
+        {
+          "query": "Học phí?",
+          "session": "a",
+          "expected": {
+            "history_length": 2
+          },
+          "original_query": "Học phí?",
+          "contextualized_query": "Học phí? (TOEFL)",
+          "status": "insufficient_data",
+          "intent": "tuition",
+          "active_course": "toefl",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "toefl",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "toefl"
+          ],
+          "source_ids": [
+            "S01"
+          ],
+          "checks": {
+            "history": true,
+            "sources": true
+          },
+          "elapsed_ms": 3.4813
+        },
+        {
+          "query": "Tôi chỉ rảnh buổi tối",
+          "session": "a",
+          "expected": {
+            "history_length": 2,
+            "profile": {
+              "available_time": "buoi toi",
+              "preferred_course": "toefl"
+            }
+          },
+          "original_query": "Tôi chỉ rảnh buổi tối",
+          "contextualized_query": "Tôi chỉ rảnh buổi tối (TOEFL)",
+          "status": "insufficient_data",
+          "intent": "course_info",
+          "active_course": "toefl",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": null,
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "toefl",
+            "budget": null,
+            "available_time": "buoi toi",
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "toefl"
+          ],
+          "source_ids": [
+            "S01",
+            "S05"
+          ],
+          "checks": {
+            "profile": true,
+            "history": true,
+            "profile_update": true,
+            "sources": true
+          },
+          "elapsed_ms": 3.2159
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "title": "Thu thập hạn cá nhân",
+      "turns": [
+        {
+          "query": "Tôi cần chứng chỉ VSTEP",
+          "session": "a",
+          "expected": {
+            "profile": {
+              "target_certificate": "vstep"
+            }
+          },
+          "original_query": "Tôi cần chứng chỉ VSTEP",
+          "contextualized_query": "Tôi cần chứng chỉ VSTEP",
+          "status": "recommended",
+          "intent": "course_info",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": "Thi chứng chỉ VSTEP",
+            "target_certificate": "vstep",
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "profile": true,
+            "profile_update": true,
+            "sources": true
+          },
+          "elapsed_ms": 2.9356
+        },
+        {
+          "query": "Tôi cần trước ngày 12/12/2026",
+          "session": "a",
+          "expected": {
+            "status": "insufficient_data",
+            "profile": {
+              "deadline": "12/12/2026"
+            },
+            "missing": "deadline_feasibility"
+          },
+          "original_query": "Tôi cần trước ngày 12/12/2026",
+          "contextualized_query": "Tôi cần trước ngày 12/12/2026 (Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP)",
+          "status": "insufficient_data",
+          "intent": "course_info",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": "Thi chứng chỉ VSTEP",
+            "target_certificate": "vstep",
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": "12/12/2026"
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "profile": true,
+            "followup": true,
+            "status": true,
+            "advice": true,
+            "profile_update": true,
+            "sources": true
+          },
+          "elapsed_ms": 7.1803
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "title": "Chào giữa phiên",
+      "turns": [
+        {
+          "query": "Tôi muốn thi VSTEP",
+          "session": "a",
+          "expected": {
+            "active_course": "vstep"
+          },
+          "original_query": "Tôi muốn thi VSTEP",
+          "contextualized_query": "Tôi muốn thi VSTEP",
+          "status": "recommended",
+          "intent": "course_info",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": "Thi VSTEP",
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "sources": true
+          },
+          "elapsed_ms": 3.0253
+        },
+        {
+          "query": "Chào bạn",
+          "session": "a",
+          "expected": {
+            "status": "greeting",
+            "active_course": "vstep",
+            "profile": {
+              "goal": "Thi VSTEP"
+            }
+          },
+          "original_query": "Chào bạn",
+          "contextualized_query": "Chào bạn",
+          "status": "greeting",
+          "intent": "greeting",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": "Thi VSTEP",
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [],
+          "source_ids": [],
+          "checks": {
+            "profile": true,
+            "context": true,
+            "status": true,
+            "profile_retention": true
+          },
+          "elapsed_ms": 0.0748
+        },
+        {
+          "query": "Lịch học thế nào?",
+          "session": "a",
+          "expected": {
+            "context_contains": "VSTEP",
+            "missing": "schedule"
+          },
+          "original_query": "Lịch học thế nào?",
+          "contextualized_query": "Lịch học thế nào? (Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP)",
+          "status": "insufficient_data",
+          "intent": "schedule",
+          "active_course": "vstep",
+          "comparison_courses": [],
+          "learner_profile": {
+            "goal": "Thi VSTEP",
+            "target_certificate": null,
+            "current_level": null,
+            "preferred_course": "vstep",
+            "budget": null,
+            "available_time": null,
+            "deadline": null
+          },
+          "pending_question": null,
+          "recommended_courses": [
+            "vstep"
+          ],
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05",
+            "S01"
+          ],
+          "checks": {
+            "context": true,
+            "followup": true,
+            "sources": true
+          },
+          "elapsed_ms": 3.1389
+        }
+      ]
+    }
+  ]
+}

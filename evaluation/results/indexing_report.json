@@ -1,0 +1,120 @@
+{
+  "chunk_count": 31,
+  "vocabulary_size": 1174,
+  "matrix_shape": [
+    31,
+    1174
+  ],
+  "nonzero_elements": 4247,
+  "sparsity_percent": 88.3305,
+  "matrix_format": "csr",
+  "matrix_dtype": "float32",
+  "empty_vector_chunk_ids": [],
+  "chunks_sha256": "664b682c5a560550303f6cdcf9fdb4cb3171ddfa65d7698f861c4aee294f46f7",
+  "tfidf_config": {
+    "analyzer": "word",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "lowercase": true,
+    "strip_accents": null,
+    "min_df": 1,
+    "max_df": 1.0,
+    "sublinear_tf": true,
+    "norm": "l2",
+    "dtype": "float32"
+  },
+  "index_file_sizes_bytes": {
+    "vectorizer.joblib": 10525,
+    "vectors.npz": 10548,
+    "index_metadata.json": 158055
+  },
+  "build_seconds": 0.197825,
+  "tests": {
+    "status": "not_recorded"
+  },
+  "examples": [
+    {
+      "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+      "section_title": "1. Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP",
+      "terms": [
+        {
+          "term": "chứng chỉ",
+          "weight": 0.180734
+        },
+        {
+          "term": "chỉ",
+          "weight": 0.143541
+        },
+        {
+          "term": "bậc",
+          "weight": 0.138243
+        },
+        {
+          "term": "bị thi",
+          "weight": 0.138243
+        },
+        {
+          "term": "thi chứng",
+          "weight": 0.138082
+        },
+        {
+          "term": "chỉ vstep",
+          "weight": 0.126432
+        },
+        {
+          "term": "vstep",
+          "weight": 0.11727
+        },
+        {
+          "term": "chứng",
+          "weight": 0.115584
+        }
+      ]
+    },
+    {
+      "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s003:c000",
+      "section_title": "2. Bồi dưỡng tiếng Anh để thi chứng nhận năng lực ngoại ngữ của QNU",
+      "terms": [
+        {
+          "term": "chứng nhận",
+          "weight": 0.134949
+        },
+        {
+          "term": "nhận năng",
+          "weight": 0.117382
+        },
+        {
+          "term": "bị",
+          "weight": 0.1022
+        },
+        {
+          "term": "chuẩn bị",
+          "weight": 0.1022
+        },
+        {
+          "term": "có nhu",
+          "weight": 0.101926
+        },
+        {
+          "term": "của qnu",
+          "weight": 0.101926
+        },
+        {
+          "term": "người có",
+          "weight": 0.101926
+        },
+        {
+          "term": "nhu",
+          "weight": 0.101926
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Bộ tách từ mặc định tách theo từ tố Unicode, không phân đoạn từ ghép tiếng Việt theo nghĩa.",
+    "N-gram không tự xác định nội dung hiện hành. Ngữ cảnh lịch sử và metadata ngày được giữ.",
+    "Checksum phát hiện sai lệch tệp; joblib chỉ dùng với chỉ mục tin cậy do dự án tạo."
+  ]
+}

@@ -1,0 +1,1283 @@
+{
+  "top_k": 3,
+  "min_score": 0.1,
+  "chunk_count": 31,
+  "chunks_sha256": "664b682c5a560550303f6cdcf9fdb4cb3171ddfa65d7698f861c4aee294f46f7",
+  "question_count": 28,
+  "metric_notes": {
+    "precision_at_3": "Số chunk đúng chia 3, kể cả khi trả ít hơn 3.",
+    "mrr": "Nghịch đảo hạng kết quả liên quan đầu tiên trong toàn bộ danh sách vượt ngưỡng.",
+    "missing_data": "Nhãn mô tả bằng chứng rằng dữ liệu còn thiếu, không phải câu trả lời cho thông tin đó.",
+    "out_of_scope": "Mọi chunk trả về đều tính là dương tính giả.",
+    "timing": "Đo Top-3 sau khi đã tải chỉ mục. Không gồm lần truy xuất bổ sung để tính MRR."
+  },
+  "labeled_metrics": {
+    "questions": 24,
+    "hit_at_3": 1,
+    "precision_at_3": 0.486111,
+    "recall_at_3": 0.763194,
+    "mrr": 0.895833
+  },
+  "answerable_metrics": {
+    "questions": 16,
+    "hit_at_3": 1,
+    "precision_at_3": 0.520833,
+    "recall_at_3": 0.842708,
+    "mrr": 0.90625
+  },
+  "missing_data": {
+    "questions": 8,
+    "hit_at_3": 1,
+    "precision_at_3": 0.416667,
+    "recall_at_3": 0.604167,
+    "mrr": 0.875,
+    "no_results": 0
+  },
+  "out_of_scope": {
+    "questions": 4,
+    "no_results": 0,
+    "false_positive_queries": 4
+  },
+  "timing_ms": {
+    "mean": 1.616021,
+    "median": 1.40605,
+    "min": 0.9435,
+    "max": 4.9887
+  },
+  "tests": {
+    "status": "passed",
+    "tests": 36,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 36
+  },
+  "cases": [
+    {
+      "id": "Q01",
+      "status": "answerable",
+      "question": "Chương trình bồi dưỡng VSTEP có mục tiêu gì?",
+      "relevant_chunk_ids": [
+        "courses/Thong_tin_khoa_hoc.docx#s002:c000"
+      ],
+      "label_note": "Mục tiêu chứng chỉ theo khung 6 bậc.",
+      "retrieval_ms": 4.9887,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+          "section_title": "1. Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP",
+          "similarity_score": 0.17988309264183044,
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s002:c000",
+          "section_title": "Trung tâm có những chương trình tiếng Anh nào?",
+          "similarity_score": 0.17511823773384094,
+          "source_ids": [
+            "S01",
+            "S02"
+          ]
+        },
+        {
+          "rank": 3,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s001:c000",
+          "section_title": "Thông tin khóa học tiếng Anh",
+          "similarity_score": 0.1586856096982956,
+          "source_ids": []
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "Q02",
+      "status": "answerable",
+      "question": "Lớp ôn thi chứng nhận năng lực ngoại ngữ của QNU dành cho ai?",
+      "relevant_chunk_ids": [
+        "courses/Thong_tin_khoa_hoc.docx#s003:c000"
+      ],
+      "label_note": "Mục tiêu và đối tượng bồi dưỡng thi chứng nhận.",
+      "retrieval_ms": 2.9367,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s003:c001",
+          "section_title": "2. Bồi dưỡng tiếng Anh để thi chứng nhận năng lực ngoại ngữ của QNU",
+          "similarity_score": 0.2862647473812103,
+          "source_ids": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s003:c000",
+          "section_title": "2. Bồi dưỡng tiếng Anh để thi chứng nhận năng lực ngoại ngữ của QNU",
+          "similarity_score": 0.2758748233318329,
+          "source_ids": [
+            "S02",
+            "S03",
+            "S01"
+          ]
+        },
+        {
+          "rank": 3,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+          "section_title": "1. Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP",
+          "similarity_score": 0.26439982652664185,
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05"
+          ]
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "Q03",
+      "status": "answerable",
+      "question": "Nên chọn lớp VSTEP hay lớp ôn thi chứng nhận của QNU?",
+      "relevant_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s003:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s002:c000"
+      ],
+      "label_note": "FAQ lựa chọn và danh mục xác nhận hai đích thi.",
+      "retrieval_ms": 1.6019,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s003:c000",
+          "section_title": "Nên chọn lớp VSTEP hay lớp ôn thi chứng nhận của QNU?",
+          "similarity_score": 0.5008382797241211,
+          "source_ids": [
+            "S02"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+          "section_title": "1. Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP",
+          "similarity_score": 0.1595689207315445,
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05"
+          ]
+        },
+        {
+          "rank": 3,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s007:c000",
+          "section_title": "Khóa học kéo dài bao lâu và học trực tuyến hay trực tiếp?",
+          "similarity_score": 0.154720738530159,
+          "source_ids": [
+            "S05"
+          ]
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 0.5,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "Q04",
+      "status": "answerable",
+      "question": "Trung tâm có những chương trình tiếng Anh nào?",
+      "relevant_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s002:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s001:c000"
+      ],
+      "label_note": "Danh mục 7 chương trình hoặc nhóm.",
+      "retrieval_ms": 2.8144,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s002:c000",
+          "section_title": "Trung tâm có những chương trình tiếng Anh nào?",
+          "similarity_score": 0.4019111394882202,
+          "source_ids": [
+            "S01",
+            "S02"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s001:c000",
+          "section_title": "Câu hỏi thường gặp về khóa học tiếng Anh",
+          "similarity_score": 0.11859512329101562,
+          "source_ids": []
+        },
+        {
+          "rank": 3,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s001:c000",
+          "section_title": "Thông tin khóa học tiếng Anh",
+          "similarity_score": 0.10732109844684601,
+          "source_ids": []
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.6666666666666666,
+        "recall_at_3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "Q05",
+      "status": "answerable",
+      "question": "IELTS có tên trong danh mục đào tạo không?",
+      "relevant_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s002:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s004:c000"
+      ],
+      "label_note": "Danh mục và mục IELTS.",
+      "retrieval_ms": 1.1323,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s004:c000",
+          "section_title": "3. IELTS",
+          "similarity_score": 0.2508695423603058,
+          "source_ids": [
+            "S01",
+            "S04"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s007:c000",
+          "section_title": "6. TOEFL",
+          "similarity_score": 0.19299697875976562,
+          "source_ids": [
+            "S01"
+          ]
+        },
+        {
+          "rank": 3,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+          "section_title": "Có lớp IELTS, APTIS, TOEIC, TOEFL đang tuyển không?",
+          "similarity_score": 0.1471184492111206,
+          "source_ids": [
+            "S01"
+          ]
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.6666666666666666,
+        "recall_at_3": 0.6666666666666666,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "Q06",
+      "status": "answerable",
+      "question": "Trong tài liệu năm 2019, lớp APTIS rèn những kỹ năng gì?",
+      "relevant_chunk_ids": [
+        "courses/Thong_tin_khoa_hoc.docx#s005:c000"
+      ],
+      "label_note": "Mục APTIS nêu bốn kỹ năng, có ghi tư liệu lịch sử.",
+      "retrieval_ms": 1.0321,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s005:c000",
+          "section_title": "4. APTIS",
+          "similarity_score": 0.23159079253673553,
+          "source_ids": [
+            "S01",
+            "S04"
+          ]
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "Q07",
+      "status": "answerable",
+      "question": "Theo thông tin cũ, chương trình TOEIC có bao nhiêu cấp?",
+      "relevant_chunk_ids": [
+        "courses/Thong_tin_khoa_hoc.docx#s006:c000"
+      ],
+      "label_note": "Mục TOEIC nêu TOEIC 1–7 theo bài cũ.",
+      "retrieval_ms": 1.0419,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s008:c000",
+          "section_title": "Học phí là bao nhiêu? Có bao gồm lệ phí thi không?",
+          "similarity_score": 0.20773805677890778,
+          "source_ids": []
+        },
+        {
+          "rank": 2,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s006:c000",
+          "section_title": "5. TOEIC",
+          "similarity_score": 0.11921118944883347,
+          "source_ids": [
+            "S01",
+            "S04"
+          ]
+        },
+        {
+          "rank": 3,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s001:c000",
+          "section_title": "Thông tin khóa học tiếng Anh",
+          "similarity_score": 0.10565674304962158,
+          "source_ids": []
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "Q08",
+      "status": "answerable",
+      "question": "Trung tâm có liệt kê nhóm TOEFL không?",
+      "relevant_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s002:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s007:c000"
+      ],
+      "label_note": "Danh mục và mục TOEFL.",
+      "retrieval_ms": 1.0493,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+          "section_title": "Có lớp IELTS, APTIS, TOEIC, TOEFL đang tuyển không?",
+          "similarity_score": 0.2906155288219452,
+          "source_ids": [
+            "S01"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s002:c000",
+          "section_title": "Trung tâm có những chương trình tiếng Anh nào?",
+          "similarity_score": 0.23798830807209015,
+          "source_ids": [
+            "S01",
+            "S02"
+          ]
+        },
+        {
+          "rank": 3,
+          "chunk_id": "center_info/Gioi_thieu_trung_tam.docx#s001:c000",
+          "section_title": "Giới thiệu Trung tâm Ngoại ngữ",
+          "similarity_score": 0.10425804555416107,
+          "source_ids": []
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.6666666666666666,
+        "recall_at_3": 0.6666666666666666,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "Q09",
+      "status": "answerable",
+      "question": "Tiếng Anh theo yêu cầu trước đây chia mấy trình độ?",
+      "relevant_chunk_ids": [
+        "courses/Thong_tin_khoa_hoc.docx#s008:c000"
+      ],
+      "label_note": "Mục lịch sử nêu ba trình độ.",
+      "retrieval_ms": 1.0971,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s002:c000",
+          "section_title": "Trung tâm có những chương trình tiếng Anh nào?",
+          "similarity_score": 0.27255791425704956,
+          "source_ids": [
+            "S01",
+            "S02"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s008:c000",
+          "section_title": "7. Tiếng Anh theo yêu cầu",
+          "similarity_score": 0.2687130570411682,
+          "source_ids": [
+            "S01",
+            "S04"
+          ]
+        },
+        {
+          "rank": 3,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s003:c001",
+          "section_title": "2. Bồi dưỡng tiếng Anh để thi chứng nhận năng lực ngoại ngữ của QNU",
+          "similarity_score": 0.13203203678131104,
+          "source_ids": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "Q10",
+      "status": "answerable",
+      "question": "Văn phòng Trung tâm Ngoại ngữ ở đâu?",
+      "relevant_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s005:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s011:c000",
+        "center_info/Gioi_thieu_trung_tam.docx#s003:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s002:c001",
+        "courses/Thong_tin_khoa_hoc.docx#s003:c000"
+      ],
+      "label_note": "Các chunk ghi địa chỉ văn phòng cụ thể.",
+      "retrieval_ms": 1.1328,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s005:c000",
+          "section_title": "Đăng ký lớp bồi dưỡng năng lực ngoại ngữ ở đâu và khi nào?",
+          "similarity_score": 0.3239673674106598,
+          "source_ids": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "center_info/Gioi_thieu_trung_tam.docx#s001:c000",
+          "section_title": "Giới thiệu Trung tâm Ngoại ngữ",
+          "similarity_score": 0.2573316693305969,
+          "source_ids": []
+        },
+        {
+          "rank": 3,
+          "chunk_id": "center_info/Gioi_thieu_trung_tam.docx#s003:c000",
+          "section_title": "Liên hệ và ghi danh",
+          "similarity_score": 0.22199219465255737,
+          "source_ids": [
+            "S01",
+            "S02",
+            "S03",
+            "S04",
+            "S07"
+          ]
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.6666666666666666,
+        "recall_at_3": 0.4,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "Q11",
+      "status": "answerable",
+      "question": "Tôi muốn gọi điện hỏi khóa học thì liên hệ số nào?",
+      "relevant_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s011:c000",
+        "center_info/Gioi_thieu_trung_tam.docx#s003:c000"
+      ],
+      "label_note": "Hai mục có số văn phòng.",
+      "retrieval_ms": 1.6494,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s011:c000",
+          "section_title": "Liên hệ Trung tâm bằng cách nào?",
+          "similarity_score": 0.1420982927083969,
+          "source_ids": [
+            "S01",
+            "S02",
+            "S03",
+            "S04",
+            "S07"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s001:c000",
+          "section_title": "Câu hỏi thường gặp về khóa học tiếng Anh",
+          "similarity_score": 0.14113208651542664,
+          "source_ids": []
+        },
+        {
+          "rank": 3,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s009:c000",
+          "section_title": "Tôi cần đạt đầu vào nào và sau khóa học sẽ đạt mức nào?",
+          "similarity_score": 0.13672378659248352,
+          "source_ids": []
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 0.5,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "Q12",
+      "status": "answerable",
+      "question": "Lớp ôn thi chứng chỉ ngoại ngữ thường kéo dài bao lâu theo bài tổng quan?",
+      "relevant_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s007:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s002:c000"
+      ],
+      "label_note": "Hai chunk nêu thời lượng tham khảo 1–2 tháng.",
+      "retrieval_ms": 1.5915,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s007:c000",
+          "section_title": "Khóa học kéo dài bao lâu và học trực tuyến hay trực tiếp?",
+          "similarity_score": 0.5562118291854858,
+          "source_ids": [
+            "S05"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+          "section_title": "1. Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP",
+          "similarity_score": 0.25211694836616516,
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05"
+          ]
+        },
+        {
+          "rank": 3,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s010:c001",
+          "section_title": "Nguồn kiểm chứng",
+          "similarity_score": 0.12988844513893127,
+          "source_ids": [
+            "S05"
+          ]
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.6666666666666666,
+        "recall_at_3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "Q13",
+      "status": "answerable",
+      "question": "Hạn ghi danh lớp bồi dưỡng cách ngày thi mấy tuần theo kế hoạch 2026?",
+      "relevant_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s005:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s002:c001",
+        "courses/Thong_tin_khoa_hoc.docx#s003:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s003:c001"
+      ],
+      "label_note": "Các chunk nêu hạn ghi danh học tối thiểu 5 tuần.",
+      "retrieval_ms": 1.3632,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s003:c001",
+          "section_title": "2. Bồi dưỡng tiếng Anh để thi chứng nhận năng lực ngoại ngữ của QNU",
+          "similarity_score": 0.4122259318828583,
+          "source_ids": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s005:c000",
+          "section_title": "Đăng ký lớp bồi dưỡng năng lực ngoại ngữ ở đâu và khi nào?",
+          "similarity_score": 0.3686107099056244,
+          "source_ids": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        },
+        {
+          "rank": 3,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s002:c001",
+          "section_title": "1. Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP",
+          "similarity_score": 0.34571993350982666,
+          "source_ids": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 1.0,
+        "recall_at_3": 0.75,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "Q14",
+      "status": "answerable",
+      "question": "Học phí và lệ phí dự thi khác nhau như thế nào?",
+      "relevant_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s008:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s009:c000"
+      ],
+      "label_note": "Các mục định nghĩa hai khoản.",
+      "retrieval_ms": 1.1303,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s008:c000",
+          "section_title": "Học phí là bao nhiêu? Có bao gồm lệ phí thi không?",
+          "similarity_score": 0.35850995779037476,
+          "source_ids": []
+        },
+        {
+          "rank": 2,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s009:c000",
+          "section_title": "Ghi chú sử dụng thông tin tuyển sinh",
+          "similarity_score": 0.17636701464653015,
+          "source_ids": [
+            "S03"
+          ]
+        },
+        {
+          "rank": 3,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s003:c000",
+          "section_title": "Nên chọn lớp VSTEP hay lớp ôn thi chứng nhận của QNU?",
+          "similarity_score": 0.1501207798719406,
+          "source_ids": [
+            "S02"
+          ]
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.6666666666666666,
+        "recall_at_3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "Q15",
+      "status": "answerable",
+      "question": "Ngày thi trên kế hoạch có phải ngày khai giảng lớp không?",
+      "relevant_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s010:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s009:c000"
+      ],
+      "label_note": "Các mục phân biệt lịch thi và lịch học.",
+      "retrieval_ms": 1.0553,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s010:c000",
+          "section_title": "Ngày trên kế hoạch thi có phải ngày khai giảng không?",
+          "similarity_score": 0.5976752638816833,
+          "source_ids": [
+            "S03"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s009:c000",
+          "section_title": "Ghi chú sử dụng thông tin tuyển sinh",
+          "similarity_score": 0.1362006515264511,
+          "source_ids": [
+            "S03"
+          ]
+        },
+        {
+          "rank": 3,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s002:c001",
+          "section_title": "1. Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP",
+          "similarity_score": 0.11150936782360077,
+          "source_ids": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.6666666666666666,
+        "recall_at_3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "Q16",
+      "status": "answerable",
+      "question": "Trung tâm Ngoại ngữ được thành lập khi nào?",
+      "relevant_chunk_ids": [
+        "center_info/Gioi_thieu_trung_tam.docx#s002:c000"
+      ],
+      "label_note": "Mục đơn vị và chức năng nêu ngày thành lập.",
+      "retrieval_ms": 2.7694,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "center_info/Gioi_thieu_trung_tam.docx#s002:c000",
+          "section_title": "Đơn vị và chức năng",
+          "similarity_score": 0.2287580370903015,
+          "source_ids": [
+            "S03",
+            "S04",
+            "S06",
+            "S07"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "center_info/Gioi_thieu_trung_tam.docx#s001:c000",
+          "section_title": "Giới thiệu Trung tâm Ngoại ngữ",
+          "similarity_score": 0.2168285846710205,
+          "source_ids": []
+        },
+        {
+          "rank": 3,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s005:c000",
+          "section_title": "Đăng ký lớp bồi dưỡng năng lực ngoại ngữ ở đâu và khi nào?",
+          "similarity_score": 0.1819411963224411,
+          "source_ids": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "Q17",
+      "status": "missing_data",
+      "question": "Học phí khóa VSTEP chính xác là bao nhiêu?",
+      "relevant_chunk_ids": [
+        "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s008:c000"
+      ],
+      "label_note": "Các chunk ghi thiếu học phí.",
+      "retrieval_ms": 1.4489,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s008:c000",
+          "section_title": "Học phí là bao nhiêu? Có bao gồm lệ phí thi không?",
+          "similarity_score": 0.3874157965183258,
+          "source_ids": []
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 0.5,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "Q18",
+      "status": "missing_data",
+      "question": "Lịch học lớp chứng nhận QNU vào thứ mấy?",
+      "relevant_chunk_ids": [
+        "courses/Thong_tin_khoa_hoc.docx#s003:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s007:c000"
+      ],
+      "label_note": "Các chunk ghi thiếu lịch học.",
+      "retrieval_ms": 1.657,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s003:c000",
+          "section_title": "2. Bồi dưỡng tiếng Anh để thi chứng nhận năng lực ngoại ngữ của QNU",
+          "similarity_score": 0.22357112169265747,
+          "source_ids": [
+            "S02",
+            "S03",
+            "S01"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s007:c000",
+          "section_title": "6. TOEFL",
+          "similarity_score": 0.1630227118730545,
+          "source_ids": [
+            "S01"
+          ]
+        },
+        {
+          "rank": 3,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+          "section_title": "1. Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP",
+          "similarity_score": 0.14668123424053192,
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05"
+          ]
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 0.5,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "Q19",
+      "status": "missing_data",
+      "question": "Khi nào lớp IELTS khai giảng và còn nhận ghi danh không?",
+      "relevant_chunk_ids": [
+        "courses/Thong_tin_khoa_hoc.docx#s004:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s004:c000"
+      ],
+      "label_note": "Các mục nêu chưa xác minh và thiếu lịch khai giảng.",
+      "retrieval_ms": 1.6063,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+          "section_title": "Có lớp IELTS, APTIS, TOEIC, TOEFL đang tuyển không?",
+          "similarity_score": 0.29156577587127686,
+          "source_ids": [
+            "S01"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s005:c000",
+          "section_title": "Đăng ký lớp bồi dưỡng năng lực ngoại ngữ ở đâu và khi nào?",
+          "similarity_score": 0.13155807554721832,
+          "source_ids": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        },
+        {
+          "rank": 3,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s004:c000",
+          "section_title": "3. IELTS",
+          "similarity_score": 0.12607449293136597,
+          "source_ids": [
+            "S01",
+            "S04"
+          ]
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.6666666666666666,
+        "recall_at_3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "Q20",
+      "status": "missing_data",
+      "question": "Khóa APTIS hiện học trực tuyến hay tại lớp?",
+      "relevant_chunk_ids": [
+        "courses/Thong_tin_khoa_hoc.docx#s005:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s007:c000"
+      ],
+      "label_note": "Các mục ghi chưa có hình thức học.",
+      "retrieval_ms": 2.0475,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s007:c000",
+          "section_title": "Khóa học kéo dài bao lâu và học trực tuyến hay trực tiếp?",
+          "similarity_score": 0.30566227436065674,
+          "source_ids": [
+            "S05"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s006:c000",
+          "section_title": "Cần hồ sơ gì và có đăng ký trực tuyến được không?",
+          "similarity_score": 0.2537503242492676,
+          "source_ids": [
+            "S03",
+            "S07"
+          ]
+        },
+        {
+          "rank": 3,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s003:c001",
+          "section_title": "2. Bồi dưỡng tiếng Anh để thi chứng nhận năng lực ngoại ngữ của QNU",
+          "similarity_score": 0.11014385521411896,
+          "source_ids": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 0.5,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "Q21",
+      "status": "missing_data",
+      "question": "TOEIC yêu cầu trình độ đầu vào bao nhiêu?",
+      "relevant_chunk_ids": [
+        "courses/Thong_tin_khoa_hoc.docx#s006:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s009:c000"
+      ],
+      "label_note": "Các mục ghi thiếu trình độ đầu vào.",
+      "retrieval_ms": 1.5169,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s008:c000",
+          "section_title": "7. Tiếng Anh theo yêu cầu",
+          "similarity_score": 0.19031734764575958,
+          "source_ids": [
+            "S01",
+            "S04"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s006:c000",
+          "section_title": "5. TOEIC",
+          "similarity_score": 0.17402786016464233,
+          "source_ids": [
+            "S01",
+            "S04"
+          ]
+        },
+        {
+          "rank": 3,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s007:c000",
+          "section_title": "6. TOEFL",
+          "similarity_score": 0.15763425827026367,
+          "source_ids": [
+            "S01"
+          ]
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 0.5,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "Q22",
+      "status": "missing_data",
+      "question": "Mức đầu ra cụ thể của lớp TOEFL là gì?",
+      "relevant_chunk_ids": [
+        "courses/Thong_tin_khoa_hoc.docx#s007:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s009:c000"
+      ],
+      "label_note": "Các mục ghi thiếu chuẩn đầu ra.",
+      "retrieval_ms": 1.722,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s005:c000",
+          "section_title": "Đăng ký lớp bồi dưỡng năng lực ngoại ngữ ở đâu và khi nào?",
+          "similarity_score": 0.13822709023952484,
+          "source_ids": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s009:c000",
+          "section_title": "Tôi cần đạt đầu vào nào và sau khóa học sẽ đạt mức nào?",
+          "similarity_score": 0.13484381139278412,
+          "source_ids": []
+        },
+        {
+          "rank": 3,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s007:c000",
+          "section_title": "6. TOEFL",
+          "similarity_score": 0.12990261614322662,
+          "source_ids": [
+            "S01"
+          ]
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.6666666666666666,
+        "recall_at_3": 1.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "Q23",
+      "status": "missing_data",
+      "question": "Nộp hồ sơ đăng ký học trực tuyến bằng biểu mẫu nào?",
+      "relevant_chunk_ids": [
+        "center_info/Cau_hoi_thuong_gap.docx#s006:c000",
+        "courses/Thong_tin_khoa_hoc.docx#s002:c001",
+        "courses/Thong_tin_khoa_hoc.docx#s003:c001"
+      ],
+      "label_note": "Các mục ghi thiếu kênh trực tuyến hoặc điều kiện hồ sơ.",
+      "retrieval_ms": 1.1362,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s006:c000",
+          "section_title": "Cần hồ sơ gì và có đăng ký trực tuyến được không?",
+          "similarity_score": 0.4547702968120575,
+          "source_ids": [
+            "S03",
+            "S07"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s007:c000",
+          "section_title": "Khóa học kéo dài bao lâu và học trực tuyến hay trực tiếp?",
+          "similarity_score": 0.18150874972343445,
+          "source_ids": [
+            "S05"
+          ]
+        },
+        {
+          "rank": 3,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s007:c000",
+          "section_title": "6. TOEFL",
+          "similarity_score": 0.17566215991973877,
+          "source_ids": [
+            "S01"
+          ]
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 0.3333333333333333,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "Q24",
+      "status": "missing_data",
+      "question": "Thời lượng chính xác của đợt bồi dưỡng VSTEP tiếp theo?",
+      "relevant_chunk_ids": [
+        "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+        "center_info/Cau_hoi_thuong_gap.docx#s007:c000"
+      ],
+      "label_note": "Chỉ có thời lượng tham khảo, thiếu thời lượng từng đợt.",
+      "retrieval_ms": 1.118,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+          "section_title": "1. Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP",
+          "similarity_score": 0.20370595157146454,
+          "source_ids": [
+            "S02",
+            "S03",
+            "S05"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s003:c001",
+          "section_title": "2. Bồi dưỡng tiếng Anh để thi chứng nhận năng lực ngoại ngữ của QNU",
+          "similarity_score": 0.14330586791038513,
+          "source_ids": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        },
+        {
+          "rank": 3,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s003:c000",
+          "section_title": "2. Bồi dưỡng tiếng Anh để thi chứng nhận năng lực ngoại ngữ của QNU",
+          "similarity_score": 0.13462752103805542,
+          "source_ids": [
+            "S02",
+            "S03",
+            "S01"
+          ]
+        }
+      ],
+      "metrics": {
+        "hit_at_3": 1,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 0.5,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "Q25",
+      "status": "out_of_scope",
+      "question": "Dự báo thời tiết Quy Nhơn ngày mai thế nào?",
+      "relevant_chunk_ids": [],
+      "label_note": "Ngoài phạm vi tư vấn khóa học.",
+      "retrieval_ms": 1.1062,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "center_info/Gioi_thieu_trung_tam.docx#s001:c000",
+          "section_title": "Giới thiệu Trung tâm Ngoại ngữ",
+          "similarity_score": 0.17443284392356873,
+          "source_ids": []
+        },
+        {
+          "rank": 2,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s001:c000",
+          "section_title": "Câu hỏi thường gặp về khóa học tiếng Anh",
+          "similarity_score": 0.14775940775871277,
+          "source_ids": []
+        },
+        {
+          "rank": 3,
+          "chunk_id": "center_info/Gioi_thieu_trung_tam.docx#s003:c000",
+          "section_title": "Liên hệ và ghi danh",
+          "similarity_score": 0.11165601015090942,
+          "source_ids": [
+            "S01",
+            "S02",
+            "S03",
+            "S04",
+            "S07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q26",
+      "status": "out_of_scope",
+      "question": "Cho tôi công thức nấu phở bò.",
+      "relevant_chunk_ids": [],
+      "label_note": "Ngoài phạm vi tư vấn khóa học.",
+      "retrieval_ms": 0.9435,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s009:c000",
+          "section_title": "Tôi cần đạt đầu vào nào và sau khóa học sẽ đạt mức nào?",
+          "similarity_score": 0.11995813995599747,
+          "source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "Q27",
+      "status": "out_of_scope",
+      "question": "Lịch thi đấu bóng đá ở Quy Nhơn tuần này?",
+      "relevant_chunk_ids": [],
+      "label_note": "Ngoài phạm vi dù có từ lịch, thi và Quy Nhơn.",
+      "retrieval_ms": 1.4523,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "courses/Thong_tin_khoa_hoc.docx#s002:c001",
+          "section_title": "1. Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP",
+          "similarity_score": 0.1885392814874649,
+          "source_ids": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        },
+        {
+          "rank": 2,
+          "chunk_id": "center_info/Gioi_thieu_trung_tam.docx#s001:c000",
+          "section_title": "Giới thiệu Trung tâm Ngoại ngữ",
+          "similarity_score": 0.17864945530891418,
+          "source_ids": []
+        },
+        {
+          "rank": 3,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s005:c000",
+          "section_title": "Đăng ký lớp bồi dưỡng năng lực ngoại ngữ ở đâu và khi nào?",
+          "similarity_score": 0.17701704800128937,
+          "source_ids": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q28",
+      "status": "out_of_scope",
+      "question": "Đổi mật khẩu Wi-Fi tại nhà bằng cách nào?",
+      "relevant_chunk_ids": [],
+      "label_note": "Ngoài phạm vi dù có cụm bằng cách nào.",
+      "retrieval_ms": 1.1075,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "center_info/Cau_hoi_thuong_gap.docx#s011:c000",
+          "section_title": "Liên hệ Trung tâm bằng cách nào?",
+          "similarity_score": 0.24812732636928558,
+          "source_ids": [
+            "S01",
+            "S02",
+            "S03",
+            "S04",
+            "S07"
+          ]
+        }
+      ]
+    }
+  ]
+}

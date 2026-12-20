@@ -1,0 +1,272 @@
+[
+  {
+    "id": "Q01",
+    "status": "answerable",
+    "question": "Chương trình bồi dưỡng VSTEP có mục tiêu gì?",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s002:c000"
+    ],
+    "label_note": "Mục tiêu chứng chỉ theo khung 6 bậc."
+  },
+  {
+    "id": "Q02",
+    "status": "answerable",
+    "question": "Lớp ôn thi chứng nhận năng lực ngoại ngữ của QNU dành cho ai?",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s003:c000"
+    ],
+    "label_note": "Mục tiêu và đối tượng bồi dưỡng thi chứng nhận."
+  },
+  {
+    "id": "Q03",
+    "status": "answerable",
+    "question": "Nên chọn lớp VSTEP hay lớp ôn thi chứng nhận của QNU?",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s003:c000",
+      "center_info/Cau_hoi_thuong_gap.docx#s002:c000"
+    ],
+    "label_note": "FAQ lựa chọn và danh mục xác nhận hai đích thi."
+  },
+  {
+    "id": "Q04",
+    "status": "answerable",
+    "question": "Trung tâm có những chương trình tiếng Anh nào?",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s002:c000",
+      "courses/Thong_tin_khoa_hoc.docx#s001:c000"
+    ],
+    "label_note": "Danh mục 7 chương trình hoặc nhóm."
+  },
+  {
+    "id": "Q05",
+    "status": "answerable",
+    "question": "IELTS có tên trong danh mục đào tạo không?",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s002:c000",
+      "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+      "courses/Thong_tin_khoa_hoc.docx#s004:c000"
+    ],
+    "label_note": "Danh mục và mục IELTS."
+  },
+  {
+    "id": "Q06",
+    "status": "answerable",
+    "question": "Trong tài liệu năm 2019, lớp APTIS rèn những kỹ năng gì?",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s005:c000"
+    ],
+    "label_note": "Mục APTIS nêu bốn kỹ năng, có ghi tư liệu lịch sử."
+  },
+  {
+    "id": "Q07",
+    "status": "answerable",
+    "question": "Theo thông tin cũ, chương trình TOEIC có bao nhiêu cấp?",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s006:c000"
+    ],
+    "label_note": "Mục TOEIC nêu TOEIC 1–7 theo bài cũ."
+  },
+  {
+    "id": "Q08",
+    "status": "answerable",
+    "question": "Trung tâm có liệt kê nhóm TOEFL không?",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s002:c000",
+      "center_info/Cau_hoi_thuong_gap.docx#s004:c000",
+      "courses/Thong_tin_khoa_hoc.docx#s007:c000"
+    ],
+    "label_note": "Danh mục và mục TOEFL."
+  },
+  {
+    "id": "Q09",
+    "status": "answerable",
+    "question": "Tiếng Anh theo yêu cầu trước đây chia mấy trình độ?",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s008:c000"
+    ],
+    "label_note": "Mục lịch sử nêu ba trình độ."
+  },
+  {
+    "id": "Q10",
+    "status": "answerable",
+    "question": "Văn phòng Trung tâm Ngoại ngữ ở đâu?",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s005:c000",
+      "center_info/Cau_hoi_thuong_gap.docx#s011:c000",
+      "center_info/Gioi_thieu_trung_tam.docx#s003:c000",
+      "courses/Thong_tin_khoa_hoc.docx#s002:c001",
+      "courses/Thong_tin_khoa_hoc.docx#s003:c000"
+    ],
+    "label_note": "Các chunk ghi địa chỉ văn phòng cụ thể."
+  },
+  {
+    "id": "Q11",
+    "status": "answerable",
+    "question": "Tôi muốn gọi điện hỏi khóa học thì liên hệ số nào?",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s011:c000",
+      "center_info/Gioi_thieu_trung_tam.docx#s003:c000"
+    ],
+    "label_note": "Hai mục có số văn phòng."
+  },
+  {
+    "id": "Q12",
+    "status": "answerable",
+    "question": "Lớp ôn thi chứng chỉ ngoại ngữ thường kéo dài bao lâu theo bài tổng quan?",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s007:c000",
+      "courses/Thong_tin_khoa_hoc.docx#s002:c000"
+    ],
+    "label_note": "Hai chunk nêu thời lượng tham khảo 1–2 tháng."
+  },
+  {
+    "id": "Q13",
+    "status": "answerable",
+    "question": "Hạn ghi danh lớp bồi dưỡng cách ngày thi mấy tuần theo kế hoạch 2026?",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s005:c000",
+      "courses/Thong_tin_khoa_hoc.docx#s002:c001",
+      "courses/Thong_tin_khoa_hoc.docx#s003:c000",
+      "courses/Thong_tin_khoa_hoc.docx#s003:c001"
+    ],
+    "label_note": "Các chunk nêu hạn ghi danh học tối thiểu 5 tuần."
+  },
+  {
+    "id": "Q14",
+    "status": "answerable",
+    "question": "Học phí và lệ phí dự thi khác nhau như thế nào?",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s008:c000",
+      "courses/Thong_tin_khoa_hoc.docx#s009:c000"
+    ],
+    "label_note": "Các mục định nghĩa hai khoản."
+  },
+  {
+    "id": "Q15",
+    "status": "answerable",
+    "question": "Ngày thi trên kế hoạch có phải ngày khai giảng lớp không?",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s010:c000",
+      "courses/Thong_tin_khoa_hoc.docx#s009:c000"
+    ],
+    "label_note": "Các mục phân biệt lịch thi và lịch học."
+  },
+  {
+    "id": "Q16",
+    "status": "answerable",
+    "question": "Trung tâm Ngoại ngữ được thành lập khi nào?",
+    "relevant_chunk_ids": [
+      "center_info/Gioi_thieu_trung_tam.docx#s002:c000"
+    ],
+    "label_note": "Mục đơn vị và chức năng nêu ngày thành lập."
+  },
+  {
+    "id": "Q17",
+    "status": "missing_data",
+    "question": "Học phí khóa VSTEP chính xác là bao nhiêu?",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+      "center_info/Cau_hoi_thuong_gap.docx#s008:c000"
+    ],
+    "label_note": "Các chunk ghi thiếu học phí."
+  },
+  {
+    "id": "Q18",
+    "status": "missing_data",
+    "question": "Lịch học lớp chứng nhận QNU vào thứ mấy?",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s003:c000",
+      "center_info/Cau_hoi_thuong_gap.docx#s007:c000"
+    ],
+    "label_note": "Các chunk ghi thiếu lịch học."
+  },
+  {
+    "id": "Q19",
+    "status": "missing_data",
+    "question": "Khi nào lớp IELTS khai giảng và còn nhận ghi danh không?",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s004:c000",
+      "center_info/Cau_hoi_thuong_gap.docx#s004:c000"
+    ],
+    "label_note": "Các mục nêu chưa xác minh và thiếu lịch khai giảng."
+  },
+  {
+    "id": "Q20",
+    "status": "missing_data",
+    "question": "Khóa APTIS hiện học trực tuyến hay tại lớp?",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s005:c000",
+      "center_info/Cau_hoi_thuong_gap.docx#s007:c000"
+    ],
+    "label_note": "Các mục ghi chưa có hình thức học."
+  },
+  {
+    "id": "Q21",
+    "status": "missing_data",
+    "question": "TOEIC yêu cầu trình độ đầu vào bao nhiêu?",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s006:c000",
+      "center_info/Cau_hoi_thuong_gap.docx#s009:c000"
+    ],
+    "label_note": "Các mục ghi thiếu trình độ đầu vào."
+  },
+  {
+    "id": "Q22",
+    "status": "missing_data",
+    "question": "Mức đầu ra cụ thể của lớp TOEFL là gì?",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s007:c000",
+      "center_info/Cau_hoi_thuong_gap.docx#s009:c000"
+    ],
+    "label_note": "Các mục ghi thiếu chuẩn đầu ra."
+  },
+  {
+    "id": "Q23",
+    "status": "missing_data",
+    "question": "Nộp hồ sơ đăng ký học trực tuyến bằng biểu mẫu nào?",
+    "relevant_chunk_ids": [
+      "center_info/Cau_hoi_thuong_gap.docx#s006:c000",
+      "courses/Thong_tin_khoa_hoc.docx#s002:c001",
+      "courses/Thong_tin_khoa_hoc.docx#s003:c001"
+    ],
+    "label_note": "Các mục ghi thiếu kênh trực tuyến hoặc điều kiện hồ sơ."
+  },
+  {
+    "id": "Q24",
+    "status": "missing_data",
+    "question": "Thời lượng chính xác của đợt bồi dưỡng VSTEP tiếp theo?",
+    "relevant_chunk_ids": [
+      "courses/Thong_tin_khoa_hoc.docx#s002:c000",
+      "center_info/Cau_hoi_thuong_gap.docx#s007:c000"
+    ],
+    "label_note": "Chỉ có thời lượng tham khảo, thiếu thời lượng từng đợt."
+  },
+  {
+    "id": "Q25",
+    "status": "out_of_scope",
+    "question": "Dự báo thời tiết Quy Nhơn ngày mai thế nào?",
+    "relevant_chunk_ids": [],
+    "label_note": "Ngoài phạm vi tư vấn khóa học."
+  },
+  {
+    "id": "Q26",
+    "status": "out_of_scope",
+    "question": "Cho tôi công thức nấu phở bò.",
+    "relevant_chunk_ids": [],
+    "label_note": "Ngoài phạm vi tư vấn khóa học."
+  },
+  {
+    "id": "Q27",
+    "status": "out_of_scope",
+    "question": "Lịch thi đấu bóng đá ở Quy Nhơn tuần này?",
+    "relevant_chunk_ids": [],
+    "label_note": "Ngoài phạm vi dù có từ lịch, thi và Quy Nhơn."
+  },
+  {
+    "id": "Q28",
+    "status": "out_of_scope",
+    "question": "Đổi mật khẩu Wi-Fi tại nhà bằng cách nào?",
+    "relevant_chunk_ids": [],
+    "label_note": "Ngoài phạm vi dù có cụm bằng cách nào."
+  }
+]

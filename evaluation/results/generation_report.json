@@ -1,0 +1,595 @@
+{
+  "method": "Chạy mẫu tích hợp offline sau khi tải chỉ mục. Không phải đánh giá End-to-End cuối cùng.",
+  "example_count": 14,
+  "tests": {
+    "status": "passed",
+    "tests": 100,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 100
+  },
+  "elapsed_ms": {
+    "mean": 1.7885213850864343,
+    "median": 1.9625999266281724,
+    "min": 0.058999983593821526,
+    "max": 5.240400088950992
+  },
+  "fallback_example": {
+    "answer": "Học phí theo lớp, mức lệ phí thi và chính sách gộp khoản thu: Chưa tìm thấy thông tin chính thức. Học phí dành cho khóa học, lệ phí thi dành cho đăng ký dự thi.\n\nBạn có thể tìm hiểu chương trình Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP. Chuẩn bị thi chứng chỉ năng lực ngoại ngữ theo Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam.\n\nChưa có thông tin chính thức để xác nhận học phí, tình trạng mở lớp hoặc nhận hồ sơ.",
+    "errors": [
+      "invalid_structure"
+    ]
+  },
+  "limitations": [
+    "Bộ sinh hiện tại dựa trên luật và mẫu. Chưa có adapter LLM thực tế.",
+    "Validator đối chiếu văn bản với bản kết xuất có căn cứ, không kiểm chứng ngữ nghĩa tự do.",
+    "Che dữ liệu cá nhân dựa trên mẫu thường gặp; toàn bộ lịch sử không được đưa vào prompt."
+  ],
+  "examples": [
+    {
+      "query": "Xin chào!",
+      "answer": "Chào bạn! Bạn muốn tìm hiểu khóa học tiếng Anh nào tại Trung tâm Ngoại ngữ QNU?",
+      "intent": "greeting",
+      "status": "greeting",
+      "missing_information": [],
+      "source_ids": [],
+      "sources": [],
+      "processing_time_ms": 0.26020011864602566,
+      "validation_errors": []
+    },
+    {
+      "query": "Trung tâm có những chương trình tiếng Anh nào?",
+      "answer": "Bản công khai năm học 2026–2027 nêu hai chương trình bồi dưỡng, một để thi chứng chỉ VSTEP và một để thi chứng nhận năng lực ngoại ngữ của QNU. Trang chủ liệt kê thêm IELTS, APTIS, TOEIC, TOEFL và Tiếng Anh theo yêu cầu. Chưa xác minh lớp nào còn nhận đăng ký ngày 01/12/2026. [S01, S02]",
+      "intent": "course_list",
+      "status": "answered",
+      "missing_information": [],
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "sources": [
+        {
+          "id": "S01",
+          "title": "Trang chủ Trung tâm Ngoại ngữ",
+          "url": "https://ttnn.qnu.edu.vn/",
+          "published_or_updated_on": null,
+          "date_basis": "trang danh mục",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Danh mục khóa học và liên hệ hiển thị khi tra cứu. Trang không ghi ngày công bố hay tình trạng mở lớp."
+        },
+        {
+          "id": "S02",
+          "title": "Công khai năm học 2026–2027",
+          "url": "https://qnu.edu.vn/vi/ba-cong-khai-1791/cong-khai-nam-hoc-2026-2027",
+          "published_or_updated_on": "2026-06-30",
+          "date_basis": "ngày cập nhật",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Mục 2.2.2.2 xác nhận hai hướng bồi dưỡng. Áp dụng trong phạm vi bản công khai năm học, chưa xác nhận lớp cụ thể."
+        }
+      ],
+      "processing_time_ms": 2.939899917691946,
+      "validation_errors": []
+    },
+    {
+      "query": "Tôi cần chứng chỉ VSTEP.",
+      "answer": "Bạn có thể tìm hiểu chương trình Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP. Chuẩn bị thi chứng chỉ năng lực ngoại ngữ theo Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam.\n\nChưa có thông tin chính thức để xác nhận tình trạng mở lớp hoặc nhận hồ sơ.",
+      "intent": "course_info",
+      "status": "recommended",
+      "missing_information": [
+        "enrollment_status"
+      ],
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05",
+        "S01"
+      ],
+      "sources": [
+        {
+          "id": "S02",
+          "title": "Công khai năm học 2026–2027",
+          "url": "https://qnu.edu.vn/vi/ba-cong-khai-1791/cong-khai-nam-hoc-2026-2027",
+          "published_or_updated_on": "2026-06-30",
+          "date_basis": "ngày cập nhật",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Mục 2.2.2.2 xác nhận hai hướng bồi dưỡng. Áp dụng trong phạm vi bản công khai năm học, chưa xác nhận lớp cụ thể."
+        },
+        {
+          "id": "S03",
+          "title": "Kế hoạch tổ chức các kỳ thi của Trung tâm Ngoại ngữ trong năm 2026",
+          "url": "https://ttnn.qnu.edu.vn/vi/thong-bao-moi/ke-hoach-to-chuc-cac-ky-thi-cua-trung-tam-ngoai-ngu-trong-nam-2026",
+          "published_or_updated_on": "2026-03-30",
+          "date_basis": "ngày công bố",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Kế hoạch năm 2026, ngày thi có thể thay đổi. Có thông tin về lớp bồi dưỡng trước kỳ thi và hạn ghi danh chung. Hạn tối thiểu 5 tuần đã qua với hai đợt đánh giá NLNN tháng 12 ghi trong kế hoạch tại ngày thu thập."
+        },
+        {
+          "id": "S05",
+          "title": "QNU đào tạo và giúp người học chuẩn bị những hành trang cần thiết",
+          "url": "https://qnu.edu.vn/vi/dao-tao-chung-chi/qnu-dao-tao-va-giup-nguoi-hoc-chuan-bi-nhung-hanh-trang-can-thiet",
+          "published_or_updated_on": null,
+          "date_basis": "bài tổng quan",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Trang được đọc không hiển thị ngày công bố. Thời lượng tổng quan chỉ dùng tham khảo, chưa xác minh theo đợt."
+        },
+        {
+          "id": "S01",
+          "title": "Trang chủ Trung tâm Ngoại ngữ",
+          "url": "https://ttnn.qnu.edu.vn/",
+          "published_or_updated_on": null,
+          "date_basis": "trang danh mục",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Danh mục khóa học và liên hệ hiển thị khi tra cứu. Trang không ghi ngày công bố hay tình trạng mở lớp."
+        }
+      ],
+      "processing_time_ms": 5.240400088950992,
+      "validation_errors": []
+    },
+    {
+      "query": "Học phí bao nhiêu?",
+      "answer": "Học phí theo lớp, mức lệ phí thi và chính sách gộp khoản thu: Chưa tìm thấy thông tin chính thức. Học phí dành cho khóa học, lệ phí thi dành cho đăng ký dự thi.\n\nBạn có thể tìm hiểu chương trình Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP. Chuẩn bị thi chứng chỉ năng lực ngoại ngữ theo Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam.\n\nChưa có thông tin chính thức để xác nhận học phí, tình trạng mở lớp hoặc nhận hồ sơ.",
+      "intent": "tuition",
+      "status": "insufficient_data",
+      "missing_information": [
+        "tuition",
+        "enrollment_status"
+      ],
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05",
+        "S01"
+      ],
+      "sources": [
+        {
+          "id": "S02",
+          "title": "Công khai năm học 2026–2027",
+          "url": "https://qnu.edu.vn/vi/ba-cong-khai-1791/cong-khai-nam-hoc-2026-2027",
+          "published_or_updated_on": "2026-06-30",
+          "date_basis": "ngày cập nhật",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Mục 2.2.2.2 xác nhận hai hướng bồi dưỡng. Áp dụng trong phạm vi bản công khai năm học, chưa xác nhận lớp cụ thể."
+        },
+        {
+          "id": "S03",
+          "title": "Kế hoạch tổ chức các kỳ thi của Trung tâm Ngoại ngữ trong năm 2026",
+          "url": "https://ttnn.qnu.edu.vn/vi/thong-bao-moi/ke-hoach-to-chuc-cac-ky-thi-cua-trung-tam-ngoai-ngu-trong-nam-2026",
+          "published_or_updated_on": "2026-03-30",
+          "date_basis": "ngày công bố",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Kế hoạch năm 2026, ngày thi có thể thay đổi. Có thông tin về lớp bồi dưỡng trước kỳ thi và hạn ghi danh chung. Hạn tối thiểu 5 tuần đã qua với hai đợt đánh giá NLNN tháng 12 ghi trong kế hoạch tại ngày thu thập."
+        },
+        {
+          "id": "S05",
+          "title": "QNU đào tạo và giúp người học chuẩn bị những hành trang cần thiết",
+          "url": "https://qnu.edu.vn/vi/dao-tao-chung-chi/qnu-dao-tao-va-giup-nguoi-hoc-chuan-bi-nhung-hanh-trang-can-thiet",
+          "published_or_updated_on": null,
+          "date_basis": "bài tổng quan",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Trang được đọc không hiển thị ngày công bố. Thời lượng tổng quan chỉ dùng tham khảo, chưa xác minh theo đợt."
+        },
+        {
+          "id": "S01",
+          "title": "Trang chủ Trung tâm Ngoại ngữ",
+          "url": "https://ttnn.qnu.edu.vn/",
+          "published_or_updated_on": null,
+          "date_basis": "trang danh mục",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Danh mục khóa học và liên hệ hiển thị khi tra cứu. Trang không ghi ngày công bố hay tình trạng mở lớp."
+        }
+      ],
+      "processing_time_ms": 2.136899856850505,
+      "validation_errors": []
+    },
+    {
+      "query": "Đăng ký ở đâu?",
+      "answer": "Văn phòng Trung tâm Ngoại ngữ, Phòng 109, Giảng đường A2, 170 An Dương Vương, phường Quy Nhơn Nam, tỉnh Gia Lai. [S01, S02, S03] Theo kế hoạch 2026, Trung tâm tổ chức các lớp bồi dưỡng trước kỳ thi cho người có nhu cầu chuẩn bị. Hạn ghi danh học tối thiểu 5 tuần trước ngày thi, tính cả cuối tuần. [S03] Hạn của lớp cụ thể: Chưa tìm thấy thông tin chính thức.\n\nBạn có thể tìm hiểu chương trình Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP. Chuẩn bị thi chứng chỉ năng lực ngoại ngữ theo Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam.\n\nChưa có thông tin chính thức để xác nhận tình trạng mở lớp hoặc nhận hồ sơ.",
+      "intent": "registration",
+      "status": "recommended",
+      "missing_information": [
+        "enrollment_status"
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "sources": [
+        {
+          "id": "S01",
+          "title": "Trang chủ Trung tâm Ngoại ngữ",
+          "url": "https://ttnn.qnu.edu.vn/",
+          "published_or_updated_on": null,
+          "date_basis": "trang danh mục",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Danh mục khóa học và liên hệ hiển thị khi tra cứu. Trang không ghi ngày công bố hay tình trạng mở lớp."
+        },
+        {
+          "id": "S02",
+          "title": "Công khai năm học 2026–2027",
+          "url": "https://qnu.edu.vn/vi/ba-cong-khai-1791/cong-khai-nam-hoc-2026-2027",
+          "published_or_updated_on": "2026-06-30",
+          "date_basis": "ngày cập nhật",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Mục 2.2.2.2 xác nhận hai hướng bồi dưỡng. Áp dụng trong phạm vi bản công khai năm học, chưa xác nhận lớp cụ thể."
+        },
+        {
+          "id": "S03",
+          "title": "Kế hoạch tổ chức các kỳ thi của Trung tâm Ngoại ngữ trong năm 2026",
+          "url": "https://ttnn.qnu.edu.vn/vi/thong-bao-moi/ke-hoach-to-chuc-cac-ky-thi-cua-trung-tam-ngoai-ngu-trong-nam-2026",
+          "published_or_updated_on": "2026-03-30",
+          "date_basis": "ngày công bố",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Kế hoạch năm 2026, ngày thi có thể thay đổi. Có thông tin về lớp bồi dưỡng trước kỳ thi và hạn ghi danh chung. Hạn tối thiểu 5 tuần đã qua với hai đợt đánh giá NLNN tháng 12 ghi trong kế hoạch tại ngày thu thập."
+        },
+        {
+          "id": "S05",
+          "title": "QNU đào tạo và giúp người học chuẩn bị những hành trang cần thiết",
+          "url": "https://qnu.edu.vn/vi/dao-tao-chung-chi/qnu-dao-tao-va-giup-nguoi-hoc-chuan-bi-nhung-hanh-trang-can-thiet",
+          "published_or_updated_on": null,
+          "date_basis": "bài tổng quan",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Trang được đọc không hiển thị ngày công bố. Thời lượng tổng quan chỉ dùng tham khảo, chưa xác minh theo đợt."
+        }
+      ],
+      "processing_time_ms": 2.151800086721778,
+      "validation_errors": []
+    },
+    {
+      "query": "Tôi cần chứng nhận năng lực ngoại ngữ của QNU.",
+      "answer": "Bạn có thể tìm hiểu chương trình Bồi dưỡng tiếng Anh để thi chứng nhận năng lực ngoại ngữ của QNU. Chuẩn bị thi lấy chứng nhận năng lực ngoại ngữ do QNU cấp.\n\nChưa có thông tin chính thức để xác nhận tình trạng mở lớp hoặc nhận hồ sơ.",
+      "intent": "course_info",
+      "status": "recommended",
+      "missing_information": [
+        "enrollment_status"
+      ],
+      "source_ids": [
+        "S02",
+        "S03",
+        "S01"
+      ],
+      "sources": [
+        {
+          "id": "S02",
+          "title": "Công khai năm học 2026–2027",
+          "url": "https://qnu.edu.vn/vi/ba-cong-khai-1791/cong-khai-nam-hoc-2026-2027",
+          "published_or_updated_on": "2026-06-30",
+          "date_basis": "ngày cập nhật",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Mục 2.2.2.2 xác nhận hai hướng bồi dưỡng. Áp dụng trong phạm vi bản công khai năm học, chưa xác nhận lớp cụ thể."
+        },
+        {
+          "id": "S03",
+          "title": "Kế hoạch tổ chức các kỳ thi của Trung tâm Ngoại ngữ trong năm 2026",
+          "url": "https://ttnn.qnu.edu.vn/vi/thong-bao-moi/ke-hoach-to-chuc-cac-ky-thi-cua-trung-tam-ngoai-ngu-trong-nam-2026",
+          "published_or_updated_on": "2026-03-30",
+          "date_basis": "ngày công bố",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Kế hoạch năm 2026, ngày thi có thể thay đổi. Có thông tin về lớp bồi dưỡng trước kỳ thi và hạn ghi danh chung. Hạn tối thiểu 5 tuần đã qua với hai đợt đánh giá NLNN tháng 12 ghi trong kế hoạch tại ngày thu thập."
+        },
+        {
+          "id": "S01",
+          "title": "Trang chủ Trung tâm Ngoại ngữ",
+          "url": "https://ttnn.qnu.edu.vn/",
+          "published_or_updated_on": null,
+          "date_basis": "trang danh mục",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Danh mục khóa học và liên hệ hiển thị khi tra cứu. Trang không ghi ngày công bố hay tình trạng mở lớp."
+        }
+      ],
+      "processing_time_ms": 2.132199937477708,
+      "validation_errors": []
+    },
+    {
+      "query": "So sánh VSTEP và chứng nhận QNU.",
+      "answer": "Chọn theo loại giấy tờ mà đơn vị tiếp nhận hồ sơ yêu cầu. Hai chương trình hướng tới hai kỳ thi cấp hai loại giấy tờ khác nhau. [S02]\n\nBạn có thể tìm hiểu chương trình Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP. Chuẩn bị thi chứng chỉ năng lực ngoại ngữ theo Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam.\n\nBạn có thể tìm hiểu chương trình Bồi dưỡng tiếng Anh để thi chứng nhận năng lực ngoại ngữ của QNU. Chuẩn bị thi lấy chứng nhận năng lực ngoại ngữ do QNU cấp.\n\nChưa có thông tin chính thức để xác nhận tình trạng mở lớp hoặc nhận hồ sơ.",
+      "intent": "comparison",
+      "status": "recommended",
+      "missing_information": [
+        "enrollment_status"
+      ],
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05",
+        "S01"
+      ],
+      "sources": [
+        {
+          "id": "S02",
+          "title": "Công khai năm học 2026–2027",
+          "url": "https://qnu.edu.vn/vi/ba-cong-khai-1791/cong-khai-nam-hoc-2026-2027",
+          "published_or_updated_on": "2026-06-30",
+          "date_basis": "ngày cập nhật",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Mục 2.2.2.2 xác nhận hai hướng bồi dưỡng. Áp dụng trong phạm vi bản công khai năm học, chưa xác nhận lớp cụ thể."
+        },
+        {
+          "id": "S03",
+          "title": "Kế hoạch tổ chức các kỳ thi của Trung tâm Ngoại ngữ trong năm 2026",
+          "url": "https://ttnn.qnu.edu.vn/vi/thong-bao-moi/ke-hoach-to-chuc-cac-ky-thi-cua-trung-tam-ngoai-ngu-trong-nam-2026",
+          "published_or_updated_on": "2026-03-30",
+          "date_basis": "ngày công bố",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Kế hoạch năm 2026, ngày thi có thể thay đổi. Có thông tin về lớp bồi dưỡng trước kỳ thi và hạn ghi danh chung. Hạn tối thiểu 5 tuần đã qua với hai đợt đánh giá NLNN tháng 12 ghi trong kế hoạch tại ngày thu thập."
+        },
+        {
+          "id": "S05",
+          "title": "QNU đào tạo và giúp người học chuẩn bị những hành trang cần thiết",
+          "url": "https://qnu.edu.vn/vi/dao-tao-chung-chi/qnu-dao-tao-va-giup-nguoi-hoc-chuan-bi-nhung-hanh-trang-can-thiet",
+          "published_or_updated_on": null,
+          "date_basis": "bài tổng quan",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Trang được đọc không hiển thị ngày công bố. Thời lượng tổng quan chỉ dùng tham khảo, chưa xác minh theo đợt."
+        },
+        {
+          "id": "S01",
+          "title": "Trang chủ Trung tâm Ngoại ngữ",
+          "url": "https://ttnn.qnu.edu.vn/",
+          "published_or_updated_on": null,
+          "date_basis": "trang danh mục",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Danh mục khóa học và liên hệ hiển thị khi tra cứu. Trang không ghi ngày công bố hay tình trạng mở lớp."
+        }
+      ],
+      "processing_time_ms": 2.215899992734194,
+      "validation_errors": []
+    },
+    {
+      "query": "Còn IELTS thì sao?",
+      "answer": "IELTS có tên trong danh mục của Trung tâm. Thông tin hiện có chỉ đủ để giới thiệu nhóm này.\n\nChưa có thông tin chính thức để xác nhận tình trạng mở lớp hoặc nhận hồ sơ.",
+      "intent": "course_info",
+      "status": "insufficient_data",
+      "missing_information": [
+        "enrollment_status"
+      ],
+      "source_ids": [
+        "S01",
+        "S04"
+      ],
+      "sources": [
+        {
+          "id": "S01",
+          "title": "Trang chủ Trung tâm Ngoại ngữ",
+          "url": "https://ttnn.qnu.edu.vn/",
+          "published_or_updated_on": null,
+          "date_basis": "trang danh mục",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Danh mục khóa học và liên hệ hiển thị khi tra cứu. Trang không ghi ngày công bố hay tình trạng mở lớp."
+        },
+        {
+          "id": "S04",
+          "title": "A Brief Introduction to the Foreign Languages Center, Quy Nhon University",
+          "url": "https://qnu.edu.vn/vi/departments-1/a-brief-introduction-to-the-foreign-languages-center-quy-nhon-university",
+          "published_or_updated_on": "2019-05-22",
+          "date_basis": "ngày công bố",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Tư liệu lịch sử về các chương trình và email. Chưa xác minh các cấp lớp cũ đang mở."
+        }
+      ],
+      "processing_time_ms": 1.9478998146951199,
+      "validation_errors": []
+    },
+    {
+      "query": "Văn phòng Trung tâm Ngoại ngữ ở đâu, liên hệ thế nào?",
+      "answer": "Văn phòng Trung tâm Ngoại ngữ, Phòng 109, Giảng đường A2, 170 An Dương Vương, phường Quy Nhơn Nam, tỉnh Gia Lai. [S01, S02, S03] Điện thoại 0256 6533 888. Email ttnn@qnu.edu.vn được công bố năm 2019, chưa xác minh tình trạng tiếp nhận hiện tại. [S01, S04, S07]",
+      "intent": "contact",
+      "status": "answered",
+      "missing_information": [],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S07"
+      ],
+      "sources": [
+        {
+          "id": "S01",
+          "title": "Trang chủ Trung tâm Ngoại ngữ",
+          "url": "https://ttnn.qnu.edu.vn/",
+          "published_or_updated_on": null,
+          "date_basis": "trang danh mục",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Danh mục khóa học và liên hệ hiển thị khi tra cứu. Trang không ghi ngày công bố hay tình trạng mở lớp."
+        },
+        {
+          "id": "S02",
+          "title": "Công khai năm học 2026–2027",
+          "url": "https://qnu.edu.vn/vi/ba-cong-khai-1791/cong-khai-nam-hoc-2026-2027",
+          "published_or_updated_on": "2026-06-30",
+          "date_basis": "ngày cập nhật",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Mục 2.2.2.2 xác nhận hai hướng bồi dưỡng. Áp dụng trong phạm vi bản công khai năm học, chưa xác nhận lớp cụ thể."
+        },
+        {
+          "id": "S03",
+          "title": "Kế hoạch tổ chức các kỳ thi của Trung tâm Ngoại ngữ trong năm 2026",
+          "url": "https://ttnn.qnu.edu.vn/vi/thong-bao-moi/ke-hoach-to-chuc-cac-ky-thi-cua-trung-tam-ngoai-ngu-trong-nam-2026",
+          "published_or_updated_on": "2026-03-30",
+          "date_basis": "ngày công bố",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Kế hoạch năm 2026, ngày thi có thể thay đổi. Có thông tin về lớp bồi dưỡng trước kỳ thi và hạn ghi danh chung. Hạn tối thiểu 5 tuần đã qua với hai đợt đánh giá NLNN tháng 12 ghi trong kế hoạch tại ngày thu thập."
+        },
+        {
+          "id": "S04",
+          "title": "A Brief Introduction to the Foreign Languages Center, Quy Nhon University",
+          "url": "https://qnu.edu.vn/vi/departments-1/a-brief-introduction-to-the-foreign-languages-center-quy-nhon-university",
+          "published_or_updated_on": "2019-05-22",
+          "date_basis": "ngày công bố",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Tư liệu lịch sử về các chương trình và email. Chưa xác minh các cấp lớp cũ đang mở."
+        },
+        {
+          "id": "S07",
+          "title": "Cơ cấu tổ chức",
+          "url": "https://ttnn.qnu.edu.vn/vi/gioi-thieu-29/co-cau-to-chuc-2726",
+          "published_or_updated_on": "2023-02-03",
+          "date_basis": "ngày công bố",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Thông tin ghi danh và tư vấn tại văn phòng. Số văn phòng đối chiếu được với trang chủ."
+        }
+      ],
+      "processing_time_ms": 0.6281998939812183,
+      "validation_errors": []
+    },
+    {
+      "query": "Đổi mật khẩu Wi-Fi bằng cách nào?",
+      "answer": "Câu hỏi này nằm ngoài phạm vi tư vấn khóa học tiếng Anh của Trung tâm Ngoại ngữ QNU.",
+      "intent": "out_of_scope",
+      "status": "out_of_scope",
+      "missing_information": [],
+      "source_ids": [],
+      "sources": [],
+      "processing_time_ms": 0.10349997319281101,
+      "validation_errors": []
+    },
+    {
+      "query": "/reset",
+      "answer": "Đã xóa bộ nhớ của phiên.",
+      "intent": "unknown",
+      "status": "reset",
+      "missing_information": [],
+      "source_ids": [],
+      "sources": [],
+      "processing_time_ms": 0.058999983593821526,
+      "validation_errors": []
+    },
+    {
+      "query": "Tôi cần B1.",
+      "answer": "Nơi tiếp nhận yêu cầu chứng chỉ VSTEP hay chứng nhận năng lực ngoại ngữ do QNU cấp?",
+      "intent": "unknown",
+      "status": "clarification_required",
+      "missing_information": [],
+      "source_ids": [
+        "S02"
+      ],
+      "sources": [
+        {
+          "id": "S02",
+          "title": "Công khai năm học 2026–2027",
+          "url": "https://qnu.edu.vn/vi/ba-cong-khai-1791/cong-khai-nam-hoc-2026-2027",
+          "published_or_updated_on": "2026-06-30",
+          "date_basis": "ngày cập nhật",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Mục 2.2.2.2 xác nhận hai hướng bồi dưỡng. Áp dụng trong phạm vi bản công khai năm học, chưa xác nhận lớp cụ thể."
+        }
+      ],
+      "processing_time_ms": 1.5490998048335314,
+      "validation_errors": []
+    },
+    {
+      "query": "VSTEP.",
+      "answer": "Bạn có thể tìm hiểu chương trình Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP. Chuẩn bị thi chứng chỉ năng lực ngoại ngữ theo Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam.\n\nChưa có thông tin chính thức để xác nhận tình trạng mở lớp hoặc nhận hồ sơ.",
+      "intent": "course_info",
+      "status": "recommended",
+      "missing_information": [
+        "enrollment_status"
+      ],
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05",
+        "S01"
+      ],
+      "sources": [
+        {
+          "id": "S02",
+          "title": "Công khai năm học 2026–2027",
+          "url": "https://qnu.edu.vn/vi/ba-cong-khai-1791/cong-khai-nam-hoc-2026-2027",
+          "published_or_updated_on": "2026-06-30",
+          "date_basis": "ngày cập nhật",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Mục 2.2.2.2 xác nhận hai hướng bồi dưỡng. Áp dụng trong phạm vi bản công khai năm học, chưa xác nhận lớp cụ thể."
+        },
+        {
+          "id": "S03",
+          "title": "Kế hoạch tổ chức các kỳ thi của Trung tâm Ngoại ngữ trong năm 2026",
+          "url": "https://ttnn.qnu.edu.vn/vi/thong-bao-moi/ke-hoach-to-chuc-cac-ky-thi-cua-trung-tam-ngoai-ngu-trong-nam-2026",
+          "published_or_updated_on": "2026-03-30",
+          "date_basis": "ngày công bố",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Kế hoạch năm 2026, ngày thi có thể thay đổi. Có thông tin về lớp bồi dưỡng trước kỳ thi và hạn ghi danh chung. Hạn tối thiểu 5 tuần đã qua với hai đợt đánh giá NLNN tháng 12 ghi trong kế hoạch tại ngày thu thập."
+        },
+        {
+          "id": "S05",
+          "title": "QNU đào tạo và giúp người học chuẩn bị những hành trang cần thiết",
+          "url": "https://qnu.edu.vn/vi/dao-tao-chung-chi/qnu-dao-tao-va-giup-nguoi-hoc-chuan-bi-nhung-hanh-trang-can-thiet",
+          "published_or_updated_on": null,
+          "date_basis": "bài tổng quan",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Trang được đọc không hiển thị ngày công bố. Thời lượng tổng quan chỉ dùng tham khảo, chưa xác minh theo đợt."
+        },
+        {
+          "id": "S01",
+          "title": "Trang chủ Trung tâm Ngoại ngữ",
+          "url": "https://ttnn.qnu.edu.vn/",
+          "published_or_updated_on": null,
+          "date_basis": "trang danh mục",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Danh mục khóa học và liên hệ hiển thị khi tra cứu. Trang không ghi ngày công bố hay tình trạng mở lớp."
+        }
+      ],
+      "processing_time_ms": 1.6969998832792044,
+      "validation_errors": []
+    },
+    {
+      "query": "Lịch học VSTEP thế nào?",
+      "answer": "Bạn có thể tìm hiểu chương trình Bồi dưỡng tiếng Anh để thi chứng chỉ VSTEP. Chuẩn bị thi chứng chỉ năng lực ngoại ngữ theo Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam.\n\nChưa có thông tin chính thức để xác nhận lịch học hoặc lịch khai giảng, tình trạng mở lớp hoặc nhận hồ sơ.",
+      "intent": "schedule",
+      "status": "insufficient_data",
+      "missing_information": [
+        "schedule",
+        "enrollment_status"
+      ],
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05",
+        "S01"
+      ],
+      "sources": [
+        {
+          "id": "S02",
+          "title": "Công khai năm học 2026–2027",
+          "url": "https://qnu.edu.vn/vi/ba-cong-khai-1791/cong-khai-nam-hoc-2026-2027",
+          "published_or_updated_on": "2026-06-30",
+          "date_basis": "ngày cập nhật",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Mục 2.2.2.2 xác nhận hai hướng bồi dưỡng. Áp dụng trong phạm vi bản công khai năm học, chưa xác nhận lớp cụ thể."
+        },
+        {
+          "id": "S03",
+          "title": "Kế hoạch tổ chức các kỳ thi của Trung tâm Ngoại ngữ trong năm 2026",
+          "url": "https://ttnn.qnu.edu.vn/vi/thong-bao-moi/ke-hoach-to-chuc-cac-ky-thi-cua-trung-tam-ngoai-ngu-trong-nam-2026",
+          "published_or_updated_on": "2026-03-30",
+          "date_basis": "ngày công bố",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Kế hoạch năm 2026, ngày thi có thể thay đổi. Có thông tin về lớp bồi dưỡng trước kỳ thi và hạn ghi danh chung. Hạn tối thiểu 5 tuần đã qua với hai đợt đánh giá NLNN tháng 12 ghi trong kế hoạch tại ngày thu thập."
+        },
+        {
+          "id": "S05",
+          "title": "QNU đào tạo và giúp người học chuẩn bị những hành trang cần thiết",
+          "url": "https://qnu.edu.vn/vi/dao-tao-chung-chi/qnu-dao-tao-va-giup-nguoi-hoc-chuan-bi-nhung-hanh-trang-can-thiet",
+          "published_or_updated_on": null,
+          "date_basis": "bài tổng quan",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Trang được đọc không hiển thị ngày công bố. Thời lượng tổng quan chỉ dùng tham khảo, chưa xác minh theo đợt."
+        },
+        {
+          "id": "S01",
+          "title": "Trang chủ Trung tâm Ngoại ngữ",
+          "url": "https://ttnn.qnu.edu.vn/",
+          "published_or_updated_on": null,
+          "date_basis": "trang danh mục",
+          "collected_on": "2026-12-01",
+          "status_at_collection": "Danh mục khóa học và liên hệ hiển thị khi tra cứu. Trang không ghi ngày công bố hay tình trạng mở lớp."
+        }
+      ],
+      "processing_time_ms": 1.977300038561225,
+      "validation_errors": []
+    }
+  ]
+}
