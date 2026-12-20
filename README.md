@@ -6,9 +6,11 @@
 
 Cài Python 3.13 64-bit (đã thử với 3.13.14), có lệnh `py` hoặc `python`. Cần Internet để tải thư viện lần đầu. Chatbot xử lý câu hỏi trên máy, không cần khóa API.
 
-1. Giải nén toàn bộ ZIP vào thư mục có quyền ghi. Nhấp đúp `RUN_CHATBOT.bat`.
-2. Đợi tạo `.venv`, cài thư viện và kiểm tra đủ ba tệp chỉ mục. Nếu thiếu, chương trình tự xây lại từ `chunks.json`.
-3. Giữ cửa sổ lệnh mở. Nếu trình duyệt chưa mở, vào http://127.0.0.1:8510. Nhấn Ctrl+C trong cửa sổ lệnh để dừng.
+1. Trên trang GitHub của dự án, nhấn nút **Code** màu xanh rồi chọn **Download ZIP** để tải nhánh đang xem.
+2. Nhấp chuột phải vào tệp ZIP vừa tải, chọn **Extract All… (Giải nén tất cả)** rồi nhấn **Extract (Giải nén)**.
+3. Mở thư mục vừa giải nén, tìm thư mục chứa `app.py` và nhấp đúp vào **`RUN_CHATBOT.bat`** để chạy chatbot.
+4. Đợi tạo `.venv`, cài thư viện và kiểm tra đủ ba tệp chỉ mục. Nếu thiếu, chương trình tự xây lại từ `chunks.json`.
+5. Giữ cửa sổ lệnh mở. Nếu trình duyệt chưa mở, vào http://127.0.0.1:8510. Nhấn Ctrl+C trong cửa sổ lệnh để dừng.
 
 Nếu gặp lỗi, đọc thông báo trước dòng tạm dừng. Kiểm tra phiên bản Python, kết nối mạng và bảo đảm cổng 8510 chưa bị ứng dụng khác sử dụng.
 
