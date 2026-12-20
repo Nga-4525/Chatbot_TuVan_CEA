@@ -26,7 +26,7 @@ Chatbot giúp người học tìm chương trình phù hợp với mục tiêu h
 
 ## 1. Giới thiệu
 
-Một người học hỏi “Em cần B1 thì học lớp nào?”. Chỉ biết trình độ mục tiêu có thể chưa đủ để chọn chương trình. Người tư vấn cần biết người học muốn thi chứng chỉ VSTEP hay cần chứng nhận năng lực ngoại ngữ của trường. Đây là tình huống minh họa cho bài toán tư vấn theo mục tiêu.
+Mọi người hay hỏi “Em cần học B1 thì học lớp nào?”. Chỉ biết trình độ mục tiêu có thể chưa đủ để chọn chương trình. Người tư vấn cần biết người học muốn thi chứng chỉ VSTEP hay cần chứng nhận năng lực ngoại ngữ của trường. Đây là tình huống minh họa cho bài toán tư vấn theo mục tiêu.
 
 <a id="m2"></a>
 
